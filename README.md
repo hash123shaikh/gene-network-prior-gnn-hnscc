@@ -1,215 +1,130 @@
-# Do gene interaction networks help graph neural networks predict cancer progression?
+# Do gene networks help graph neural networks predict cancer outcome?
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.8](https://img.shields.io/badge/python-3.8-blue.svg)](environment.yml)
 [![PyTorch Geometric](https://img.shields.io/badge/PyTorch%20Geometric-2.3-orange.svg)](https://pyg.org)
-[![Release](https://img.shields.io/badge/release-v1.0.0-green.svg)](CHANGELOG.md)
+[![Release](https://img.shields.io/badge/release-v1.0.1-green.svg)](CHANGELOG.md)
 
-A controlled evaluation of **biological gene interaction networks (STRING, Reactome) as prior knowledge for graph
-neural networks (GNNs)** that predict progression-free interval (PFI) in **head and neck squamous cell carcinoma**
-(TCGA-HNSC, 519 patients, 197 progression events), with randomized-network controls, positive controls, and a map of
-the **boundary conditions** under which a network prior can help.
+This repository contains the code, data splits, results, figures and tables of a study that asks one simple
+question: **when a graph neural network (GNN) uses a network of known gene interactions, does that biological
+knowledge actually improve the prediction of cancer progression?**
 
-> **Short answer.** On real patients, no biological network beat a randomized network with the same number of links
-> per gene, and no gene model beat clinical and pathologic variables. Simulations show *when* a network prior can help:
-> only if the outcome depends jointly on linked genes, the model can find the few relevant genes, and there is enough
-> data. GNNs on thousands of genes rarely met these conditions, and the trained GNNs ignored their network.
+We studied 519 patients with head and neck squamous cell carcinoma from The Cancer Genome Atlas (TCGA-HNSC) and
+predicted their progression-free interval from tumour gene expression.
 
----
+## The answer in four sentences
 
-## Contents
-- [Why this study](#why-this-study)
-- [What is new](#what-is-new)
-- [Study design](#study-design)
-- [Results](#results)
-- [When does a network prior help? (boundary conditions)](#when-does-a-network-prior-help-boundary-conditions)
-- [Repository structure](#repository-structure)
-- [Reproducing the analysis](#reproducing-the-analysis)
-- [Pipeline map: which step produces which result](#pipeline-map-which-step-produces-which-result)
-- [Data sources](#data-sources)
-- [Citation](#citation) · [License](#license)
+1. On the real patients, the biological networks (STRING and Reactome) did **not** predict better than a shuffled
+   network in which every gene keeps its number of links but gets random partners.
+2. No gene-based model predicted better than a simple model of clinical and pathologic variables.
+3. In simulations, a gene network helped **only when the outcome depended on linked genes acting together** and the
+   model could find those few genes; with all 2,000 genes, GNNs rarely benefited.
+4. The genes that the GNNs called "important" mainly reflected **how many links each gene had**, not biology.
 
----
+## Why the question matters
 
-## Why this study
+Many papers report that GNNs on gene networks predict cancer outcome well, and credit the gain to the biology in the
+network. But a GNN differs from an ordinary model in two ways at once: its architecture and its network. To know
+whether the biology helped, the same model must also be trained on a **shuffled network** and on **no network**,
+with everything else kept identical. That is what this study does, for every model.
 
-GNNs can place a tumour's gene expression on a network of known gene interactions, and reported gains are often
-credited to that biological knowledge. But a GNN differs from a standard model in its architecture **and** its
-network, and any network changes how information is pooled across genes. The informative test is to train the
-**same model on the same data** with the biological network, with a **degree-preserving shuffled copy** (every gene
-keeps its number of links but gets random partners), and with **no network**, and to check with **positive controls**
-whether the method could detect a network benefit at all.
-
-## What is new
-
-1. **Matched controls for every model.** Every model, readout and network (GCN, GAT, SAGE-style, pooled GCN,
-   network-penalised Cox, edge-product Cox; STRING and Reactome) is compared with its own degree-preserving shuffle and
-   with no network, on identical splits and settings, in cross-validation and on a held-out test set.
-2. **Positive controls that require the network.** Signals are planted on real expression (module means, noisy module
-   copies, products of linked genes), on HNSC and on pan-cancer expression with 330–6,000 training patients, to test
-   whether each method *can* use a network.
-3. **Boundary conditions.** The positive controls are summarised as a map of when a network prior helps and when it
-   does not (signal type × model × gene set × regularisation × sample size).
-4. **Does the trained model use the network?** A graph swap after training (shuffled or no network, no retraining)
-   tests whether the edges matter for the trained real-data models.
-5. **Attribution check.** Gene attributions are compared across biological, shuffled and no-network models and against
-   gene degree, showing that they track network structure rather than prognostic biology.
-
-## Study design
+## How the study works
 
 ![Study design](figures/fig1_study_design.png)
 
-*Figure 1. (a) Data: tumour expression, clinical data and follow-up, split into a development set (5-fold ×
-5-repeat cross-validation) and a held-out test set. (b) Each model is trained with the biological network, a
-degree-preserving shuffle (the circled gene keeps its three links) and no network. (c) The GNN treats each patient
-as a graph of genes; linked genes exchange information twice before a risk score is computed. (d) The tests and the
-question each answers. (e) The boundary conditions found in the simulations.*
-[PDF](figures/fig1_study_design.pdf)
+| Step | What we did | Why |
+|---|---|---|
+| **Data** | Gene expression, clinical data and follow-up of 519 patients; 80% for development (5 × 5 cross-validation), 20% kept aside as a test set | Honest estimate of performance |
+| **Three versions of every model** | Biological network, shuffled network (same links per gene) and no network | Isolates the effect of the biology |
+| **Models** | Four GNN types (GCN, GAT, GraphSAGE-style, pooled GCN) and nine standard models (Cox, LASSO, random survival forest, neural network, network-penalised Cox) | Covers the common approaches |
+| **Positive controls** | Known signals planted in real expression data, with up to 6,000 patients | Tests whether the methods *could* use a network at all |
+| **Checks** | Graph swapped after training; 50 runs against 50 random networks; gene importance against number of links | Tests what the trained models really rely on |
 
-## Results
+## Main results
 
-### 1. No biological network beat its controls
+### 1. Biological networks did not beat shuffled networks
 ![Real-data comparisons](figures/fig2_real_data_comparisons.png)
 
-Primary GCN comparison, STRING minus shuffled: **+0.011 (95% CI −0.040 to 0.063)** in cross-validation, +0.037 on the
-test set. Across all 17 sensitivity analyses the difference ranged from −0.012 to +0.037, none significant
-([Figure S2](figures/figS2_sensitivity_analyses.png)); 50 STRING runs and 50 rewirings gave the same mean C-index
-(0.589 vs 0.588, Mann–Whitney p = 0.55). Full table: [`tables/T1_network_comparisons.csv`](tables/T1_network_comparisons.csv).
+Every dot is one comparison (biological minus control network). All of them sit close to zero, both in
+cross-validation (filled) and on the held-out test set (open). Details: [`tables/T1_network_comparisons.csv`](tables/T1_network_comparisons.csv).
 
-### 2. The trained models barely used the network
+### 2. The trained models hardly used their network
 ![Edge use](figures/fig3_does_the_model_use_the_network.png)
 
-(a) Swapping the network after training changed the test C-index of every GNN type by at most 0.014, and the patient
-risk ranking stayed largely intact. (b) In a positive control where the signal lives on true edges, the same models
-need the true network (gain +0.08 to +0.12 over the shuffled network).
+(a) After training, replacing the real network by a shuffled one, or removing it, barely changed the predictions.
+(b) In a simulation where the signal really lives on the network, the same models do need the true network, so the
+test itself works.
 
-### 3. Planted signals and random networks
+### 3. Simulated signals and random networks
 ![Positive controls](figures/fig4_positive_controls_and_null.png)
 
-At the size of this cohort, planted additive signals never needed the network (a weighted sum of genes recovers
-them), and planted gene-pair signals were not found by GNNs on 2,000 genes.
+(a) For simulated signals of the size seen in real cohorts, the network gave no gain. (b) Fifty runs on the real
+network and fifty runs on random networks gave the same accuracy.
 
-### 4. No gene model beat clinical and pathologic variables
-![Model performance](figures/figS3_model_performance.png)
-
-Clinical + pathologic Cox: CV C-index **0.623** (test 0.664). Full table:
-[`tables/T2_model_performance.csv`](tables/T2_model_performance.csv).
-
-### 5. Attributions follow network structure, not biology
-![Attributions](figures/fig6_attributions_vs_degree.png)
-
-With symmetric normalisation (GCN), attribution falls with a gene's number of links (ρ = −0.70) and 89 of the 100
-most attributed genes have no STRING link; the direction reverses with SAGE-style aggregation.
-
-## When does a network prior help? (boundary conditions)
-
+### 4. When can a gene network help?
 ![Boundary conditions](figures/fig5_boundary_conditions.png)
 
-In the simulations, a network prior helped only when **three conditions held together**: (1) the outcome depends
-jointly on linked genes, not on a weighted sum of genes; (2) the model can localise the few relevant genes, by
-selecting edges (edge-product Cox) or because it is given them (GNNs on the 30 module genes); (3) there are enough
-patients (≥ 1,000) and the regularisation is light. These conditions are sufficient for the generators tested, not
-shown to be necessary.
+Cells marked ✓ (dark teal) are settings where the network helped. This happened only when the signal came from **pairs of linked
+genes**, the model **could find the few relevant genes**, and there were **enough patients**. Details:
+[`tables/T4_boundary_conditions.csv`](tables/T4_boundary_conditions.csv).
 
-| Signal | Model and genes | Training patients | Gain over shuffled (C-index) | Network helped? |
-|---|---|---|---|---|
-| Additive: module mean | GCN, 2,000 genes | 330 | +0.001 (-0.011 to +0.012) | No help |
-| Additive: noisy module copies | GCN, 2,000 genes | 330 | -0.009 to +0.009 | No help |
-| Gene-pair products, correlated genes | GCN pooled, 2,000 genes | 330 | +0.039 (+0.004 to +0.078) | Partly |
-| Gene-pair products, independent genes | GNN (four types), 2,000 genes | 330 | +0.001 to +0.009 | No help |
-| Gene-pair products, independent genes | Edge-product Cox, 2,000 genes | 330 | +0.040 (+0.016 to +0.112) | Helps (large effect only) |
-| Gene-pair products, independent genes | Edge-product Cox, 2,000 genes | 1,000–6,000 | +0.244 to +0.281 | Helps |
-| Gene-pair products, independent genes | GNN (three types), 2,000 genes, main or light reg. | 330–6,000 | -0.009 to +0.077 | No help; SAGE, light, 6,000: helps |
-| Gene-pair products, independent genes | GNN (four types), 30 module genes, light reg. | 330 | +0.087 to +0.149 | Helps in one of four |
-| Gene-pair products, independent genes | GNN (four types), 30 module genes, light reg. | 1,000–6,000 | +0.078 to +0.167 | Helps |
-| Gene-pair products, independent genes | GNN (four types), 30 module genes, main reg. | 330–6,000 | -0.050 to +0.267 | Partly (two of 12 settings help) |
-| Real data, graph swapped at prediction | Four GNN types, 2,000 genes | 415 | at most 0.014 | Edges unused |
+### 5. "Important genes" follow the network, not the biology
+![Attributions](figures/fig6_attributions_vs_degree.png)
 
+Each dot is a gene. The importance a GNN gives to a gene depends mainly on how many links that gene has, so gene
+lists from such models should be checked against shuffled networks before being called biology.
 
-Full tables: [`tables/T4_boundary_conditions.csv`](tables/T4_boundary_conditions.csv) and every heatmap cell in
-[`tables/T5_boundary_map_cells.csv`](tables/T5_boundary_map_cells.csv).
+More figures (survival curves, every sensitivity analysis, performance of every model) are in [`figures/`](figures/).
 
-**Practical guidance.** Test a network prior first with an explicit edge-level model or on a reduced, hypothesis-driven
-gene set; check with a graph swap that a trained GNN actually uses its edges; and report degree-preserving and
-positive controls with any claimed network benefit.
+## What this means in practice
 
-**Limitations.** One public cohort, one expression platform and one endpoint, without an external cohort; about 330
-training patients per fold, so gains of a few hundredths in C-index cannot be excluded; GNN settings were fixed rather
-than tuned (identically for every network); the boundary map is exploratory (three to eight simulations per setting).
+If you want to use a gene network in a prediction model:
 
----
+1. Compare it with a **shuffled network** and with **no network**, using the same model and settings.
+2. Check, by swapping the network after training, that the model **really uses** its edges.
+3. Test the idea first on a **small, hypothesis-driven set of genes** or with a model that works on gene pairs
+   directly; networks over thousands of genes rarely help.
 
-## Repository structure
+## Repository contents
 
-```
-figures/         every figure of the study (PNG for viewing, PDF vector)
-tables/          key results as CSV: T1 network comparisons, T2 model performance, T3 sensitivity analyses,
-                 T4 boundary conditions, T5 boundary-map cells, T6 cohort characteristics
-code/hgg/        Python package
-  data.py          loading of expression, PFI labels and clinical/pathologic covariates
-  graphs.py        STRING / Reactome networks, degree-preserving double-edge-swap shuffle
-  models.py        GeneGNN (GCN, GAT, SAGE-style, pooled GCN), dense MLP, Cox partial-likelihood loss
-  train.py         training with early stopping, gene selection inside training folds
-  linear.py        Laplacian-penalised Cox and edge-product Cox-LASSO
-  metrics.py       Harrell and Uno C-index, time-dependent AUC, integrated Brier score, corrected resampled t-test
-  experiment.py    one fit of any model variant on any split
-  figstyle.py      shared figure style
-code/steps/      numbered pipeline steps (s01–s23) and analysis run scripts (rev*_run.sh)
-scripts/         download_data.sh: fetches all public inputs and verifies their checksums
-data/raw/        SHA256SUMS of every input file (data are not redistributed)
-data/processed/  splits.csv: the fixed development/test split and cross-validation folds
-outputs/         raw result tables (CSV) of every analysis
-run_study.sh     the full pipeline, resumable from any step
-```
+| Folder | What is inside |
+|---|---|
+| [`figures/`](figures/) | All figures (PNG to view, PDF for print) |
+| [`tables/`](tables/) | The key results as simple CSV tables |
+| [`code/`](code/) | The Python package and the numbered analysis steps |
+| [`data/`](data/) | Checksums of the public input data and the fixed train/test split |
+| [`outputs/`](outputs/) | Raw result files of every analysis |
+| [`scripts/`](scripts/) | Script that downloads all public input data |
+| `run_study.sh` | Runs the whole analysis from start to end |
 
-## Reproducing the analysis
+Each folder has its own short README.
+
+## Run it yourself
 
 ```bash
 git clone https://github.com/hash123shaikh/gene-network-prior-gnn-hnscc.git
 cd gene-network-prior-gnn-hnscc
 conda env create -f environment.yml && conda activate genegraph
-bash scripts/download_data.sh          # about 2 GB of public data, checked against data/raw/SHA256SUMS
-bash run_study.sh                      # whole pipeline; bash run_study.sh 7 resumes from step 7
-python code/steps/s23_export_tables.py # refresh tables/ from outputs/
+bash scripts/download_data.sh   # downloads about 2 GB of public data and checks it
+bash run_study.sh               # runs everything; "bash run_study.sh 7" restarts from step 7
 ```
 
-The full pipeline takes several hours on a 24-core machine; a GPU with at least 6 GB free is used when available.
-Seeds are fixed (`PYTHONHASHSEED=0`), and the development/test split and folds are read from
-`data/processed/splits.csv`, so results reproduce exactly. Figures are written to `results/figures/` and LaTeX tables
-to `results/tables/`.
+The full run takes several hours on a 24-core computer (a GPU is used if available). Random seeds and the data split
+are fixed, so the results reproduce exactly.
 
-## Pipeline map: which step produces which result
+## Data
 
-| Step | Script(s) | Produces |
-|---|---|---|
-| 1 | `s01_prepare_data.py` | expression and PFI labels for 519 patients |
-| 2 | `s02_splits.py` | held-out test set and 5 × 5 cross-validation folds |
-| 3–4 | `s03_cv.py`, `s04_summarise_cv.py` | every model in cross-validation; paired comparisons (Fig. 2, T1) |
-| 5 | `s05_test.py` | held-out test set (Fig. 2, T1, T2) |
-| 6–7 | `s03_cv.py` variants, `rev*_run.sh`, `s06_robustness.py` | sensitivity analyses (Fig. S2, T3) |
-| 7 | `s10_null_distribution.py` | 50 seeds vs 50 rewirings (Fig. 4b) |
-| 7 | `s11*_positive_control*.py`, `s14`–`s17` | positive controls on HNSC and pan-cancer expression (Figs. 3b, 4a, 5) |
-| 7 | `s20_rev11_checks.py`, `s17_rev8_checks.py` | graph swap after training (Fig. 3a) |
-| 8 | `s07_interpret.py`, `s12`, `s13` | integrated-gradient attributions, modules, enrichment (Fig. 6) |
-| 9 | `s08`, `s09`, `s19`, `s21`, `s22` | tables, boundary map (Fig. 5, T4, T5) and all figures |
-| – | `s23_export_tables.py` | the CSV tables in `tables/` |
+All data are public. TCGA-HNSC expression and clinical data come from the UCSC Xena hub and the TCGA Pan-Cancer
+Clinical Data Resource; the gene networks come from STRING v12 and Reactome. The exact download links are in
+[`scripts/download_data.sh`](scripts/download_data.sh).
 
-## Data sources
+## Limitations
 
-All inputs are open access; exact URLs are in [`scripts/download_data.sh`](scripts/download_data.sh).
+One public cohort and one endpoint, without an external validation cohort; small gains (a few hundredths of the
+C-index) cannot be ruled out; the simulations cover the signal types we tested, not every possible one.
 
-| Data | Source |
-|---|---|
-| TCGA-HNSC RNA-seq (HiSeqV2), clinical matrix, survival | UCSC Xena |
-| TCGA Pan-Cancer Clinical Data Resource (PFI), EB++ pan-cancer expression | NCI Genomic Data Commons |
-| STRING v12 human protein links (combined and detailed scores) | string-db.org |
-| Reactome pathways (GMT) | reactome.org |
+## Citation and licence
 
-## Citation
-
-If you use this code, please cite it using the metadata in [`CITATION.cff`](CITATION.cff) (GitHub shows a
-"Cite this repository" button). A manuscript describing the study is in preparation.
-
-## License
-
-Code released under the [MIT License](LICENSE). The input data remain under the terms of their providers.
+A manuscript describing this study is being submitted for peer review. Until it is published, please cite this
+repository with the metadata in [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button).
+The code is released under the [MIT License](LICENSE); the input data remain under the terms of their providers.

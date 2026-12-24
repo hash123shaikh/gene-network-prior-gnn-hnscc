@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.1 (2026-12-24)
+
+Documentation only; code and results unchanged.
+
+- Rewrote the README in plain language: the question, the answer, how the study works, and what it means in practice.
+- Added a short README to every folder (`figures/`, `tables/`, `code/`, `data/`, `outputs/`, `scripts/`).
+- Updated the figures to their final versions.
+
 ## v1.0.0 (2026-12-24)
 
 First public release, accompanying the manuscript in preparation.
