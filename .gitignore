@@ -1,0 +1,15 @@
+# raw and processed data are downloaded or rebuilt (see scripts/download_data.sh)
+data/raw/*
+!data/raw/SHA256SUMS
+data/processed/*
+!data/processed/splits.csv
+# large intermediate outputs and logs
+outputs/**/*.npy
+outputs/**/*.npz
+outputs/**/*.pkl
+outputs/logs/
+# generated figures and LaTeX tables
+results/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

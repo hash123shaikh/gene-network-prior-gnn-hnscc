@@ -1,0 +1,2111 @@
+list,pathway,k,K,n,p,fdr
+gcn_empty,Signaling by NTRK1 (TRKA),3,7,100,0.0036663653294911483,1.0
+gcn_empty,Signaling by NTRKs,3,10,100,0.011259923465288401,1.0
+gcn_empty,EPH-Ephrin signaling,3,11,100,0.014927068832783899,1.0
+gcn_empty,NGF-stimulated transcription,2,5,100,0.022420596511256902,1.0
+gcn_empty,Nuclear Events (kinase and transcription factor activation),2,5,100,0.022420596511256902,1.0
+gcn_empty,Physiological factors,2,5,100,0.022420596511256902,1.0
+gcn_empty,Cardiogenesis,2,6,100,0.032544022871960995,1.0
+gcn_empty,SARS-CoV-2 activates/modulates innate and adaptive immune responses,2,6,100,0.032544022871960995,1.0
+gcn_empty,Signaling by BMP,2,6,100,0.032544022871960995,1.0
+gcn_empty,EPH-ephrin mediated repulsion of cells,2,7,100,0.044095085888948934,1.0
+gcn_empty,Formation of the nephric duct,2,7,100,0.044095085888948934,1.0
+gcn_empty,ESR-mediated signaling,3,17,100,0.04950246805650921,1.0
+gcn_empty,Neurotransmitter release cycle,2,8,100,0.05690867101358056,1.0
+gcn_empty,SARS-CoV-2-host interactions,2,8,100,0.05690867101358056,1.0
+gcn_empty,Negative regulation of the PI3K/AKT network,3,18,100,0.05730837472827422,1.0
+gcn_empty,"PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",3,18,100,0.05730837472827422,1.0
+gcn_empty,Gastrulation,3,19,100,0.06566024195118625,1.0
+gcn_empty,Extra-nuclear estrogen signaling,2,9,100,0.07083232576174596,1.0
+gcn_empty,PIP3 activates AKT signaling,3,20,100,0.07453761936340698,1.0
+gcn_empty,Transmission across Chemical Synapses,5,53,100,0.12190675418473446,1.0
+gcn_empty,Cargo recognition for clathrin-mediated endocytosis,2,13,100,0.13497648331469503,1.0
+gcn_empty,Clathrin-mediated endocytosis,2,13,100,0.13497648331469503,1.0
+gcn_empty,Neurexins and neuroligins,2,13,100,0.13497648331469503,1.0
+gcn_empty,Cell-cell junction organization,3,28,100,0.16154133966890635,1.0
+gcn_empty,Constitutive Signaling by Aberrant PI3K in Cancer,2,15,100,0.17054403569930393,1.0
+gcn_empty,PI3K/AKT Signaling in Cancer,2,15,100,0.17054403569930393,1.0
+gcn_empty,TCF dependent signaling in response to WNT,2,15,100,0.17054403569930393,1.0
+gcn_empty,Peptide ligand-binding receptors,4,46,100,0.19508838590332675,1.0
+gcn_empty,Cell junction organization,3,31,100,0.19973336780276033,1.0
+gcn_empty,Bacterial Infection Pathways,2,17,100,0.20745259999640672,1.0
+gcn_empty,Protein-protein interactions at synapses,2,18,100,0.22622062815492333,1.0
+gcn_empty,Signaling by TGFB family members,2,18,100,0.22622062815492333,1.0
+gcn_empty,Phase I - Functionalization of compounds,3,33,100,0.226297382273338,1.0
+gcn_empty,Digestion,1,5,100,0.22642297620423327,1.0
+gcn_empty,"Glutamate binding, activation of AMPA receptors and synaptic plasticity",1,5,100,0.22642297620423327,1.0
+gcn_empty,"Incretin synthesis, secretion, and inactivation",1,5,100,0.22642297620423327,1.0
+gcn_empty,LGI-ADAM interactions,1,5,100,0.22642297620423327,1.0
+gcn_empty,Regulation of RUNX2 expression and activity,1,5,100,0.22642297620423327,1.0
+gcn_empty,Senescence-Associated Secretory Phenotype (SASP),1,5,100,0.22642297620423327,1.0
+gcn_empty,Somatic hypermutation of immunoglobulin genes,1,5,100,0.22642297620423327,1.0
+gcn_empty,Synaptic adhesion-like molecules,1,5,100,0.22642297620423327,1.0
+gcn_empty,Trafficking of AMPA receptors,1,5,100,0.22642297620423327,1.0
+gcn_empty,Adherens junctions interactions,2,19,100,0.24511008535536305,1.0
+gcn_empty,Cellular Senescence,1,6,100,0.2651987668706878,1.0
+gcn_empty,Death Receptor Signaling,1,6,100,0.2651987668706878,1.0
+gcn_empty,Digestion and absorption,1,6,100,0.2651987668706878,1.0
+gcn_empty,ER to Golgi Anterograde Transport,1,6,100,0.2651987668706878,1.0
+gcn_empty,ER-Phagosome pathway,1,6,100,0.2651987668706878,1.0
+gcn_empty,KEAP1-NFE2L2 pathway,1,6,100,0.2651987668706878,1.0
+gcn_empty,Negative regulation of TCF-dependent signaling by WNT ligand antagonists,1,6,100,0.2651987668706878,1.0
+gcn_empty,Nuclear events mediated by NFE2L2,1,6,100,0.2651987668706878,1.0
+gcn_empty,Regulation of Expression and Function of Type II Classical Cadherins,1,6,100,0.2651987668706878,1.0
+gcn_empty,Regulation of PD-L1(CD274) expression,1,6,100,0.2651987668706878,1.0
+gcn_empty,Selenoamino acid metabolism,1,6,100,0.2651987668706878,1.0
+gcn_empty,Ub-specific processing proteases,1,6,100,0.2651987668706878,1.0
+gcn_empty,Signaling by Nuclear Receptors,3,36,100,0.2672901502243321,1.0
+gcn_empty,Assembly of collagen fibrils and other multimeric structures,2,21,100,0.28302515355358676,1.0
+gcn_empty,Phospholipid metabolism,2,21,100,0.28302515355358676,1.0
+gcn_empty,Kidney development,2,22,100,0.3019498770416954,1.0
+gcn_empty,Anchoring fibril formation,1,7,100,0.30204938036764417,1.0
+gcn_empty,Antigen processing-Cross presentation,1,7,100,0.30204938036764417,1.0
+gcn_empty,Factors involved in megakaryocyte development and platelet production,1,7,100,0.30204938036764417,1.0
+gcn_empty,Metabolic disorders of biological oxidation enzymes,1,7,100,0.30204938036764417,1.0
+gcn_empty,Myogenesis,1,7,100,0.30204938036764417,1.0
+gcn_empty,Ras activation upon Ca2+ influx through NMDA receptor,1,7,100,0.30204938036764417,1.0
+gcn_empty,Regulation of TP53 Activity,1,7,100,0.30204938036764417,1.0
+gcn_empty,Scavenging by Class A Receptors,1,7,100,0.30204938036764417,1.0
+gcn_empty,Transcriptional regulation of testis differentiation,1,7,100,0.30204938036764417,1.0
+gcn_empty,Biological oxidations,4,56,100,0.30602530434415626,1.0
+gcn_empty,Neurotransmitter receptors and postsynaptic signal transmission,3,39,100,0.30909804075033603,1.0
+gcn_empty,Post-translational protein phosphorylation,2,23,100,0.32079350368400317,1.0
+gcn_empty,CREB1 phosphorylation through NMDA receptor-mediated activation of RAS signaling,1,8,100,0.337069481703939,1.0
+gcn_empty,Complement cascade,1,8,100,0.337069481703939,1.0
+gcn_empty,Crosslinking of collagen fibrils,1,8,100,0.337069481703939,1.0
+gcn_empty,Dengue Virus-Host Interactions,1,8,100,0.337069481703939,1.0
+gcn_empty,EPHA-mediated growth cone collapse,1,8,100,0.337069481703939,1.0
+gcn_empty,Inositol phosphate metabolism,1,8,100,0.337069481703939,1.0
+gcn_empty,Interferon alpha/beta signaling,1,8,100,0.337069481703939,1.0
+gcn_empty,Negative regulation of NMDA receptor-mediated neuronal transmission,1,8,100,0.337069481703939,1.0
+gcn_empty,Paracetamol ADME,1,8,100,0.337069481703939,1.0
+gcn_empty,Regulation of TLR by endogenous ligand,1,8,100,0.337069481703939,1.0
+gcn_empty,Semaphorin interactions,1,8,100,0.337069481703939,1.0
+gcn_empty,Tight junction interactions,1,8,100,0.337069481703939,1.0
+gcn_empty,Transcriptional Regulation by MECP2,1,8,100,0.337069481703939,1.0
+gcn_empty,Transcriptional regulation of pluripotent stem cells,1,8,100,0.337069481703939,1.0
+gcn_empty,Chemokine receptors bind chemokines,2,24,100,0.3395171210243401,1.0
+gcn_empty,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,2,24,100,0.3395171210243401,1.0
+gcn_empty,Cardiac conduction,3,42,100,0.3511525808799539,1.0
+gcn_empty,Deubiquitination,1,9,100,0.3703491261967131,1.0
+gcn_empty,Estrogen-dependent gene expression,1,9,100,0.3703491261967131,1.0
+gcn_empty,Neddylation,1,9,100,0.3703491261967131,1.0
+gcn_empty,Toll Like Receptor 4 (TLR4) Cascade,1,9,100,0.3703491261967131,1.0
+gcn_empty,Transport to the Golgi and subsequent modification,1,9,100,0.3703491261967131,1.0
+gcn_empty,"Unblocking of NMDA receptors, glutamate binding and activation",1,9,100,0.3703491261967131,1.0
+gcn_empty,Interleukin-4 and Interleukin-13 signaling,2,26,100,0.3764684686896424,1.0
+gcn_empty,RAF/MAP kinase cascade,2,26,100,0.3764684686896424,1.0
+gcn_empty,Collagen formation,2,27,100,0.3946372908819736,1.0
+gcn_empty,Activation of Matrix Metalloproteinases,1,10,100,0.4019739817368079,1.0
+gcn_empty,Co-inhibition by PD-1,1,10,100,0.4019739817368079,1.0
+gcn_empty,Developmental Cell Lineages,1,10,100,0.4019739817368079,1.0
+gcn_empty,Long-term potentiation,1,10,100,0.4019739817368079,1.0
+gcn_empty,Regulation of T cell activation by CD28 family,1,10,100,0.4019739817368079,1.0
+gcn_empty,SLC-mediated transport of organic anions,1,10,100,0.4019739817368079,1.0
+gcn_empty,MAPK1/MAPK3 signaling,2,28,100,0.412567748667594,1.0
+gcn_empty,Assembly and cell surface presentation of NMDA receptors,1,11,100,0.432025540443501,1.0
+gcn_empty,Transcriptional regulation by RUNX2,1,11,100,0.432025540443501,1.0
+gcn_empty,Cellular response to chemical stress,1,12,100,0.46058132021004183,1.0
+gcn_empty,Dectin-2 family,1,12,100,0.46058132021004183,1.0
+gcn_empty,GABA receptor activation,1,12,100,0.46058132021004183,1.0
+gcn_empty,Regulation of Homotypic Cell-Cell Adhesion,1,12,100,0.46058132021004183,1.0
+gcn_empty,Toll-like Receptor Cascades,1,12,100,0.46058132021004183,1.0
+gcn_empty,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs),2,31,100,0.464726131002128,1.0
+gcn_empty,Phase 0 - rapid depolarisation,1,13,100,0.48771505661798736,1.0
+gcn_empty,C-type lectin receptors (CLRs),1,14,100,0.5134968856759649,1.0
+gcn_empty,Signaling by ERBB4,1,14,100,0.5134968856759649,1.0
+gcn_empty,Binding and Uptake of Ligands by Scavenger Receptors,1,15,100,0.537993517817155,1.0
+gcn_empty,Interleukin-10 signaling,1,15,100,0.537993517817155,1.0
+gcn_empty,Post NMDA receptor activation events,1,15,100,0.537993517817155,1.0
+gcn_empty,Metabolism of steroids,1,16,100,0.5612684035694393,1.0
+gcn_empty,Interferon gamma signaling,1,17,100,0.5833818912927538,1.0
+gcn_empty,Peptide hormone metabolism,1,17,100,0.5833818912927538,1.0
+gcn_empty,Activation of NMDA receptors and postsynaptic events,1,18,100,0.6043913773596853,1.0
+gcn_empty,Degradation of the extracellular matrix,2,41,100,0.61726550141486,1.0
+gcn_empty,Collagen biosynthesis and modifying enzymes,1,22,100,0.6784417305617423,1.0
+gcn_empty,Cytochrome P450 - arranged by substrate type,1,22,100,0.6784417305617423,1.0
+gcn_empty,Muscle contraction,3,70,100,0.6911368665448963,1.0
+gcn_empty,Phase II - Conjugation of compounds,1,23,100,0.6946984681470938,1.0
+gcn_empty,Collagen degradation,1,24,100,0.7101411354133006,1.0
+gcn_empty,G alpha (q) signalling events,1,24,100,0.7101411354133006,1.0
+gcn_empty,Drug ADME,1,28,100,0.7645494100694211,1.0
+gcn_empty,Diseases of metabolism,1,46,100,0.9081097099819414,1.0
+gcn_empty,SLC-mediated transmembrane transport,1,46,100,0.9081097099819414,1.0
+gcn_empty,Formation of the cornified envelope,1,77,100,0.9822018384089393,1.0
+gcn_empty,Keratinization,1,77,100,0.9822018384089393,1.0
+gcn_empty,ABC transporter disorders,0,5,100,1.0,1.0
+gcn_empty,ABC-family protein mediated transport,0,8,100,1.0,1.0
+gcn_empty,ATP-dependent chromatin remodelers,0,6,100,1.0,1.0
+gcn_empty,Acetylcholine binding and downstream events,0,5,100,1.0,1.0
+gcn_empty,Activation of GABAB receptors,0,6,100,1.0,1.0
+gcn_empty,Activation of HOX genes during differentiation,0,6,100,1.0,1.0
+gcn_empty,Activation of STAT3 by cadherin engagement,0,5,100,1.0,1.0
+gcn_empty,Activation of anterior HOX genes in hindbrain development during early embryogenesis,0,6,100,1.0,1.0
+gcn_empty,Acyl chain remodelling of PC,0,8,100,1.0,1.0
+gcn_empty,Acyl chain remodelling of PE,0,8,100,1.0,1.0
+gcn_empty,Acyl chain remodelling of PG,0,7,100,1.0,1.0
+gcn_empty,Acyl chain remodelling of PI,0,7,100,1.0,1.0
+gcn_empty,Acyl chain remodelling of PS,0,7,100,1.0,1.0
+gcn_empty,Adipogenesis,0,9,100,1.0,1.0
+gcn_empty,Amine ligand-binding receptors,0,6,100,1.0,1.0
+gcn_empty,Amino acid transport across the plasma membrane,0,7,100,1.0,1.0
+gcn_empty,Amyloid fiber formation,0,8,100,1.0,1.0
+gcn_empty,Anti-inflammatory response favouring Leishmania parasite infection,0,6,100,1.0,1.0
+gcn_empty,Antigen activates B Cell Receptor (BCR) leading to generation of second messengers,0,5,100,1.0,1.0
+gcn_empty,Antigen processing: Ubiquitination & Proteasome degradation,0,7,100,1.0,1.0
+gcn_empty,Antimicrobial mechanism of IFN-stimulated genes,0,11,100,1.0,1.0
+gcn_empty,Antimicrobial peptides,0,20,100,1.0,1.0
+gcn_empty,Apoptosis,0,6,100,1.0,1.0
+gcn_empty,Aquaporin-mediated transport,0,6,100,1.0,1.0
+gcn_empty,Arachidonate metabolism,0,21,100,1.0,1.0
+gcn_empty,Aspirin ADME,0,13,100,1.0,1.0
+gcn_empty,Assembly of the 9+2 motile cilia,0,13,100,1.0,1.0
+gcn_empty,Assembly of the epithelial motile cilia,0,10,100,1.0,1.0
+gcn_empty,Attachment and Entry_9694614,0,5,100,1.0,1.0
+gcn_empty,Attachment of bacteria to epithelial cells,0,7,100,1.0,1.0
+gcn_empty,Autophagy,0,8,100,1.0,1.0
+gcn_empty,Azathioprine ADME,0,5,100,1.0,1.0
+gcn_empty,Beta-catenin independent WNT signaling,0,9,100,1.0,1.0
+gcn_empty,Bile acid and bile salt metabolism,0,9,100,1.0,1.0
+gcn_empty,Biofilm formation,0,7,100,1.0,1.0
+gcn_empty,Biosynthesis of DHA-derived SPMs,0,7,100,1.0,1.0
+gcn_empty,Biosynthesis of specialized proresolving mediators (SPMs),0,7,100,1.0,1.0
+gcn_empty,Blood group systems biosynthesis,0,5,100,1.0,1.0
+gcn_empty,CHD chromatin remodelers,0,5,100,1.0,1.0
+gcn_empty,COPI-mediated anterograde transport,0,5,100,1.0,1.0
+gcn_empty,CS/DS degradation,0,5,100,1.0,1.0
+gcn_empty,Ca-dependent events,0,6,100,1.0,1.0
+gcn_empty,Ca2+ pathway,0,5,100,1.0,1.0
+gcn_empty,CaM pathway,0,5,100,1.0,1.0
+gcn_empty,Calmodulin induced events,0,5,100,1.0,1.0
+gcn_empty,Cell surface interactions at the vascular wall,0,23,100,1.0,1.0
+gcn_empty,Cellular response to heat stress,0,7,100,1.0,1.0
+gcn_empty,Cellular response to starvation,0,5,100,1.0,1.0
+gcn_empty,Cellular responses to mechanical stimuli,0,7,100,1.0,1.0
+gcn_empty,Chondroitin sulfate/dermatan sulfate metabolism,0,6,100,1.0,1.0
+gcn_empty,Chromatin modifying enzymes,0,6,100,1.0,1.0
+gcn_empty,Circadian clock,0,7,100,1.0,1.0
+gcn_empty,Class B/2 (Secretin family receptors),0,12,100,1.0,1.0
+gcn_empty,Coagulation pathway,0,12,100,1.0,1.0
+gcn_empty,Collagen chain trimerization,0,18,100,1.0,1.0
+gcn_empty,Cotranslational targeting of proteins to the endoplasmic reticulum,0,6,100,1.0,1.0
+gcn_empty,Cytoprotection by HMOX1,0,5,100,1.0,1.0
+gcn_empty,DAG and IP3 signaling,0,5,100,1.0,1.0
+gcn_empty,Defective B3GALT6 causes EDSP2 and SEMDJL1,0,6,100,1.0,1.0
+gcn_empty,Defective B3GALTL causes PpS,0,9,100,1.0,1.0
+gcn_empty,Defective B3GAT3 causes JDSSDHD,0,6,100,1.0,1.0
+gcn_empty,"Defective B4GALT7 causes EDS, progeroid type",0,6,100,1.0,1.0
+gcn_empty,Defective C1GALT1C1 causes TNPS,0,11,100,1.0,1.0
+gcn_empty,Defective GALNT12 causes CRCS1,0,11,100,1.0,1.0
+gcn_empty,Defective GALNT3 causes HFTC,0,11,100,1.0,1.0
+gcn_empty,Developmental Cell Lineages of the Endocrine Pancreas,0,8,100,1.0,1.0
+gcn_empty,Developmental Cell Lineages of the Exocrine Pancreas,0,8,100,1.0,1.0
+gcn_empty,Developmental Lineage of Pancreatic Ductal Cells,0,7,100,1.0,1.0
+gcn_empty,Developmental Lineage of Pancreatic Endocrine Mid Progenitor Cells,0,8,100,1.0,1.0
+gcn_empty,Differentiation of T cells,0,5,100,1.0,1.0
+gcn_empty,Diseases associated with O-glycosylation of proteins,0,20,100,1.0,1.0
+gcn_empty,Diseases associated with glycosaminoglycan metabolism,0,10,100,1.0,1.0
+gcn_empty,Diseases associated with the TLR signaling cascade,0,7,100,1.0,1.0
+gcn_empty,Diseases associated with visual transduction,0,5,100,1.0,1.0
+gcn_empty,Diseases of Immune System,0,7,100,1.0,1.0
+gcn_empty,Diseases of glycosylation,0,30,100,1.0,1.0
+gcn_empty,Diseases of the neuronal system,0,5,100,1.0,1.0
+gcn_empty,Disorders of transmembrane transporters,0,17,100,1.0,1.0
+gcn_empty,Downregulation of ERBB2 signaling,0,5,100,1.0,1.0
+gcn_empty,Downstream TCR signaling,0,5,100,1.0,1.0
+gcn_empty,ECM proteoglycans,0,24,100,1.0,1.0
+gcn_empty,ERBB2 Activates PTK6 Signaling,0,5,100,1.0,1.0
+gcn_empty,ERBB2 Regulates Cell Motility,0,5,100,1.0,1.0
+gcn_empty,Early SARS-CoV-2 Infection Events,0,5,100,1.0,1.0
+gcn_empty,Eicosanoids,0,7,100,1.0,1.0
+gcn_empty,Elastic fibre formation,0,11,100,1.0,1.0
+gcn_empty,Endogenous sterols,0,5,100,1.0,1.0
+gcn_empty,Epigenetic regulation by WDR5-containing histone modifying complexes,0,6,100,1.0,1.0
+gcn_empty,Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes,0,6,100,1.0,1.0
+gcn_empty,Epigenetic regulation of gene expression,0,7,100,1.0,1.0
+gcn_empty,Epigenetic regulation of gene expression by MLL3 and MLL4 complexes,0,6,100,1.0,1.0
+gcn_empty,Eukaryotic Translation Elongation,0,5,100,1.0,1.0
+gcn_empty,FOXO-mediated transcription,0,7,100,1.0,1.0
+gcn_empty,"FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes",0,5,100,1.0,1.0
+gcn_empty,Fatty acid metabolism,0,27,100,1.0,1.0
+gcn_empty,Fatty acids,0,8,100,1.0,1.0
+gcn_empty,Fibrin formation,0,5,100,1.0,1.0
+gcn_empty,Fibronectin matrix formation,0,10,100,1.0,1.0
+gcn_empty,Formation of the dystrophin-glycoprotein complex (DGC),0,7,100,1.0,1.0
+gcn_empty,Formation of the ureteric bud,0,13,100,1.0,1.0
+gcn_empty,G alpha (s) signalling events,0,15,100,1.0,1.0
+gcn_empty,G alpha (z) signalling events,0,8,100,1.0,1.0
+gcn_empty,G-protein mediated events,0,7,100,1.0,1.0
+gcn_empty,GABA B receptor activation,0,6,100,1.0,1.0
+gcn_empty,GRB2 events in ERBB2 signaling,0,5,100,1.0,1.0
+gcn_empty,Gap junction assembly,0,6,100,1.0,1.0
+gcn_empty,Gap junction trafficking,0,6,100,1.0,1.0
+gcn_empty,Gap junction trafficking and regulation,0,6,100,1.0,1.0
+gcn_empty,Generation of second messenger molecules,0,5,100,1.0,1.0
+gcn_empty,Glucose metabolism,0,7,100,1.0,1.0
+gcn_empty,Glucuronidation,0,8,100,1.0,1.0
+gcn_empty,Glutathione conjugation,0,8,100,1.0,1.0
+gcn_empty,Glycerophospholipid biosynthesis,0,17,100,1.0,1.0
+gcn_empty,Glycosaminoglycan metabolism,0,20,100,1.0,1.0
+gcn_empty,Glycosaminoglycan-protein linkage region biosynthesis,0,6,100,1.0,1.0
+gcn_empty,Glycosphingolipid metabolism,0,6,100,1.0,1.0
+gcn_empty,Golgi-to-ER retrograde transport,0,6,100,1.0,1.0
+gcn_empty,HS-GAG biosynthesis,0,8,100,1.0,1.0
+gcn_empty,HSF1-dependent transactivation,0,6,100,1.0,1.0
+gcn_empty,HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand,0,5,100,1.0,1.0
+gcn_empty,Hedgehog 'off' state,0,5,100,1.0,1.0
+gcn_empty,Heparan sulfate/heparin (HS-GAG) metabolism,0,8,100,1.0,1.0
+gcn_empty,IL-6-type cytokine receptor ligand interactions,0,5,100,1.0,1.0
+gcn_empty,IRAK4 deficiency (TLR2/4),0,5,100,1.0,1.0
+gcn_empty,Induction of Cell-Cell Fusion,0,5,100,1.0,1.0
+gcn_empty,Infection with Enterobacteria,0,11,100,1.0,1.0
+gcn_empty,Influenza Infection,0,6,100,1.0,1.0
+gcn_empty,Influenza Viral RNA Transcription and Replication,0,5,100,1.0,1.0
+gcn_empty,Integration of energy metabolism,0,12,100,1.0,1.0
+gcn_empty,Integrin cell surface interactions,0,23,100,1.0,1.0
+gcn_empty,Interaction between L1 and Ankyrins,0,10,100,1.0,1.0
+gcn_empty,Interleukin-1 family signaling,0,9,100,1.0,1.0
+gcn_empty,Interleukin-1 signaling,0,5,100,1.0,1.0
+gcn_empty,Interleukin-12 family signaling,0,6,100,1.0,1.0
+gcn_empty,Interleukin-20 family signaling,0,5,100,1.0,1.0
+gcn_empty,Interleukin-6 family signaling,0,6,100,1.0,1.0
+gcn_empty,Intra-Golgi and retrograde Golgi-to-ER traffic,0,7,100,1.0,1.0
+gcn_empty,Inwardly rectifying K+ channels,0,5,100,1.0,1.0
+gcn_empty,Ion channel transport,0,41,100,1.0,1.0
+gcn_empty,Ion homeostasis,0,20,100,1.0,1.0
+gcn_empty,Ion transport by P-type ATPases,0,15,100,1.0,1.0
+gcn_empty,Iron uptake and transport,0,6,100,1.0,1.0
+gcn_empty,Keratan sulfate degradation,0,5,100,1.0,1.0
+gcn_empty,Keratan sulfate/keratin metabolism,0,6,100,1.0,1.0
+gcn_empty,L1CAM interactions,0,17,100,1.0,1.0
+gcn_empty,Late SARS-CoV-2 Infection Events,0,8,100,1.0,1.0
+gcn_empty,Leishmania infection,0,11,100,1.0,1.0
+gcn_empty,Leishmania parasite growth and survival,0,6,100,1.0,1.0
+gcn_empty,MET activates PTK2 signaling,0,7,100,1.0,1.0
+gcn_empty,MET promotes cell motility,0,7,100,1.0,1.0
+gcn_empty,MHC class II antigen presentation,0,7,100,1.0,1.0
+gcn_empty,MITF-M-dependent gene expression,0,12,100,1.0,1.0
+gcn_empty,MITF-M-regulated melanocyte development,0,16,100,1.0,1.0
+gcn_empty,MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis,0,6,100,1.0,1.0
+gcn_empty,Macroautophagy,0,6,100,1.0,1.0
+gcn_empty,Meiosis,0,5,100,1.0,1.0
+gcn_empty,Metabolism of Angiotensinogen to Angiotensins,0,7,100,1.0,1.0
+gcn_empty,Metabolism of carbohydrates and carbohydrate derivatives,0,37,100,1.0,1.0
+gcn_empty,Metabolism of fat-soluble vitamins,0,10,100,1.0,1.0
+gcn_empty,Metabolism of nucleotides,0,6,100,1.0,1.0
+gcn_empty,Metabolism of steroid hormones,0,6,100,1.0,1.0
+gcn_empty,Metabolism of vitamins and cofactors,0,20,100,1.0,1.0
+gcn_empty,Metabolism of water-soluble vitamins and cofactors,0,9,100,1.0,1.0
+gcn_empty,Metal ion SLC transporters,0,8,100,1.0,1.0
+gcn_empty,Miscellaneous substrates,0,6,100,1.0,1.0
+gcn_empty,Miscellaneous transport and binding events,0,6,100,1.0,1.0
+gcn_empty,Molecules associated with elastic fibres,0,10,100,1.0,1.0
+gcn_empty,MyD88 deficiency (TLR2/4),0,5,100,1.0,1.0
+gcn_empty,MyD88:MAL(TIRAP) cascade initiated on plasma membrane,0,7,100,1.0,1.0
+gcn_empty,NCAM signaling for neurite out-growth,0,13,100,1.0,1.0
+gcn_empty,NCAM1 interactions,0,13,100,1.0,1.0
+gcn_empty,NR1H2 and NR1H3-mediated signaling,0,6,100,1.0,1.0
+gcn_empty,Non-integrin membrane-ECM interactions,0,20,100,1.0,1.0
+gcn_empty,Nuclear Receptor transcription pathway,0,12,100,1.0,1.0
+gcn_empty,Nuclear signaling by ERBB4,0,9,100,1.0,1.0
+gcn_empty,O-glycosylation of TSR domain-containing proteins,0,9,100,1.0,1.0
+gcn_empty,O-linked glycosylation,0,28,100,1.0,1.0
+gcn_empty,O-linked glycosylation of mucins,0,16,100,1.0,1.0
+gcn_empty,Oncogenic MAPK signaling,0,6,100,1.0,1.0
+gcn_empty,Opioid Signalling,0,10,100,1.0,1.0
+gcn_empty,PCP/CE pathway,0,5,100,1.0,1.0
+gcn_empty,PI3K events in ERBB2 signaling,0,5,100,1.0,1.0
+gcn_empty,PLC beta mediated events,0,7,100,1.0,1.0
+gcn_empty,PPARA activates gene expression,0,9,100,1.0,1.0
+gcn_empty,Paradoxical activation of RAF signaling by kinase inactive BRAF,0,5,100,1.0,1.0
+gcn_empty,Parasitic Infection Pathways,0,11,100,1.0,1.0
+gcn_empty,"Plasma lipoprotein assembly, remodeling, and clearance",0,9,100,1.0,1.0
+gcn_empty,Plasma lipoprotein clearance,0,5,100,1.0,1.0
+gcn_empty,Plasma lipoprotein remodeling,0,5,100,1.0,1.0
+gcn_empty,Platelet Aggregation (Plug Formation),0,7,100,1.0,1.0
+gcn_empty,"Platelet activation, signaling and aggregation",0,30,100,1.0,1.0
+gcn_empty,Platelet degranulation,0,21,100,1.0,1.0
+gcn_empty,Platelet homeostasis,0,10,100,1.0,1.0
+gcn_empty,Post-translational modification: synthesis of GPI-anchored proteins,0,26,100,1.0,1.0
+gcn_empty,Postsynaptic nicotinic acetylcholine receptors,0,5,100,1.0,1.0
+gcn_empty,Potassium Channels,0,20,100,1.0,1.0
+gcn_empty,Potential therapeutics for SARS,0,8,100,1.0,1.0
+gcn_empty,Processing of antigen in germinal center B cells,0,6,100,1.0,1.0
+gcn_empty,Programmed Cell Death,0,8,100,1.0,1.0
+gcn_empty,RA biosynthesis pathway,0,9,100,1.0,1.0
+gcn_empty,RHO GTPase Effectors,0,8,100,1.0,1.0
+gcn_empty,ROS and RNS production in phagocytes,0,5,100,1.0,1.0
+gcn_empty,RSV-host interactions,0,5,100,1.0,1.0
+gcn_empty,Regulation of CDH1 Expression and Function,0,6,100,1.0,1.0
+gcn_empty,Regulation of Complement cascade,0,5,100,1.0,1.0
+gcn_empty,Regulation of Expression and Function of Type I Classical Cadherins,0,6,100,1.0,1.0
+gcn_empty,Regulation of MITF-M-dependent genes involved in pigmentation,0,5,100,1.0,1.0
+gcn_empty,Regulation of beta-cell development,0,6,100,1.0,1.0
+gcn_empty,Regulation of clotting cascade,0,10,100,1.0,1.0
+gcn_empty,Regulation of expression of SLITs and ROBOs,0,11,100,1.0,1.0
+gcn_empty,Regulation of gene expression in beta cells,0,5,100,1.0,1.0
+gcn_empty,Regulation of insulin secretion,0,8,100,1.0,1.0
+gcn_empty,Regulation of lipid metabolism by PPARalpha,0,9,100,1.0,1.0
+gcn_empty,Reproduction,0,5,100,1.0,1.0
+gcn_empty,Respiratory Syncytial Virus Infection Pathway,0,5,100,1.0,1.0
+gcn_empty,Response of endothelial cells to shear stress,0,5,100,1.0,1.0
+gcn_empty,Response to elevated platelet cytosolic Ca2+,0,21,100,1.0,1.0
+gcn_empty,Retinoid cycle disease events,0,5,100,1.0,1.0
+gcn_empty,Retinoid metabolism and transport,0,10,100,1.0,1.0
+gcn_empty,SARS-CoV-1 Infection,0,6,100,1.0,1.0
+gcn_empty,SHC1 events in ERBB2 signaling,0,5,100,1.0,1.0
+gcn_empty,SLC transporter disorders,0,12,100,1.0,1.0
+gcn_empty,SLC-mediated transport of amino acids,0,8,100,1.0,1.0
+gcn_empty,SLC-mediated transport of inorganic anions,0,5,100,1.0,1.0
+gcn_empty,SLC-mediated transport of neurotransmitters,0,7,100,1.0,1.0
+gcn_empty,SUMO E3 ligases SUMOylate target proteins,0,10,100,1.0,1.0
+gcn_empty,SUMOylation,0,10,100,1.0,1.0
+gcn_empty,SUMOylation of intracellular receptors,0,6,100,1.0,1.0
+gcn_empty,Scavenging of heme from plasma,0,5,100,1.0,1.0
+gcn_empty,Selective autophagy,0,5,100,1.0,1.0
+gcn_empty,"Sensory perception of sweet, bitter, and umami (glutamate) taste",0,6,100,1.0,1.0
+gcn_empty,Sensory perception of taste,0,10,100,1.0,1.0
+gcn_empty,Sensory processing of sound,0,10,100,1.0,1.0
+gcn_empty,Sensory processing of sound by inner hair cells of the cochlea,0,9,100,1.0,1.0
+gcn_empty,Sensory processing of sound by outer hair cells of the cochlea,0,9,100,1.0,1.0
+gcn_empty,Signaling by BRAF and RAF1 fusions,0,5,100,1.0,1.0
+gcn_empty,Signaling by ERBB2,0,5,100,1.0,1.0
+gcn_empty,Signaling by ERBB2 KD Mutants,0,5,100,1.0,1.0
+gcn_empty,Signaling by ERBB2 TMD/JMD mutants,0,5,100,1.0,1.0
+gcn_empty,Signaling by ERBB2 in Cancer,0,5,100,1.0,1.0
+gcn_empty,Signaling by FGFR,0,6,100,1.0,1.0
+gcn_empty,Signaling by Hedgehog,0,10,100,1.0,1.0
+gcn_empty,Signaling by MET,0,9,100,1.0,1.0
+gcn_empty,Signaling by NOTCH,0,12,100,1.0,1.0
+gcn_empty,Signaling by NOTCH1,0,6,100,1.0,1.0
+gcn_empty,Signaling by Non-Receptor Tyrosine Kinases,0,5,100,1.0,1.0
+gcn_empty,Signaling by PDGF,0,10,100,1.0,1.0
+gcn_empty,Signaling by PTK6,0,5,100,1.0,1.0
+gcn_empty,Signaling by RAF1 mutants,0,5,100,1.0,1.0
+gcn_empty,Signaling by RAS mutants,0,5,100,1.0,1.0
+gcn_empty,Signaling by ROBO receptors,0,15,100,1.0,1.0
+gcn_empty,Signaling by Retinoic Acid,0,13,100,1.0,1.0
+gcn_empty,Signaling by TGF-beta Receptor Complex,0,6,100,1.0,1.0
+gcn_empty,Signaling by TGFBR3,0,6,100,1.0,1.0
+gcn_empty,Signaling by moderate kinase activity BRAF mutants,0,5,100,1.0,1.0
+gcn_empty,Signaling by the B Cell Receptor (BCR),0,6,100,1.0,1.0
+gcn_empty,Signaling downstream of RAS mutants,0,5,100,1.0,1.0
+gcn_empty,Specification of the neural plate border,0,5,100,1.0,1.0
+gcn_empty,Sphingolipid metabolism,0,11,100,1.0,1.0
+gcn_empty,Stimuli-sensing channels,0,24,100,1.0,1.0
+gcn_empty,Striated Muscle Contraction,0,25,100,1.0,1.0
+gcn_empty,Surfactant metabolism,0,6,100,1.0,1.0
+gcn_empty,Syndecan interactions,0,5,100,1.0,1.0
+gcn_empty,Synthesis of Leukotrienes (LT) and Eoxins (EX),0,6,100,1.0,1.0
+gcn_empty,Synthesis of PA,0,7,100,1.0,1.0
+gcn_empty,Synthesis of PC,0,5,100,1.0,1.0
+gcn_empty,Synthesis of Prostaglandins (PG) and Thromboxanes (TX),0,5,100,1.0,1.0
+gcn_empty,Synthesis of bile acids and bile salts,0,5,100,1.0,1.0
+gcn_empty,Synthesis of bile acids and bile salts via 24-hydroxycholesterol,0,5,100,1.0,1.0
+gcn_empty,TCR signaling,0,6,100,1.0,1.0
+gcn_empty,TGFBR3 expression,0,5,100,1.0,1.0
+gcn_empty,TNFR2 non-canonical NF-kB pathway,0,6,100,1.0,1.0
+gcn_empty,TNFs bind their physiological receptors,0,6,100,1.0,1.0
+gcn_empty,TP53 Regulates Metabolic Genes,0,6,100,1.0,1.0
+gcn_empty,Termination of O-glycan biosynthesis,0,11,100,1.0,1.0
+gcn_empty,The canonical retinoid cycle in rods (twilight vision),0,8,100,1.0,1.0
+gcn_empty,Toll Like Receptor 2 (TLR2) Cascade,0,8,100,1.0,1.0
+gcn_empty,Toll Like Receptor TLR1:TLR2 Cascade,0,8,100,1.0,1.0
+gcn_empty,Toll Like Receptor TLR6:TLR2 Cascade,0,7,100,1.0,1.0
+gcn_empty,Transcriptional and post-translational regulation of MITF-M expression and activity,0,6,100,1.0,1.0
+gcn_empty,Transcriptional regulation by RUNX1,0,11,100,1.0,1.0
+gcn_empty,Transcriptional regulation of white adipocyte differentiation,0,7,100,1.0,1.0
+gcn_empty,"Transport of vitamins, nucleosides, and related molecules",0,5,100,1.0,1.0
+gcn_empty,Triglyceride metabolism,0,5,100,1.0,1.0
+gcn_empty,Visual phototransduction,0,18,100,1.0,1.0
+gcn_empty,Voltage gated Potassium channels,0,12,100,1.0,1.0
+gcn_empty,WNT ligand biogenesis and trafficking,0,5,100,1.0,1.0
+gcn_empty,Xenobiotics,0,8,100,1.0,1.0
+gcn_shuffled,Cell surface interactions at the vascular wall,4,23,100,0.02501872783939822,1.0
+gcn_shuffled,HS-GAG biosynthesis,2,8,100,0.05690867101358056,1.0
+gcn_shuffled,Heparan sulfate/heparin (HS-GAG) metabolism,2,8,100,0.05690867101358056,1.0
+gcn_shuffled,NGF-stimulated transcription,1,5,100,0.22642297620423327,1.0
+gcn_shuffled,Nuclear Events (kinase and transcription factor activation),1,5,100,0.22642297620423327,1.0
+gcn_shuffled,Plasma lipoprotein clearance,1,5,100,0.22642297620423327,1.0
+gcn_shuffled,Regulation of RUNX2 expression and activity,1,5,100,0.22642297620423327,1.0
+gcn_shuffled,Glycosaminoglycan metabolism,2,20,100,0.2640625815766913,1.0
+gcn_shuffled,Death Receptor Signaling,1,6,100,0.2651987668706878,1.0
+gcn_shuffled,KEAP1-NFE2L2 pathway,1,6,100,0.2651987668706878,1.0
+gcn_shuffled,Nuclear events mediated by NFE2L2,1,6,100,0.2651987668706878,1.0
+gcn_shuffled,Signaling by BMP,1,6,100,0.2651987668706878,1.0
+gcn_shuffled,Ub-specific processing proteases,1,6,100,0.2651987668706878,1.0
+gcn_shuffled,Collagen biosynthesis and modifying enzymes,2,22,100,0.3019498770416954,1.0
+gcn_shuffled,Amino acid transport across the plasma membrane,1,7,100,0.30204938036764417,1.0
+gcn_shuffled,Anchoring fibril formation,1,7,100,0.30204938036764417,1.0
+gcn_shuffled,Antigen processing: Ubiquitination & Proteasome degradation,1,7,100,0.30204938036764417,1.0
+gcn_shuffled,Signaling by NTRK1 (TRKA),1,7,100,0.30204938036764417,1.0
+gcn_shuffled,Crosslinking of collagen fibrils,1,8,100,0.337069481703939,1.0
+gcn_shuffled,Inositol phosphate metabolism,1,8,100,0.337069481703939,1.0
+gcn_shuffled,SLC-mediated transport of amino acids,1,8,100,0.337069481703939,1.0
+gcn_shuffled,Defective B3GALTL causes PpS,1,9,100,0.3703491261967131,1.0
+gcn_shuffled,Deubiquitination,1,9,100,0.3703491261967131,1.0
+gcn_shuffled,Metabolism of water-soluble vitamins and cofactors,1,9,100,0.3703491261967131,1.0
+gcn_shuffled,Neddylation,1,9,100,0.3703491261967131,1.0
+gcn_shuffled,O-glycosylation of TSR domain-containing proteins,1,9,100,0.3703491261967131,1.0
+gcn_shuffled,"Plasma lipoprotein assembly, remodeling, and clearance",1,9,100,0.3703491261967131,1.0
+gcn_shuffled,Post-translational modification: synthesis of GPI-anchored proteins,2,26,100,0.3764684686896424,1.0
+gcn_shuffled,Collagen formation,2,27,100,0.3946372908819736,1.0
+gcn_shuffled,Molecules associated with elastic fibres,1,10,100,0.4019739817368079,1.0
+gcn_shuffled,SLC-mediated transport of organic anions,1,10,100,0.4019739817368079,1.0
+gcn_shuffled,Signaling by NTRKs,1,10,100,0.4019739817368079,1.0
+gcn_shuffled,Elastic fibre formation,1,11,100,0.432025540443501,1.0
+gcn_shuffled,Transcriptional regulation by RUNX2,1,11,100,0.432025540443501,1.0
+gcn_shuffled,Cellular response to chemical stress,1,12,100,0.46058132021004183,1.0
+gcn_shuffled,Voltage gated Potassium channels,1,12,100,0.46058132021004183,1.0
+gcn_shuffled,Metabolism of carbohydrates and carbohydrate derivatives,2,37,100,0.5604516778485773,1.0
+gcn_shuffled,Collagen chain trimerization,1,18,100,0.6043913773596853,1.0
+gcn_shuffled,Signaling by TGFB family members,1,18,100,0.6043913773596853,1.0
+gcn_shuffled,Degradation of the extracellular matrix,2,41,100,0.61726550141486,1.0
+gcn_shuffled,Diseases associated with O-glycosylation of proteins,1,20,100,0.6433140211145986,1.0
+gcn_shuffled,Metabolism of vitamins and cofactors,1,20,100,0.6433140211145986,1.0
+gcn_shuffled,Potassium Channels,1,20,100,0.6433140211145986,1.0
+gcn_shuffled,Assembly of collagen fibrils and other multimeric structures,1,21,100,0.6613284644926494,1.0
+gcn_shuffled,Diseases of metabolism,2,46,100,0.6802416053549496,1.0
+gcn_shuffled,SLC-mediated transmembrane transport,2,46,100,0.6802416053549496,1.0
+gcn_shuffled,Post-translational protein phosphorylation,1,23,100,0.6946984681470938,1.0
+gcn_shuffled,Stimuli-sensing channels,1,24,100,0.7101411354133006,1.0
+gcn_shuffled,Cell-cell junction organization,1,28,100,0.7645494100694211,1.0
+gcn_shuffled,O-linked glycosylation,1,28,100,0.7645494100694211,1.0
+gcn_shuffled,Diseases of glycosylation,1,30,100,0.7878290700350488,1.0
+gcn_shuffled,Cell junction organization,1,31,100,0.7985991680028128,1.0
+gcn_shuffled,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs),1,31,100,0.7985991680028128,1.0
+gcn_shuffled,Ion channel transport,1,41,100,0.8805560121865167,1.0
+gcn_shuffled,Formation of the cornified envelope,2,77,100,0.9070670553765011,1.0
+gcn_shuffled,Keratinization,2,77,100,0.9070670553765011,1.0
+gcn_shuffled,ABC transporter disorders,0,5,100,1.0,1.0
+gcn_shuffled,ABC-family protein mediated transport,0,8,100,1.0,1.0
+gcn_shuffled,ATP-dependent chromatin remodelers,0,6,100,1.0,1.0
+gcn_shuffled,Acetylcholine binding and downstream events,0,5,100,1.0,1.0
+gcn_shuffled,Activation of GABAB receptors,0,6,100,1.0,1.0
+gcn_shuffled,Activation of HOX genes during differentiation,0,6,100,1.0,1.0
+gcn_shuffled,Activation of Matrix Metalloproteinases,0,10,100,1.0,1.0
+gcn_shuffled,Activation of NMDA receptors and postsynaptic events,0,18,100,1.0,1.0
+gcn_shuffled,Activation of STAT3 by cadherin engagement,0,5,100,1.0,1.0
+gcn_shuffled,Activation of anterior HOX genes in hindbrain development during early embryogenesis,0,6,100,1.0,1.0
+gcn_shuffled,Acyl chain remodelling of PC,0,8,100,1.0,1.0
+gcn_shuffled,Acyl chain remodelling of PE,0,8,100,1.0,1.0
+gcn_shuffled,Acyl chain remodelling of PG,0,7,100,1.0,1.0
+gcn_shuffled,Acyl chain remodelling of PI,0,7,100,1.0,1.0
+gcn_shuffled,Acyl chain remodelling of PS,0,7,100,1.0,1.0
+gcn_shuffled,Adherens junctions interactions,0,19,100,1.0,1.0
+gcn_shuffled,Adipogenesis,0,9,100,1.0,1.0
+gcn_shuffled,Amine ligand-binding receptors,0,6,100,1.0,1.0
+gcn_shuffled,Amyloid fiber formation,0,8,100,1.0,1.0
+gcn_shuffled,Anti-inflammatory response favouring Leishmania parasite infection,0,6,100,1.0,1.0
+gcn_shuffled,Antigen activates B Cell Receptor (BCR) leading to generation of second messengers,0,5,100,1.0,1.0
+gcn_shuffled,Antigen processing-Cross presentation,0,7,100,1.0,1.0
+gcn_shuffled,Antimicrobial mechanism of IFN-stimulated genes,0,11,100,1.0,1.0
+gcn_shuffled,Antimicrobial peptides,0,20,100,1.0,1.0
+gcn_shuffled,Apoptosis,0,6,100,1.0,1.0
+gcn_shuffled,Aquaporin-mediated transport,0,6,100,1.0,1.0
+gcn_shuffled,Arachidonate metabolism,0,21,100,1.0,1.0
+gcn_shuffled,Aspirin ADME,0,13,100,1.0,1.0
+gcn_shuffled,Assembly and cell surface presentation of NMDA receptors,0,11,100,1.0,1.0
+gcn_shuffled,Assembly of the 9+2 motile cilia,0,13,100,1.0,1.0
+gcn_shuffled,Assembly of the epithelial motile cilia,0,10,100,1.0,1.0
+gcn_shuffled,Attachment and Entry_9694614,0,5,100,1.0,1.0
+gcn_shuffled,Attachment of bacteria to epithelial cells,0,7,100,1.0,1.0
+gcn_shuffled,Autophagy,0,8,100,1.0,1.0
+gcn_shuffled,Azathioprine ADME,0,5,100,1.0,1.0
+gcn_shuffled,Bacterial Infection Pathways,0,17,100,1.0,1.0
+gcn_shuffled,Beta-catenin independent WNT signaling,0,9,100,1.0,1.0
+gcn_shuffled,Bile acid and bile salt metabolism,0,9,100,1.0,1.0
+gcn_shuffled,Binding and Uptake of Ligands by Scavenger Receptors,0,15,100,1.0,1.0
+gcn_shuffled,Biofilm formation,0,7,100,1.0,1.0
+gcn_shuffled,Biological oxidations,0,56,100,1.0,1.0
+gcn_shuffled,Biosynthesis of DHA-derived SPMs,0,7,100,1.0,1.0
+gcn_shuffled,Biosynthesis of specialized proresolving mediators (SPMs),0,7,100,1.0,1.0
+gcn_shuffled,Blood group systems biosynthesis,0,5,100,1.0,1.0
+gcn_shuffled,C-type lectin receptors (CLRs),0,14,100,1.0,1.0
+gcn_shuffled,CHD chromatin remodelers,0,5,100,1.0,1.0
+gcn_shuffled,COPI-mediated anterograde transport,0,5,100,1.0,1.0
+gcn_shuffled,CREB1 phosphorylation through NMDA receptor-mediated activation of RAS signaling,0,8,100,1.0,1.0
+gcn_shuffled,CS/DS degradation,0,5,100,1.0,1.0
+gcn_shuffled,Ca-dependent events,0,6,100,1.0,1.0
+gcn_shuffled,Ca2+ pathway,0,5,100,1.0,1.0
+gcn_shuffled,CaM pathway,0,5,100,1.0,1.0
+gcn_shuffled,Calmodulin induced events,0,5,100,1.0,1.0
+gcn_shuffled,Cardiac conduction,0,42,100,1.0,1.0
+gcn_shuffled,Cardiogenesis,0,6,100,1.0,1.0
+gcn_shuffled,Cargo recognition for clathrin-mediated endocytosis,0,13,100,1.0,1.0
+gcn_shuffled,Cellular Senescence,0,6,100,1.0,1.0
+gcn_shuffled,Cellular response to heat stress,0,7,100,1.0,1.0
+gcn_shuffled,Cellular response to starvation,0,5,100,1.0,1.0
+gcn_shuffled,Cellular responses to mechanical stimuli,0,7,100,1.0,1.0
+gcn_shuffled,Chemokine receptors bind chemokines,0,24,100,1.0,1.0
+gcn_shuffled,Chondroitin sulfate/dermatan sulfate metabolism,0,6,100,1.0,1.0
+gcn_shuffled,Chromatin modifying enzymes,0,6,100,1.0,1.0
+gcn_shuffled,Circadian clock,0,7,100,1.0,1.0
+gcn_shuffled,Class B/2 (Secretin family receptors),0,12,100,1.0,1.0
+gcn_shuffled,Clathrin-mediated endocytosis,0,13,100,1.0,1.0
+gcn_shuffled,Co-inhibition by PD-1,0,10,100,1.0,1.0
+gcn_shuffled,Coagulation pathway,0,12,100,1.0,1.0
+gcn_shuffled,Collagen degradation,0,24,100,1.0,1.0
+gcn_shuffled,Complement cascade,0,8,100,1.0,1.0
+gcn_shuffled,Constitutive Signaling by Aberrant PI3K in Cancer,0,15,100,1.0,1.0
+gcn_shuffled,Cotranslational targeting of proteins to the endoplasmic reticulum,0,6,100,1.0,1.0
+gcn_shuffled,Cytochrome P450 - arranged by substrate type,0,22,100,1.0,1.0
+gcn_shuffled,Cytoprotection by HMOX1,0,5,100,1.0,1.0
+gcn_shuffled,DAG and IP3 signaling,0,5,100,1.0,1.0
+gcn_shuffled,Dectin-2 family,0,12,100,1.0,1.0
+gcn_shuffled,Defective B3GALT6 causes EDSP2 and SEMDJL1,0,6,100,1.0,1.0
+gcn_shuffled,Defective B3GAT3 causes JDSSDHD,0,6,100,1.0,1.0
+gcn_shuffled,"Defective B4GALT7 causes EDS, progeroid type",0,6,100,1.0,1.0
+gcn_shuffled,Defective C1GALT1C1 causes TNPS,0,11,100,1.0,1.0
+gcn_shuffled,Defective GALNT12 causes CRCS1,0,11,100,1.0,1.0
+gcn_shuffled,Defective GALNT3 causes HFTC,0,11,100,1.0,1.0
+gcn_shuffled,Dengue Virus-Host Interactions,0,8,100,1.0,1.0
+gcn_shuffled,Developmental Cell Lineages,0,10,100,1.0,1.0
+gcn_shuffled,Developmental Cell Lineages of the Endocrine Pancreas,0,8,100,1.0,1.0
+gcn_shuffled,Developmental Cell Lineages of the Exocrine Pancreas,0,8,100,1.0,1.0
+gcn_shuffled,Developmental Lineage of Pancreatic Ductal Cells,0,7,100,1.0,1.0
+gcn_shuffled,Developmental Lineage of Pancreatic Endocrine Mid Progenitor Cells,0,8,100,1.0,1.0
+gcn_shuffled,Differentiation of T cells,0,5,100,1.0,1.0
+gcn_shuffled,Digestion,0,5,100,1.0,1.0
+gcn_shuffled,Digestion and absorption,0,6,100,1.0,1.0
+gcn_shuffled,Diseases associated with glycosaminoglycan metabolism,0,10,100,1.0,1.0
+gcn_shuffled,Diseases associated with the TLR signaling cascade,0,7,100,1.0,1.0
+gcn_shuffled,Diseases associated with visual transduction,0,5,100,1.0,1.0
+gcn_shuffled,Diseases of Immune System,0,7,100,1.0,1.0
+gcn_shuffled,Diseases of the neuronal system,0,5,100,1.0,1.0
+gcn_shuffled,Disorders of transmembrane transporters,0,17,100,1.0,1.0
+gcn_shuffled,Downregulation of ERBB2 signaling,0,5,100,1.0,1.0
+gcn_shuffled,Downstream TCR signaling,0,5,100,1.0,1.0
+gcn_shuffled,Drug ADME,0,28,100,1.0,1.0
+gcn_shuffled,ECM proteoglycans,0,24,100,1.0,1.0
+gcn_shuffled,EPH-Ephrin signaling,0,11,100,1.0,1.0
+gcn_shuffled,EPH-ephrin mediated repulsion of cells,0,7,100,1.0,1.0
+gcn_shuffled,EPHA-mediated growth cone collapse,0,8,100,1.0,1.0
+gcn_shuffled,ER to Golgi Anterograde Transport,0,6,100,1.0,1.0
+gcn_shuffled,ER-Phagosome pathway,0,6,100,1.0,1.0
+gcn_shuffled,ERBB2 Activates PTK6 Signaling,0,5,100,1.0,1.0
+gcn_shuffled,ERBB2 Regulates Cell Motility,0,5,100,1.0,1.0
+gcn_shuffled,ESR-mediated signaling,0,17,100,1.0,1.0
+gcn_shuffled,Early SARS-CoV-2 Infection Events,0,5,100,1.0,1.0
+gcn_shuffled,Eicosanoids,0,7,100,1.0,1.0
+gcn_shuffled,Endogenous sterols,0,5,100,1.0,1.0
+gcn_shuffled,Epigenetic regulation by WDR5-containing histone modifying complexes,0,6,100,1.0,1.0
+gcn_shuffled,Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes,0,6,100,1.0,1.0
+gcn_shuffled,Epigenetic regulation of gene expression,0,7,100,1.0,1.0
+gcn_shuffled,Epigenetic regulation of gene expression by MLL3 and MLL4 complexes,0,6,100,1.0,1.0
+gcn_shuffled,Estrogen-dependent gene expression,0,9,100,1.0,1.0
+gcn_shuffled,Eukaryotic Translation Elongation,0,5,100,1.0,1.0
+gcn_shuffled,Extra-nuclear estrogen signaling,0,9,100,1.0,1.0
+gcn_shuffled,FOXO-mediated transcription,0,7,100,1.0,1.0
+gcn_shuffled,"FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes",0,5,100,1.0,1.0
+gcn_shuffled,Factors involved in megakaryocyte development and platelet production,0,7,100,1.0,1.0
+gcn_shuffled,Fatty acid metabolism,0,27,100,1.0,1.0
+gcn_shuffled,Fatty acids,0,8,100,1.0,1.0
+gcn_shuffled,Fibrin formation,0,5,100,1.0,1.0
+gcn_shuffled,Fibronectin matrix formation,0,10,100,1.0,1.0
+gcn_shuffled,Formation of the dystrophin-glycoprotein complex (DGC),0,7,100,1.0,1.0
+gcn_shuffled,Formation of the nephric duct,0,7,100,1.0,1.0
+gcn_shuffled,Formation of the ureteric bud,0,13,100,1.0,1.0
+gcn_shuffled,G alpha (q) signalling events,0,24,100,1.0,1.0
+gcn_shuffled,G alpha (s) signalling events,0,15,100,1.0,1.0
+gcn_shuffled,G alpha (z) signalling events,0,8,100,1.0,1.0
+gcn_shuffled,G-protein mediated events,0,7,100,1.0,1.0
+gcn_shuffled,GABA B receptor activation,0,6,100,1.0,1.0
+gcn_shuffled,GABA receptor activation,0,12,100,1.0,1.0
+gcn_shuffled,GRB2 events in ERBB2 signaling,0,5,100,1.0,1.0
+gcn_shuffled,Gap junction assembly,0,6,100,1.0,1.0
+gcn_shuffled,Gap junction trafficking,0,6,100,1.0,1.0
+gcn_shuffled,Gap junction trafficking and regulation,0,6,100,1.0,1.0
+gcn_shuffled,Gastrulation,0,19,100,1.0,1.0
+gcn_shuffled,Generation of second messenger molecules,0,5,100,1.0,1.0
+gcn_shuffled,Glucose metabolism,0,7,100,1.0,1.0
+gcn_shuffled,Glucuronidation,0,8,100,1.0,1.0
+gcn_shuffled,"Glutamate binding, activation of AMPA receptors and synaptic plasticity",0,5,100,1.0,1.0
+gcn_shuffled,Glutathione conjugation,0,8,100,1.0,1.0
+gcn_shuffled,Glycerophospholipid biosynthesis,0,17,100,1.0,1.0
+gcn_shuffled,Glycosaminoglycan-protein linkage region biosynthesis,0,6,100,1.0,1.0
+gcn_shuffled,Glycosphingolipid metabolism,0,6,100,1.0,1.0
+gcn_shuffled,Golgi-to-ER retrograde transport,0,6,100,1.0,1.0
+gcn_shuffled,HSF1-dependent transactivation,0,6,100,1.0,1.0
+gcn_shuffled,HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand,0,5,100,1.0,1.0
+gcn_shuffled,Hedgehog 'off' state,0,5,100,1.0,1.0
+gcn_shuffled,IL-6-type cytokine receptor ligand interactions,0,5,100,1.0,1.0
+gcn_shuffled,IRAK4 deficiency (TLR2/4),0,5,100,1.0,1.0
+gcn_shuffled,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,0,24,100,1.0,1.0
+gcn_shuffled,"Incretin synthesis, secretion, and inactivation",0,5,100,1.0,1.0
+gcn_shuffled,Induction of Cell-Cell Fusion,0,5,100,1.0,1.0
+gcn_shuffled,Infection with Enterobacteria,0,11,100,1.0,1.0
+gcn_shuffled,Influenza Infection,0,6,100,1.0,1.0
+gcn_shuffled,Influenza Viral RNA Transcription and Replication,0,5,100,1.0,1.0
+gcn_shuffled,Integration of energy metabolism,0,12,100,1.0,1.0
+gcn_shuffled,Integrin cell surface interactions,0,23,100,1.0,1.0
+gcn_shuffled,Interaction between L1 and Ankyrins,0,10,100,1.0,1.0
+gcn_shuffled,Interferon alpha/beta signaling,0,8,100,1.0,1.0
+gcn_shuffled,Interferon gamma signaling,0,17,100,1.0,1.0
+gcn_shuffled,Interleukin-1 family signaling,0,9,100,1.0,1.0
+gcn_shuffled,Interleukin-1 signaling,0,5,100,1.0,1.0
+gcn_shuffled,Interleukin-10 signaling,0,15,100,1.0,1.0
+gcn_shuffled,Interleukin-12 family signaling,0,6,100,1.0,1.0
+gcn_shuffled,Interleukin-20 family signaling,0,5,100,1.0,1.0
+gcn_shuffled,Interleukin-4 and Interleukin-13 signaling,0,26,100,1.0,1.0
+gcn_shuffled,Interleukin-6 family signaling,0,6,100,1.0,1.0
+gcn_shuffled,Intra-Golgi and retrograde Golgi-to-ER traffic,0,7,100,1.0,1.0
+gcn_shuffled,Inwardly rectifying K+ channels,0,5,100,1.0,1.0
+gcn_shuffled,Ion homeostasis,0,20,100,1.0,1.0
+gcn_shuffled,Ion transport by P-type ATPases,0,15,100,1.0,1.0
+gcn_shuffled,Iron uptake and transport,0,6,100,1.0,1.0
+gcn_shuffled,Keratan sulfate degradation,0,5,100,1.0,1.0
+gcn_shuffled,Keratan sulfate/keratin metabolism,0,6,100,1.0,1.0
+gcn_shuffled,Kidney development,0,22,100,1.0,1.0
+gcn_shuffled,L1CAM interactions,0,17,100,1.0,1.0
+gcn_shuffled,LGI-ADAM interactions,0,5,100,1.0,1.0
+gcn_shuffled,Late SARS-CoV-2 Infection Events,0,8,100,1.0,1.0
+gcn_shuffled,Leishmania infection,0,11,100,1.0,1.0
+gcn_shuffled,Leishmania parasite growth and survival,0,6,100,1.0,1.0
+gcn_shuffled,Long-term potentiation,0,10,100,1.0,1.0
+gcn_shuffled,MAPK1/MAPK3 signaling,0,28,100,1.0,1.0
+gcn_shuffled,MET activates PTK2 signaling,0,7,100,1.0,1.0
+gcn_shuffled,MET promotes cell motility,0,7,100,1.0,1.0
+gcn_shuffled,MHC class II antigen presentation,0,7,100,1.0,1.0
+gcn_shuffled,MITF-M-dependent gene expression,0,12,100,1.0,1.0
+gcn_shuffled,MITF-M-regulated melanocyte development,0,16,100,1.0,1.0
+gcn_shuffled,MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis,0,6,100,1.0,1.0
+gcn_shuffled,Macroautophagy,0,6,100,1.0,1.0
+gcn_shuffled,Meiosis,0,5,100,1.0,1.0
+gcn_shuffled,Metabolic disorders of biological oxidation enzymes,0,7,100,1.0,1.0
+gcn_shuffled,Metabolism of Angiotensinogen to Angiotensins,0,7,100,1.0,1.0
+gcn_shuffled,Metabolism of fat-soluble vitamins,0,10,100,1.0,1.0
+gcn_shuffled,Metabolism of nucleotides,0,6,100,1.0,1.0
+gcn_shuffled,Metabolism of steroid hormones,0,6,100,1.0,1.0
+gcn_shuffled,Metabolism of steroids,0,16,100,1.0,1.0
+gcn_shuffled,Metal ion SLC transporters,0,8,100,1.0,1.0
+gcn_shuffled,Miscellaneous substrates,0,6,100,1.0,1.0
+gcn_shuffled,Miscellaneous transport and binding events,0,6,100,1.0,1.0
+gcn_shuffled,Muscle contraction,0,70,100,1.0,1.0
+gcn_shuffled,MyD88 deficiency (TLR2/4),0,5,100,1.0,1.0
+gcn_shuffled,MyD88:MAL(TIRAP) cascade initiated on plasma membrane,0,7,100,1.0,1.0
+gcn_shuffled,Myogenesis,0,7,100,1.0,1.0
+gcn_shuffled,NCAM signaling for neurite out-growth,0,13,100,1.0,1.0
+gcn_shuffled,NCAM1 interactions,0,13,100,1.0,1.0
+gcn_shuffled,NR1H2 and NR1H3-mediated signaling,0,6,100,1.0,1.0
+gcn_shuffled,Negative regulation of NMDA receptor-mediated neuronal transmission,0,8,100,1.0,1.0
+gcn_shuffled,Negative regulation of TCF-dependent signaling by WNT ligand antagonists,0,6,100,1.0,1.0
+gcn_shuffled,Negative regulation of the PI3K/AKT network,0,18,100,1.0,1.0
+gcn_shuffled,Neurexins and neuroligins,0,13,100,1.0,1.0
+gcn_shuffled,Neurotransmitter receptors and postsynaptic signal transmission,0,39,100,1.0,1.0
+gcn_shuffled,Neurotransmitter release cycle,0,8,100,1.0,1.0
+gcn_shuffled,Non-integrin membrane-ECM interactions,0,20,100,1.0,1.0
+gcn_shuffled,Nuclear Receptor transcription pathway,0,12,100,1.0,1.0
+gcn_shuffled,Nuclear signaling by ERBB4,0,9,100,1.0,1.0
+gcn_shuffled,O-linked glycosylation of mucins,0,16,100,1.0,1.0
+gcn_shuffled,Oncogenic MAPK signaling,0,6,100,1.0,1.0
+gcn_shuffled,Opioid Signalling,0,10,100,1.0,1.0
+gcn_shuffled,PCP/CE pathway,0,5,100,1.0,1.0
+gcn_shuffled,PI3K events in ERBB2 signaling,0,5,100,1.0,1.0
+gcn_shuffled,PI3K/AKT Signaling in Cancer,0,15,100,1.0,1.0
+gcn_shuffled,"PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",0,18,100,1.0,1.0
+gcn_shuffled,PIP3 activates AKT signaling,0,20,100,1.0,1.0
+gcn_shuffled,PLC beta mediated events,0,7,100,1.0,1.0
+gcn_shuffled,PPARA activates gene expression,0,9,100,1.0,1.0
+gcn_shuffled,Paracetamol ADME,0,8,100,1.0,1.0
+gcn_shuffled,Paradoxical activation of RAF signaling by kinase inactive BRAF,0,5,100,1.0,1.0
+gcn_shuffled,Parasitic Infection Pathways,0,11,100,1.0,1.0
+gcn_shuffled,Peptide hormone metabolism,0,17,100,1.0,1.0
+gcn_shuffled,Peptide ligand-binding receptors,0,46,100,1.0,1.0
+gcn_shuffled,Phase 0 - rapid depolarisation,0,13,100,1.0,1.0
+gcn_shuffled,Phase I - Functionalization of compounds,0,33,100,1.0,1.0
+gcn_shuffled,Phase II - Conjugation of compounds,0,23,100,1.0,1.0
+gcn_shuffled,Phospholipid metabolism,0,21,100,1.0,1.0
+gcn_shuffled,Physiological factors,0,5,100,1.0,1.0
+gcn_shuffled,Plasma lipoprotein remodeling,0,5,100,1.0,1.0
+gcn_shuffled,Platelet Aggregation (Plug Formation),0,7,100,1.0,1.0
+gcn_shuffled,"Platelet activation, signaling and aggregation",0,30,100,1.0,1.0
+gcn_shuffled,Platelet degranulation,0,21,100,1.0,1.0
+gcn_shuffled,Platelet homeostasis,0,10,100,1.0,1.0
+gcn_shuffled,Post NMDA receptor activation events,0,15,100,1.0,1.0
+gcn_shuffled,Postsynaptic nicotinic acetylcholine receptors,0,5,100,1.0,1.0
+gcn_shuffled,Potential therapeutics for SARS,0,8,100,1.0,1.0
+gcn_shuffled,Processing of antigen in germinal center B cells,0,6,100,1.0,1.0
+gcn_shuffled,Programmed Cell Death,0,8,100,1.0,1.0
+gcn_shuffled,Protein-protein interactions at synapses,0,18,100,1.0,1.0
+gcn_shuffled,RA biosynthesis pathway,0,9,100,1.0,1.0
+gcn_shuffled,RAF/MAP kinase cascade,0,26,100,1.0,1.0
+gcn_shuffled,RHO GTPase Effectors,0,8,100,1.0,1.0
+gcn_shuffled,ROS and RNS production in phagocytes,0,5,100,1.0,1.0
+gcn_shuffled,RSV-host interactions,0,5,100,1.0,1.0
+gcn_shuffled,Ras activation upon Ca2+ influx through NMDA receptor,0,7,100,1.0,1.0
+gcn_shuffled,Regulation of CDH1 Expression and Function,0,6,100,1.0,1.0
+gcn_shuffled,Regulation of Complement cascade,0,5,100,1.0,1.0
+gcn_shuffled,Regulation of Expression and Function of Type I Classical Cadherins,0,6,100,1.0,1.0
+gcn_shuffled,Regulation of Expression and Function of Type II Classical Cadherins,0,6,100,1.0,1.0
+gcn_shuffled,Regulation of Homotypic Cell-Cell Adhesion,0,12,100,1.0,1.0
+gcn_shuffled,Regulation of MITF-M-dependent genes involved in pigmentation,0,5,100,1.0,1.0
+gcn_shuffled,Regulation of PD-L1(CD274) expression,0,6,100,1.0,1.0
+gcn_shuffled,Regulation of T cell activation by CD28 family,0,10,100,1.0,1.0
+gcn_shuffled,Regulation of TLR by endogenous ligand,0,8,100,1.0,1.0
+gcn_shuffled,Regulation of TP53 Activity,0,7,100,1.0,1.0
+gcn_shuffled,Regulation of beta-cell development,0,6,100,1.0,1.0
+gcn_shuffled,Regulation of clotting cascade,0,10,100,1.0,1.0
+gcn_shuffled,Regulation of expression of SLITs and ROBOs,0,11,100,1.0,1.0
+gcn_shuffled,Regulation of gene expression in beta cells,0,5,100,1.0,1.0
+gcn_shuffled,Regulation of insulin secretion,0,8,100,1.0,1.0
+gcn_shuffled,Regulation of lipid metabolism by PPARalpha,0,9,100,1.0,1.0
+gcn_shuffled,Reproduction,0,5,100,1.0,1.0
+gcn_shuffled,Respiratory Syncytial Virus Infection Pathway,0,5,100,1.0,1.0
+gcn_shuffled,Response of endothelial cells to shear stress,0,5,100,1.0,1.0
+gcn_shuffled,Response to elevated platelet cytosolic Ca2+,0,21,100,1.0,1.0
+gcn_shuffled,Retinoid cycle disease events,0,5,100,1.0,1.0
+gcn_shuffled,Retinoid metabolism and transport,0,10,100,1.0,1.0
+gcn_shuffled,SARS-CoV-1 Infection,0,6,100,1.0,1.0
+gcn_shuffled,SARS-CoV-2 activates/modulates innate and adaptive immune responses,0,6,100,1.0,1.0
+gcn_shuffled,SARS-CoV-2-host interactions,0,8,100,1.0,1.0
+gcn_shuffled,SHC1 events in ERBB2 signaling,0,5,100,1.0,1.0
+gcn_shuffled,SLC transporter disorders,0,12,100,1.0,1.0
+gcn_shuffled,SLC-mediated transport of inorganic anions,0,5,100,1.0,1.0
+gcn_shuffled,SLC-mediated transport of neurotransmitters,0,7,100,1.0,1.0
+gcn_shuffled,SUMO E3 ligases SUMOylate target proteins,0,10,100,1.0,1.0
+gcn_shuffled,SUMOylation,0,10,100,1.0,1.0
+gcn_shuffled,SUMOylation of intracellular receptors,0,6,100,1.0,1.0
+gcn_shuffled,Scavenging by Class A Receptors,0,7,100,1.0,1.0
+gcn_shuffled,Scavenging of heme from plasma,0,5,100,1.0,1.0
+gcn_shuffled,Selective autophagy,0,5,100,1.0,1.0
+gcn_shuffled,Selenoamino acid metabolism,0,6,100,1.0,1.0
+gcn_shuffled,Semaphorin interactions,0,8,100,1.0,1.0
+gcn_shuffled,Senescence-Associated Secretory Phenotype (SASP),0,5,100,1.0,1.0
+gcn_shuffled,"Sensory perception of sweet, bitter, and umami (glutamate) taste",0,6,100,1.0,1.0
+gcn_shuffled,Sensory perception of taste,0,10,100,1.0,1.0
+gcn_shuffled,Sensory processing of sound,0,10,100,1.0,1.0
+gcn_shuffled,Sensory processing of sound by inner hair cells of the cochlea,0,9,100,1.0,1.0
+gcn_shuffled,Sensory processing of sound by outer hair cells of the cochlea,0,9,100,1.0,1.0
+gcn_shuffled,Signaling by BRAF and RAF1 fusions,0,5,100,1.0,1.0
+gcn_shuffled,Signaling by ERBB2,0,5,100,1.0,1.0
+gcn_shuffled,Signaling by ERBB2 KD Mutants,0,5,100,1.0,1.0
+gcn_shuffled,Signaling by ERBB2 TMD/JMD mutants,0,5,100,1.0,1.0
+gcn_shuffled,Signaling by ERBB2 in Cancer,0,5,100,1.0,1.0
+gcn_shuffled,Signaling by ERBB4,0,14,100,1.0,1.0
+gcn_shuffled,Signaling by FGFR,0,6,100,1.0,1.0
+gcn_shuffled,Signaling by Hedgehog,0,10,100,1.0,1.0
+gcn_shuffled,Signaling by MET,0,9,100,1.0,1.0
+gcn_shuffled,Signaling by NOTCH,0,12,100,1.0,1.0
+gcn_shuffled,Signaling by NOTCH1,0,6,100,1.0,1.0
+gcn_shuffled,Signaling by Non-Receptor Tyrosine Kinases,0,5,100,1.0,1.0
+gcn_shuffled,Signaling by Nuclear Receptors,0,36,100,1.0,1.0
+gcn_shuffled,Signaling by PDGF,0,10,100,1.0,1.0
+gcn_shuffled,Signaling by PTK6,0,5,100,1.0,1.0
+gcn_shuffled,Signaling by RAF1 mutants,0,5,100,1.0,1.0
+gcn_shuffled,Signaling by RAS mutants,0,5,100,1.0,1.0
+gcn_shuffled,Signaling by ROBO receptors,0,15,100,1.0,1.0
+gcn_shuffled,Signaling by Retinoic Acid,0,13,100,1.0,1.0
+gcn_shuffled,Signaling by TGF-beta Receptor Complex,0,6,100,1.0,1.0
+gcn_shuffled,Signaling by TGFBR3,0,6,100,1.0,1.0
+gcn_shuffled,Signaling by moderate kinase activity BRAF mutants,0,5,100,1.0,1.0
+gcn_shuffled,Signaling by the B Cell Receptor (BCR),0,6,100,1.0,1.0
+gcn_shuffled,Signaling downstream of RAS mutants,0,5,100,1.0,1.0
+gcn_shuffled,Somatic hypermutation of immunoglobulin genes,0,5,100,1.0,1.0
+gcn_shuffled,Specification of the neural plate border,0,5,100,1.0,1.0
+gcn_shuffled,Sphingolipid metabolism,0,11,100,1.0,1.0
+gcn_shuffled,Striated Muscle Contraction,0,25,100,1.0,1.0
+gcn_shuffled,Surfactant metabolism,0,6,100,1.0,1.0
+gcn_shuffled,Synaptic adhesion-like molecules,0,5,100,1.0,1.0
+gcn_shuffled,Syndecan interactions,0,5,100,1.0,1.0
+gcn_shuffled,Synthesis of Leukotrienes (LT) and Eoxins (EX),0,6,100,1.0,1.0
+gcn_shuffled,Synthesis of PA,0,7,100,1.0,1.0
+gcn_shuffled,Synthesis of PC,0,5,100,1.0,1.0
+gcn_shuffled,Synthesis of Prostaglandins (PG) and Thromboxanes (TX),0,5,100,1.0,1.0
+gcn_shuffled,Synthesis of bile acids and bile salts,0,5,100,1.0,1.0
+gcn_shuffled,Synthesis of bile acids and bile salts via 24-hydroxycholesterol,0,5,100,1.0,1.0
+gcn_shuffled,TCF dependent signaling in response to WNT,0,15,100,1.0,1.0
+gcn_shuffled,TCR signaling,0,6,100,1.0,1.0
+gcn_shuffled,TGFBR3 expression,0,5,100,1.0,1.0
+gcn_shuffled,TNFR2 non-canonical NF-kB pathway,0,6,100,1.0,1.0
+gcn_shuffled,TNFs bind their physiological receptors,0,6,100,1.0,1.0
+gcn_shuffled,TP53 Regulates Metabolic Genes,0,6,100,1.0,1.0
+gcn_shuffled,Termination of O-glycan biosynthesis,0,11,100,1.0,1.0
+gcn_shuffled,The canonical retinoid cycle in rods (twilight vision),0,8,100,1.0,1.0
+gcn_shuffled,Tight junction interactions,0,8,100,1.0,1.0
+gcn_shuffled,Toll Like Receptor 2 (TLR2) Cascade,0,8,100,1.0,1.0
+gcn_shuffled,Toll Like Receptor 4 (TLR4) Cascade,0,9,100,1.0,1.0
+gcn_shuffled,Toll Like Receptor TLR1:TLR2 Cascade,0,8,100,1.0,1.0
+gcn_shuffled,Toll Like Receptor TLR6:TLR2 Cascade,0,7,100,1.0,1.0
+gcn_shuffled,Toll-like Receptor Cascades,0,12,100,1.0,1.0
+gcn_shuffled,Trafficking of AMPA receptors,0,5,100,1.0,1.0
+gcn_shuffled,Transcriptional Regulation by MECP2,0,8,100,1.0,1.0
+gcn_shuffled,Transcriptional and post-translational regulation of MITF-M expression and activity,0,6,100,1.0,1.0
+gcn_shuffled,Transcriptional regulation by RUNX1,0,11,100,1.0,1.0
+gcn_shuffled,Transcriptional regulation of pluripotent stem cells,0,8,100,1.0,1.0
+gcn_shuffled,Transcriptional regulation of testis differentiation,0,7,100,1.0,1.0
+gcn_shuffled,Transcriptional regulation of white adipocyte differentiation,0,7,100,1.0,1.0
+gcn_shuffled,Transmission across Chemical Synapses,0,53,100,1.0,1.0
+gcn_shuffled,"Transport of vitamins, nucleosides, and related molecules",0,5,100,1.0,1.0
+gcn_shuffled,Transport to the Golgi and subsequent modification,0,9,100,1.0,1.0
+gcn_shuffled,Triglyceride metabolism,0,5,100,1.0,1.0
+gcn_shuffled,"Unblocking of NMDA receptors, glutamate binding and activation",0,9,100,1.0,1.0
+gcn_shuffled,Visual phototransduction,0,18,100,1.0,1.0
+gcn_shuffled,WNT ligand biogenesis and trafficking,0,5,100,1.0,1.0
+gcn_shuffled,Xenobiotics,0,8,100,1.0,1.0
+gcn_string,Inositol phosphate metabolism,4,8,100,0.0003530900202196461,0.14900398853269065
+gcn_string,Plasma lipoprotein clearance,2,5,100,0.022420596511256902,1.0
+gcn_string,Ub-specific processing proteases,2,6,100,0.032544022871960995,1.0
+gcn_string,Defective B3GALTL causes PpS,2,9,100,0.07083232576174596,1.0
+gcn_string,Deubiquitination,2,9,100,0.07083232576174596,1.0
+gcn_string,O-glycosylation of TSR domain-containing proteins,2,9,100,0.07083232576174596,1.0
+gcn_string,"Plasma lipoprotein assembly, remodeling, and clearance",2,9,100,0.07083232576174596,1.0
+gcn_string,Diseases associated with O-glycosylation of proteins,3,20,100,0.07453761936340698,1.0
+gcn_string,Diseases of metabolism,5,46,100,0.0762919631041181,1.0
+gcn_string,SLC-mediated transport of organic anions,2,10,100,0.08572542633586035,1.0
+gcn_string,O-linked glycosylation,3,28,100,0.16154133966890635,1.0
+gcn_string,Diseases of glycosylation,3,30,100,0.18675588239793886,1.0
+gcn_string,NGF-stimulated transcription,1,5,100,0.22642297620423327,1.0
+gcn_string,Nuclear Events (kinase and transcription factor activation),1,5,100,0.22642297620423327,1.0
+gcn_string,Regulation of RUNX2 expression and activity,1,5,100,0.22642297620423327,1.0
+gcn_string,SLC-mediated transport of inorganic anions,1,5,100,0.22642297620423327,1.0
+gcn_string,Senescence-Associated Secretory Phenotype (SASP),1,5,100,0.22642297620423327,1.0
+gcn_string,Amine ligand-binding receptors,1,6,100,0.2651987668706878,1.0
+gcn_string,Cellular Senescence,1,6,100,0.2651987668706878,1.0
+gcn_string,Death Receptor Signaling,1,6,100,0.2651987668706878,1.0
+gcn_string,Golgi-to-ER retrograde transport,1,6,100,0.2651987668706878,1.0
+gcn_string,Signaling by BMP,1,6,100,0.2651987668706878,1.0
+gcn_string,Signaling by NOTCH1,1,6,100,0.2651987668706878,1.0
+gcn_string,Surfactant metabolism,1,6,100,0.2651987668706878,1.0
+gcn_string,Anchoring fibril formation,1,7,100,0.30204938036764417,1.0
+gcn_string,Formation of the nephric duct,1,7,100,0.30204938036764417,1.0
+gcn_string,Intra-Golgi and retrograde Golgi-to-ER traffic,1,7,100,0.30204938036764417,1.0
+gcn_string,Regulation of TP53 Activity,1,7,100,0.30204938036764417,1.0
+gcn_string,Signaling by NTRK1 (TRKA),1,7,100,0.30204938036764417,1.0
+gcn_string,CREB1 phosphorylation through NMDA receptor-mediated activation of RAS signaling,1,8,100,0.337069481703939,1.0
+gcn_string,Crosslinking of collagen fibrils,1,8,100,0.337069481703939,1.0
+gcn_string,Glucuronidation,1,8,100,0.337069481703939,1.0
+gcn_string,Regulation of insulin secretion,1,8,100,0.337069481703939,1.0
+gcn_string,Metabolism of water-soluble vitamins and cofactors,1,9,100,0.3703491261967131,1.0
+gcn_string,Signaling by NTRKs,1,10,100,0.4019739817368079,1.0
+gcn_string,SLC-mediated transmembrane transport,3,46,100,0.4067630476735783,1.0
+gcn_string,Defective C1GALT1C1 causes TNPS,1,11,100,0.432025540443501,1.0
+gcn_string,Defective GALNT12 causes CRCS1,1,11,100,0.432025540443501,1.0
+gcn_string,Defective GALNT3 causes HFTC,1,11,100,0.432025540443501,1.0
+gcn_string,Termination of O-glycan biosynthesis,1,11,100,0.432025540443501,1.0
+gcn_string,Transcriptional regulation by RUNX2,1,11,100,0.432025540443501,1.0
+gcn_string,Dectin-2 family,1,12,100,0.46058132021004183,1.0
+gcn_string,Integration of energy metabolism,1,12,100,0.46058132021004183,1.0
+gcn_string,SLC transporter disorders,1,12,100,0.46058132021004183,1.0
+gcn_string,Signaling by NOTCH,1,12,100,0.46058132021004183,1.0
+gcn_string,Aspirin ADME,1,13,100,0.48771505661798736,1.0
+gcn_string,C-type lectin receptors (CLRs),1,14,100,0.5134968856759649,1.0
+gcn_string,Post NMDA receptor activation events,1,15,100,0.537993517817155,1.0
+gcn_string,TCF dependent signaling in response to WNT,1,15,100,0.537993517817155,1.0
+gcn_string,O-linked glycosylation of mucins,1,16,100,0.5612684035694393,1.0
+gcn_string,Disorders of transmembrane transporters,1,17,100,0.5833818912927538,1.0
+gcn_string,Glycerophospholipid biosynthesis,1,17,100,0.5833818912927538,1.0
+gcn_string,L1CAM interactions,1,17,100,0.5833818912927538,1.0
+gcn_string,Activation of NMDA receptors and postsynaptic events,1,18,100,0.6043913773596853,1.0
+gcn_string,Protein-protein interactions at synapses,1,18,100,0.6043913773596853,1.0
+gcn_string,Signaling by TGFB family members,1,18,100,0.6043913773596853,1.0
+gcn_string,Degradation of the extracellular matrix,2,41,100,0.61726550141486,1.0
+gcn_string,Metabolism of vitamins and cofactors,1,20,100,0.6433140211145986,1.0
+gcn_string,Assembly of collagen fibrils and other multimeric structures,1,21,100,0.6613284644926494,1.0
+gcn_string,Phospholipid metabolism,1,21,100,0.6613284644926494,1.0
+gcn_string,Collagen biosynthesis and modifying enzymes,1,22,100,0.6784417305617423,1.0
+gcn_string,Kidney development,1,22,100,0.6784417305617423,1.0
+gcn_string,Cell surface interactions at the vascular wall,1,23,100,0.6946984681470938,1.0
+gcn_string,Phase II - Conjugation of compounds,1,23,100,0.6946984681470938,1.0
+gcn_string,Post-translational protein phosphorylation,1,23,100,0.6946984681470938,1.0
+gcn_string,G alpha (q) signalling events,1,24,100,0.7101411354133006,1.0
+gcn_string,Post-translational modification: synthesis of GPI-anchored proteins,1,26,100,0.7387437717973364,1.0
+gcn_string,Collagen formation,1,27,100,0.7519786364479273,1.0
+gcn_string,Formation of the cornified envelope,3,77,100,0.7521864779693599,1.0
+gcn_string,Keratinization,3,77,100,0.7521864779693599,1.0
+gcn_string,Cell-cell junction organization,1,28,100,0.7645494100694211,1.0
+gcn_string,Drug ADME,1,28,100,0.7645494100694211,1.0
+gcn_string,Biological oxidations,2,56,100,0.7809978433752452,1.0
+gcn_string,Cell junction organization,1,31,100,0.7985991680028128,1.0
+gcn_string,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs),1,31,100,0.7985991680028128,1.0
+gcn_string,Phase I - Functionalization of compounds,1,33,100,0.8185417896230176,1.0
+gcn_string,Neurotransmitter receptors and postsynaptic signal transmission,1,39,100,0.8673709550882021,1.0
+gcn_string,Transmission across Chemical Synapses,1,53,100,0.9364210296266858,1.0
+gcn_string,ABC transporter disorders,0,5,100,1.0,1.0
+gcn_string,ABC-family protein mediated transport,0,8,100,1.0,1.0
+gcn_string,ATP-dependent chromatin remodelers,0,6,100,1.0,1.0
+gcn_string,Acetylcholine binding and downstream events,0,5,100,1.0,1.0
+gcn_string,Activation of GABAB receptors,0,6,100,1.0,1.0
+gcn_string,Activation of HOX genes during differentiation,0,6,100,1.0,1.0
+gcn_string,Activation of Matrix Metalloproteinases,0,10,100,1.0,1.0
+gcn_string,Activation of STAT3 by cadherin engagement,0,5,100,1.0,1.0
+gcn_string,Activation of anterior HOX genes in hindbrain development during early embryogenesis,0,6,100,1.0,1.0
+gcn_string,Acyl chain remodelling of PC,0,8,100,1.0,1.0
+gcn_string,Acyl chain remodelling of PE,0,8,100,1.0,1.0
+gcn_string,Acyl chain remodelling of PG,0,7,100,1.0,1.0
+gcn_string,Acyl chain remodelling of PI,0,7,100,1.0,1.0
+gcn_string,Acyl chain remodelling of PS,0,7,100,1.0,1.0
+gcn_string,Adherens junctions interactions,0,19,100,1.0,1.0
+gcn_string,Adipogenesis,0,9,100,1.0,1.0
+gcn_string,Amino acid transport across the plasma membrane,0,7,100,1.0,1.0
+gcn_string,Amyloid fiber formation,0,8,100,1.0,1.0
+gcn_string,Anti-inflammatory response favouring Leishmania parasite infection,0,6,100,1.0,1.0
+gcn_string,Antigen activates B Cell Receptor (BCR) leading to generation of second messengers,0,5,100,1.0,1.0
+gcn_string,Antigen processing-Cross presentation,0,7,100,1.0,1.0
+gcn_string,Antigen processing: Ubiquitination & Proteasome degradation,0,7,100,1.0,1.0
+gcn_string,Antimicrobial mechanism of IFN-stimulated genes,0,11,100,1.0,1.0
+gcn_string,Antimicrobial peptides,0,20,100,1.0,1.0
+gcn_string,Apoptosis,0,6,100,1.0,1.0
+gcn_string,Aquaporin-mediated transport,0,6,100,1.0,1.0
+gcn_string,Arachidonate metabolism,0,21,100,1.0,1.0
+gcn_string,Assembly and cell surface presentation of NMDA receptors,0,11,100,1.0,1.0
+gcn_string,Assembly of the 9+2 motile cilia,0,13,100,1.0,1.0
+gcn_string,Assembly of the epithelial motile cilia,0,10,100,1.0,1.0
+gcn_string,Attachment and Entry_9694614,0,5,100,1.0,1.0
+gcn_string,Attachment of bacteria to epithelial cells,0,7,100,1.0,1.0
+gcn_string,Autophagy,0,8,100,1.0,1.0
+gcn_string,Azathioprine ADME,0,5,100,1.0,1.0
+gcn_string,Bacterial Infection Pathways,0,17,100,1.0,1.0
+gcn_string,Beta-catenin independent WNT signaling,0,9,100,1.0,1.0
+gcn_string,Bile acid and bile salt metabolism,0,9,100,1.0,1.0
+gcn_string,Binding and Uptake of Ligands by Scavenger Receptors,0,15,100,1.0,1.0
+gcn_string,Biofilm formation,0,7,100,1.0,1.0
+gcn_string,Biosynthesis of DHA-derived SPMs,0,7,100,1.0,1.0
+gcn_string,Biosynthesis of specialized proresolving mediators (SPMs),0,7,100,1.0,1.0
+gcn_string,Blood group systems biosynthesis,0,5,100,1.0,1.0
+gcn_string,CHD chromatin remodelers,0,5,100,1.0,1.0
+gcn_string,COPI-mediated anterograde transport,0,5,100,1.0,1.0
+gcn_string,CS/DS degradation,0,5,100,1.0,1.0
+gcn_string,Ca-dependent events,0,6,100,1.0,1.0
+gcn_string,Ca2+ pathway,0,5,100,1.0,1.0
+gcn_string,CaM pathway,0,5,100,1.0,1.0
+gcn_string,Calmodulin induced events,0,5,100,1.0,1.0
+gcn_string,Cardiac conduction,0,42,100,1.0,1.0
+gcn_string,Cardiogenesis,0,6,100,1.0,1.0
+gcn_string,Cargo recognition for clathrin-mediated endocytosis,0,13,100,1.0,1.0
+gcn_string,Cellular response to chemical stress,0,12,100,1.0,1.0
+gcn_string,Cellular response to heat stress,0,7,100,1.0,1.0
+gcn_string,Cellular response to starvation,0,5,100,1.0,1.0
+gcn_string,Cellular responses to mechanical stimuli,0,7,100,1.0,1.0
+gcn_string,Chemokine receptors bind chemokines,0,24,100,1.0,1.0
+gcn_string,Chondroitin sulfate/dermatan sulfate metabolism,0,6,100,1.0,1.0
+gcn_string,Chromatin modifying enzymes,0,6,100,1.0,1.0
+gcn_string,Circadian clock,0,7,100,1.0,1.0
+gcn_string,Class B/2 (Secretin family receptors),0,12,100,1.0,1.0
+gcn_string,Clathrin-mediated endocytosis,0,13,100,1.0,1.0
+gcn_string,Co-inhibition by PD-1,0,10,100,1.0,1.0
+gcn_string,Coagulation pathway,0,12,100,1.0,1.0
+gcn_string,Collagen chain trimerization,0,18,100,1.0,1.0
+gcn_string,Collagen degradation,0,24,100,1.0,1.0
+gcn_string,Complement cascade,0,8,100,1.0,1.0
+gcn_string,Constitutive Signaling by Aberrant PI3K in Cancer,0,15,100,1.0,1.0
+gcn_string,Cotranslational targeting of proteins to the endoplasmic reticulum,0,6,100,1.0,1.0
+gcn_string,Cytochrome P450 - arranged by substrate type,0,22,100,1.0,1.0
+gcn_string,Cytoprotection by HMOX1,0,5,100,1.0,1.0
+gcn_string,DAG and IP3 signaling,0,5,100,1.0,1.0
+gcn_string,Defective B3GALT6 causes EDSP2 and SEMDJL1,0,6,100,1.0,1.0
+gcn_string,Defective B3GAT3 causes JDSSDHD,0,6,100,1.0,1.0
+gcn_string,"Defective B4GALT7 causes EDS, progeroid type",0,6,100,1.0,1.0
+gcn_string,Dengue Virus-Host Interactions,0,8,100,1.0,1.0
+gcn_string,Developmental Cell Lineages,0,10,100,1.0,1.0
+gcn_string,Developmental Cell Lineages of the Endocrine Pancreas,0,8,100,1.0,1.0
+gcn_string,Developmental Cell Lineages of the Exocrine Pancreas,0,8,100,1.0,1.0
+gcn_string,Developmental Lineage of Pancreatic Ductal Cells,0,7,100,1.0,1.0
+gcn_string,Developmental Lineage of Pancreatic Endocrine Mid Progenitor Cells,0,8,100,1.0,1.0
+gcn_string,Differentiation of T cells,0,5,100,1.0,1.0
+gcn_string,Digestion,0,5,100,1.0,1.0
+gcn_string,Digestion and absorption,0,6,100,1.0,1.0
+gcn_string,Diseases associated with glycosaminoglycan metabolism,0,10,100,1.0,1.0
+gcn_string,Diseases associated with the TLR signaling cascade,0,7,100,1.0,1.0
+gcn_string,Diseases associated with visual transduction,0,5,100,1.0,1.0
+gcn_string,Diseases of Immune System,0,7,100,1.0,1.0
+gcn_string,Diseases of the neuronal system,0,5,100,1.0,1.0
+gcn_string,Downregulation of ERBB2 signaling,0,5,100,1.0,1.0
+gcn_string,Downstream TCR signaling,0,5,100,1.0,1.0
+gcn_string,ECM proteoglycans,0,24,100,1.0,1.0
+gcn_string,EPH-Ephrin signaling,0,11,100,1.0,1.0
+gcn_string,EPH-ephrin mediated repulsion of cells,0,7,100,1.0,1.0
+gcn_string,EPHA-mediated growth cone collapse,0,8,100,1.0,1.0
+gcn_string,ER to Golgi Anterograde Transport,0,6,100,1.0,1.0
+gcn_string,ER-Phagosome pathway,0,6,100,1.0,1.0
+gcn_string,ERBB2 Activates PTK6 Signaling,0,5,100,1.0,1.0
+gcn_string,ERBB2 Regulates Cell Motility,0,5,100,1.0,1.0
+gcn_string,ESR-mediated signaling,0,17,100,1.0,1.0
+gcn_string,Early SARS-CoV-2 Infection Events,0,5,100,1.0,1.0
+gcn_string,Eicosanoids,0,7,100,1.0,1.0
+gcn_string,Elastic fibre formation,0,11,100,1.0,1.0
+gcn_string,Endogenous sterols,0,5,100,1.0,1.0
+gcn_string,Epigenetic regulation by WDR5-containing histone modifying complexes,0,6,100,1.0,1.0
+gcn_string,Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes,0,6,100,1.0,1.0
+gcn_string,Epigenetic regulation of gene expression,0,7,100,1.0,1.0
+gcn_string,Epigenetic regulation of gene expression by MLL3 and MLL4 complexes,0,6,100,1.0,1.0
+gcn_string,Estrogen-dependent gene expression,0,9,100,1.0,1.0
+gcn_string,Eukaryotic Translation Elongation,0,5,100,1.0,1.0
+gcn_string,Extra-nuclear estrogen signaling,0,9,100,1.0,1.0
+gcn_string,FOXO-mediated transcription,0,7,100,1.0,1.0
+gcn_string,"FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes",0,5,100,1.0,1.0
+gcn_string,Factors involved in megakaryocyte development and platelet production,0,7,100,1.0,1.0
+gcn_string,Fatty acid metabolism,0,27,100,1.0,1.0
+gcn_string,Fatty acids,0,8,100,1.0,1.0
+gcn_string,Fibrin formation,0,5,100,1.0,1.0
+gcn_string,Fibronectin matrix formation,0,10,100,1.0,1.0
+gcn_string,Formation of the dystrophin-glycoprotein complex (DGC),0,7,100,1.0,1.0
+gcn_string,Formation of the ureteric bud,0,13,100,1.0,1.0
+gcn_string,G alpha (s) signalling events,0,15,100,1.0,1.0
+gcn_string,G alpha (z) signalling events,0,8,100,1.0,1.0
+gcn_string,G-protein mediated events,0,7,100,1.0,1.0
+gcn_string,GABA B receptor activation,0,6,100,1.0,1.0
+gcn_string,GABA receptor activation,0,12,100,1.0,1.0
+gcn_string,GRB2 events in ERBB2 signaling,0,5,100,1.0,1.0
+gcn_string,Gap junction assembly,0,6,100,1.0,1.0
+gcn_string,Gap junction trafficking,0,6,100,1.0,1.0
+gcn_string,Gap junction trafficking and regulation,0,6,100,1.0,1.0
+gcn_string,Gastrulation,0,19,100,1.0,1.0
+gcn_string,Generation of second messenger molecules,0,5,100,1.0,1.0
+gcn_string,Glucose metabolism,0,7,100,1.0,1.0
+gcn_string,"Glutamate binding, activation of AMPA receptors and synaptic plasticity",0,5,100,1.0,1.0
+gcn_string,Glutathione conjugation,0,8,100,1.0,1.0
+gcn_string,Glycosaminoglycan metabolism,0,20,100,1.0,1.0
+gcn_string,Glycosaminoglycan-protein linkage region biosynthesis,0,6,100,1.0,1.0
+gcn_string,Glycosphingolipid metabolism,0,6,100,1.0,1.0
+gcn_string,HS-GAG biosynthesis,0,8,100,1.0,1.0
+gcn_string,HSF1-dependent transactivation,0,6,100,1.0,1.0
+gcn_string,HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand,0,5,100,1.0,1.0
+gcn_string,Hedgehog 'off' state,0,5,100,1.0,1.0
+gcn_string,Heparan sulfate/heparin (HS-GAG) metabolism,0,8,100,1.0,1.0
+gcn_string,IL-6-type cytokine receptor ligand interactions,0,5,100,1.0,1.0
+gcn_string,IRAK4 deficiency (TLR2/4),0,5,100,1.0,1.0
+gcn_string,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,0,24,100,1.0,1.0
+gcn_string,"Incretin synthesis, secretion, and inactivation",0,5,100,1.0,1.0
+gcn_string,Induction of Cell-Cell Fusion,0,5,100,1.0,1.0
+gcn_string,Infection with Enterobacteria,0,11,100,1.0,1.0
+gcn_string,Influenza Infection,0,6,100,1.0,1.0
+gcn_string,Influenza Viral RNA Transcription and Replication,0,5,100,1.0,1.0
+gcn_string,Integrin cell surface interactions,0,23,100,1.0,1.0
+gcn_string,Interaction between L1 and Ankyrins,0,10,100,1.0,1.0
+gcn_string,Interferon alpha/beta signaling,0,8,100,1.0,1.0
+gcn_string,Interferon gamma signaling,0,17,100,1.0,1.0
+gcn_string,Interleukin-1 family signaling,0,9,100,1.0,1.0
+gcn_string,Interleukin-1 signaling,0,5,100,1.0,1.0
+gcn_string,Interleukin-10 signaling,0,15,100,1.0,1.0
+gcn_string,Interleukin-12 family signaling,0,6,100,1.0,1.0
+gcn_string,Interleukin-20 family signaling,0,5,100,1.0,1.0
+gcn_string,Interleukin-4 and Interleukin-13 signaling,0,26,100,1.0,1.0
+gcn_string,Interleukin-6 family signaling,0,6,100,1.0,1.0
+gcn_string,Inwardly rectifying K+ channels,0,5,100,1.0,1.0
+gcn_string,Ion channel transport,0,41,100,1.0,1.0
+gcn_string,Ion homeostasis,0,20,100,1.0,1.0
+gcn_string,Ion transport by P-type ATPases,0,15,100,1.0,1.0
+gcn_string,Iron uptake and transport,0,6,100,1.0,1.0
+gcn_string,KEAP1-NFE2L2 pathway,0,6,100,1.0,1.0
+gcn_string,Keratan sulfate degradation,0,5,100,1.0,1.0
+gcn_string,Keratan sulfate/keratin metabolism,0,6,100,1.0,1.0
+gcn_string,LGI-ADAM interactions,0,5,100,1.0,1.0
+gcn_string,Late SARS-CoV-2 Infection Events,0,8,100,1.0,1.0
+gcn_string,Leishmania infection,0,11,100,1.0,1.0
+gcn_string,Leishmania parasite growth and survival,0,6,100,1.0,1.0
+gcn_string,Long-term potentiation,0,10,100,1.0,1.0
+gcn_string,MAPK1/MAPK3 signaling,0,28,100,1.0,1.0
+gcn_string,MET activates PTK2 signaling,0,7,100,1.0,1.0
+gcn_string,MET promotes cell motility,0,7,100,1.0,1.0
+gcn_string,MHC class II antigen presentation,0,7,100,1.0,1.0
+gcn_string,MITF-M-dependent gene expression,0,12,100,1.0,1.0
+gcn_string,MITF-M-regulated melanocyte development,0,16,100,1.0,1.0
+gcn_string,MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis,0,6,100,1.0,1.0
+gcn_string,Macroautophagy,0,6,100,1.0,1.0
+gcn_string,Meiosis,0,5,100,1.0,1.0
+gcn_string,Metabolic disorders of biological oxidation enzymes,0,7,100,1.0,1.0
+gcn_string,Metabolism of Angiotensinogen to Angiotensins,0,7,100,1.0,1.0
+gcn_string,Metabolism of carbohydrates and carbohydrate derivatives,0,37,100,1.0,1.0
+gcn_string,Metabolism of fat-soluble vitamins,0,10,100,1.0,1.0
+gcn_string,Metabolism of nucleotides,0,6,100,1.0,1.0
+gcn_string,Metabolism of steroid hormones,0,6,100,1.0,1.0
+gcn_string,Metabolism of steroids,0,16,100,1.0,1.0
+gcn_string,Metal ion SLC transporters,0,8,100,1.0,1.0
+gcn_string,Miscellaneous substrates,0,6,100,1.0,1.0
+gcn_string,Miscellaneous transport and binding events,0,6,100,1.0,1.0
+gcn_string,Molecules associated with elastic fibres,0,10,100,1.0,1.0
+gcn_string,Muscle contraction,0,70,100,1.0,1.0
+gcn_string,MyD88 deficiency (TLR2/4),0,5,100,1.0,1.0
+gcn_string,MyD88:MAL(TIRAP) cascade initiated on plasma membrane,0,7,100,1.0,1.0
+gcn_string,Myogenesis,0,7,100,1.0,1.0
+gcn_string,NCAM signaling for neurite out-growth,0,13,100,1.0,1.0
+gcn_string,NCAM1 interactions,0,13,100,1.0,1.0
+gcn_string,NR1H2 and NR1H3-mediated signaling,0,6,100,1.0,1.0
+gcn_string,Neddylation,0,9,100,1.0,1.0
+gcn_string,Negative regulation of NMDA receptor-mediated neuronal transmission,0,8,100,1.0,1.0
+gcn_string,Negative regulation of TCF-dependent signaling by WNT ligand antagonists,0,6,100,1.0,1.0
+gcn_string,Negative regulation of the PI3K/AKT network,0,18,100,1.0,1.0
+gcn_string,Neurexins and neuroligins,0,13,100,1.0,1.0
+gcn_string,Neurotransmitter release cycle,0,8,100,1.0,1.0
+gcn_string,Non-integrin membrane-ECM interactions,0,20,100,1.0,1.0
+gcn_string,Nuclear Receptor transcription pathway,0,12,100,1.0,1.0
+gcn_string,Nuclear events mediated by NFE2L2,0,6,100,1.0,1.0
+gcn_string,Nuclear signaling by ERBB4,0,9,100,1.0,1.0
+gcn_string,Oncogenic MAPK signaling,0,6,100,1.0,1.0
+gcn_string,Opioid Signalling,0,10,100,1.0,1.0
+gcn_string,PCP/CE pathway,0,5,100,1.0,1.0
+gcn_string,PI3K events in ERBB2 signaling,0,5,100,1.0,1.0
+gcn_string,PI3K/AKT Signaling in Cancer,0,15,100,1.0,1.0
+gcn_string,"PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",0,18,100,1.0,1.0
+gcn_string,PIP3 activates AKT signaling,0,20,100,1.0,1.0
+gcn_string,PLC beta mediated events,0,7,100,1.0,1.0
+gcn_string,PPARA activates gene expression,0,9,100,1.0,1.0
+gcn_string,Paracetamol ADME,0,8,100,1.0,1.0
+gcn_string,Paradoxical activation of RAF signaling by kinase inactive BRAF,0,5,100,1.0,1.0
+gcn_string,Parasitic Infection Pathways,0,11,100,1.0,1.0
+gcn_string,Peptide hormone metabolism,0,17,100,1.0,1.0
+gcn_string,Peptide ligand-binding receptors,0,46,100,1.0,1.0
+gcn_string,Phase 0 - rapid depolarisation,0,13,100,1.0,1.0
+gcn_string,Physiological factors,0,5,100,1.0,1.0
+gcn_string,Plasma lipoprotein remodeling,0,5,100,1.0,1.0
+gcn_string,Platelet Aggregation (Plug Formation),0,7,100,1.0,1.0
+gcn_string,"Platelet activation, signaling and aggregation",0,30,100,1.0,1.0
+gcn_string,Platelet degranulation,0,21,100,1.0,1.0
+gcn_string,Platelet homeostasis,0,10,100,1.0,1.0
+gcn_string,Postsynaptic nicotinic acetylcholine receptors,0,5,100,1.0,1.0
+gcn_string,Potassium Channels,0,20,100,1.0,1.0
+gcn_string,Potential therapeutics for SARS,0,8,100,1.0,1.0
+gcn_string,Processing of antigen in germinal center B cells,0,6,100,1.0,1.0
+gcn_string,Programmed Cell Death,0,8,100,1.0,1.0
+gcn_string,RA biosynthesis pathway,0,9,100,1.0,1.0
+gcn_string,RAF/MAP kinase cascade,0,26,100,1.0,1.0
+gcn_string,RHO GTPase Effectors,0,8,100,1.0,1.0
+gcn_string,ROS and RNS production in phagocytes,0,5,100,1.0,1.0
+gcn_string,RSV-host interactions,0,5,100,1.0,1.0
+gcn_string,Ras activation upon Ca2+ influx through NMDA receptor,0,7,100,1.0,1.0
+gcn_string,Regulation of CDH1 Expression and Function,0,6,100,1.0,1.0
+gcn_string,Regulation of Complement cascade,0,5,100,1.0,1.0
+gcn_string,Regulation of Expression and Function of Type I Classical Cadherins,0,6,100,1.0,1.0
+gcn_string,Regulation of Expression and Function of Type II Classical Cadherins,0,6,100,1.0,1.0
+gcn_string,Regulation of Homotypic Cell-Cell Adhesion,0,12,100,1.0,1.0
+gcn_string,Regulation of MITF-M-dependent genes involved in pigmentation,0,5,100,1.0,1.0
+gcn_string,Regulation of PD-L1(CD274) expression,0,6,100,1.0,1.0
+gcn_string,Regulation of T cell activation by CD28 family,0,10,100,1.0,1.0
+gcn_string,Regulation of TLR by endogenous ligand,0,8,100,1.0,1.0
+gcn_string,Regulation of beta-cell development,0,6,100,1.0,1.0
+gcn_string,Regulation of clotting cascade,0,10,100,1.0,1.0
+gcn_string,Regulation of expression of SLITs and ROBOs,0,11,100,1.0,1.0
+gcn_string,Regulation of gene expression in beta cells,0,5,100,1.0,1.0
+gcn_string,Regulation of lipid metabolism by PPARalpha,0,9,100,1.0,1.0
+gcn_string,Reproduction,0,5,100,1.0,1.0
+gcn_string,Respiratory Syncytial Virus Infection Pathway,0,5,100,1.0,1.0
+gcn_string,Response of endothelial cells to shear stress,0,5,100,1.0,1.0
+gcn_string,Response to elevated platelet cytosolic Ca2+,0,21,100,1.0,1.0
+gcn_string,Retinoid cycle disease events,0,5,100,1.0,1.0
+gcn_string,Retinoid metabolism and transport,0,10,100,1.0,1.0
+gcn_string,SARS-CoV-1 Infection,0,6,100,1.0,1.0
+gcn_string,SARS-CoV-2 activates/modulates innate and adaptive immune responses,0,6,100,1.0,1.0
+gcn_string,SARS-CoV-2-host interactions,0,8,100,1.0,1.0
+gcn_string,SHC1 events in ERBB2 signaling,0,5,100,1.0,1.0
+gcn_string,SLC-mediated transport of amino acids,0,8,100,1.0,1.0
+gcn_string,SLC-mediated transport of neurotransmitters,0,7,100,1.0,1.0
+gcn_string,SUMO E3 ligases SUMOylate target proteins,0,10,100,1.0,1.0
+gcn_string,SUMOylation,0,10,100,1.0,1.0
+gcn_string,SUMOylation of intracellular receptors,0,6,100,1.0,1.0
+gcn_string,Scavenging by Class A Receptors,0,7,100,1.0,1.0
+gcn_string,Scavenging of heme from plasma,0,5,100,1.0,1.0
+gcn_string,Selective autophagy,0,5,100,1.0,1.0
+gcn_string,Selenoamino acid metabolism,0,6,100,1.0,1.0
+gcn_string,Semaphorin interactions,0,8,100,1.0,1.0
+gcn_string,"Sensory perception of sweet, bitter, and umami (glutamate) taste",0,6,100,1.0,1.0
+gcn_string,Sensory perception of taste,0,10,100,1.0,1.0
+gcn_string,Sensory processing of sound,0,10,100,1.0,1.0
+gcn_string,Sensory processing of sound by inner hair cells of the cochlea,0,9,100,1.0,1.0
+gcn_string,Sensory processing of sound by outer hair cells of the cochlea,0,9,100,1.0,1.0
+gcn_string,Signaling by BRAF and RAF1 fusions,0,5,100,1.0,1.0
+gcn_string,Signaling by ERBB2,0,5,100,1.0,1.0
+gcn_string,Signaling by ERBB2 KD Mutants,0,5,100,1.0,1.0
+gcn_string,Signaling by ERBB2 TMD/JMD mutants,0,5,100,1.0,1.0
+gcn_string,Signaling by ERBB2 in Cancer,0,5,100,1.0,1.0
+gcn_string,Signaling by ERBB4,0,14,100,1.0,1.0
+gcn_string,Signaling by FGFR,0,6,100,1.0,1.0
+gcn_string,Signaling by Hedgehog,0,10,100,1.0,1.0
+gcn_string,Signaling by MET,0,9,100,1.0,1.0
+gcn_string,Signaling by Non-Receptor Tyrosine Kinases,0,5,100,1.0,1.0
+gcn_string,Signaling by Nuclear Receptors,0,36,100,1.0,1.0
+gcn_string,Signaling by PDGF,0,10,100,1.0,1.0
+gcn_string,Signaling by PTK6,0,5,100,1.0,1.0
+gcn_string,Signaling by RAF1 mutants,0,5,100,1.0,1.0
+gcn_string,Signaling by RAS mutants,0,5,100,1.0,1.0
+gcn_string,Signaling by ROBO receptors,0,15,100,1.0,1.0
+gcn_string,Signaling by Retinoic Acid,0,13,100,1.0,1.0
+gcn_string,Signaling by TGF-beta Receptor Complex,0,6,100,1.0,1.0
+gcn_string,Signaling by TGFBR3,0,6,100,1.0,1.0
+gcn_string,Signaling by moderate kinase activity BRAF mutants,0,5,100,1.0,1.0
+gcn_string,Signaling by the B Cell Receptor (BCR),0,6,100,1.0,1.0
+gcn_string,Signaling downstream of RAS mutants,0,5,100,1.0,1.0
+gcn_string,Somatic hypermutation of immunoglobulin genes,0,5,100,1.0,1.0
+gcn_string,Specification of the neural plate border,0,5,100,1.0,1.0
+gcn_string,Sphingolipid metabolism,0,11,100,1.0,1.0
+gcn_string,Stimuli-sensing channels,0,24,100,1.0,1.0
+gcn_string,Striated Muscle Contraction,0,25,100,1.0,1.0
+gcn_string,Synaptic adhesion-like molecules,0,5,100,1.0,1.0
+gcn_string,Syndecan interactions,0,5,100,1.0,1.0
+gcn_string,Synthesis of Leukotrienes (LT) and Eoxins (EX),0,6,100,1.0,1.0
+gcn_string,Synthesis of PA,0,7,100,1.0,1.0
+gcn_string,Synthesis of PC,0,5,100,1.0,1.0
+gcn_string,Synthesis of Prostaglandins (PG) and Thromboxanes (TX),0,5,100,1.0,1.0
+gcn_string,Synthesis of bile acids and bile salts,0,5,100,1.0,1.0
+gcn_string,Synthesis of bile acids and bile salts via 24-hydroxycholesterol,0,5,100,1.0,1.0
+gcn_string,TCR signaling,0,6,100,1.0,1.0
+gcn_string,TGFBR3 expression,0,5,100,1.0,1.0
+gcn_string,TNFR2 non-canonical NF-kB pathway,0,6,100,1.0,1.0
+gcn_string,TNFs bind their physiological receptors,0,6,100,1.0,1.0
+gcn_string,TP53 Regulates Metabolic Genes,0,6,100,1.0,1.0
+gcn_string,The canonical retinoid cycle in rods (twilight vision),0,8,100,1.0,1.0
+gcn_string,Tight junction interactions,0,8,100,1.0,1.0
+gcn_string,Toll Like Receptor 2 (TLR2) Cascade,0,8,100,1.0,1.0
+gcn_string,Toll Like Receptor 4 (TLR4) Cascade,0,9,100,1.0,1.0
+gcn_string,Toll Like Receptor TLR1:TLR2 Cascade,0,8,100,1.0,1.0
+gcn_string,Toll Like Receptor TLR6:TLR2 Cascade,0,7,100,1.0,1.0
+gcn_string,Toll-like Receptor Cascades,0,12,100,1.0,1.0
+gcn_string,Trafficking of AMPA receptors,0,5,100,1.0,1.0
+gcn_string,Transcriptional Regulation by MECP2,0,8,100,1.0,1.0
+gcn_string,Transcriptional and post-translational regulation of MITF-M expression and activity,0,6,100,1.0,1.0
+gcn_string,Transcriptional regulation by RUNX1,0,11,100,1.0,1.0
+gcn_string,Transcriptional regulation of pluripotent stem cells,0,8,100,1.0,1.0
+gcn_string,Transcriptional regulation of testis differentiation,0,7,100,1.0,1.0
+gcn_string,Transcriptional regulation of white adipocyte differentiation,0,7,100,1.0,1.0
+gcn_string,"Transport of vitamins, nucleosides, and related molecules",0,5,100,1.0,1.0
+gcn_string,Transport to the Golgi and subsequent modification,0,9,100,1.0,1.0
+gcn_string,Triglyceride metabolism,0,5,100,1.0,1.0
+gcn_string,"Unblocking of NMDA receptors, glutamate binding and activation",0,9,100,1.0,1.0
+gcn_string,Visual phototransduction,0,18,100,1.0,1.0
+gcn_string,Voltage gated Potassium channels,0,12,100,1.0,1.0
+gcn_string,WNT ligand biogenesis and trafficking,0,5,100,1.0,1.0
+gcn_string,Xenobiotics,0,8,100,1.0,1.0
+lasso,EPH-ephrin mediated repulsion of cells,2,7,30,0.00436059917792779,1.0
+lasso,EPH-Ephrin signaling,2,11,30,0.011001966843012016,1.0
+lasso,Post-translational protein phosphorylation,2,23,30,0.04527973660018969,1.0
+lasso,Cell-cell junction organization,2,28,30,0.06460893191735802,1.0
+lasso,Fibrin formation,1,5,30,0.07285420206600139,1.0
+lasso,IRAK4 deficiency (TLR2/4),1,5,30,0.07285420206600139,1.0
+lasso,MyD88 deficiency (TLR2/4),1,5,30,0.07285420206600139,1.0
+lasso,Paradoxical activation of RAF signaling by kinase inactive BRAF,1,5,30,0.07285420206600139,1.0
+lasso,SLC-mediated transport of inorganic anions,1,5,30,0.07285420206600139,1.0
+lasso,Signaling by BRAF and RAF1 fusions,1,5,30,0.07285420206600139,1.0
+lasso,Signaling by RAF1 mutants,1,5,30,0.07285420206600139,1.0
+lasso,Signaling by RAS mutants,1,5,30,0.07285420206600139,1.0
+lasso,Signaling by moderate kinase activity BRAF mutants,1,5,30,0.07285420206600139,1.0
+lasso,Signaling downstream of RAS mutants,1,5,30,0.07285420206600139,1.0
+lasso,Cell junction organization,2,31,30,0.07732296897230974,1.0
+lasso,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs),2,31,30,0.07732296897230974,1.0
+lasso,ER-Phagosome pathway,1,6,30,0.08679624414019682,1.0
+lasso,Oncogenic MAPK signaling,1,6,30,0.08679624414019682,1.0
+lasso,SARS-CoV-2 activates/modulates innate and adaptive immune responses,1,6,30,0.08679624414019682,1.0
+lasso,Antigen processing-Cross presentation,1,7,30,0.100535518300575,1.0
+lasso,Diseases associated with the TLR signaling cascade,1,7,30,0.100535518300575,1.0
+lasso,Diseases of Immune System,1,7,30,0.100535518300575,1.0
+lasso,Formation of the nephric duct,1,7,30,0.100535518300575,1.0
+lasso,MyD88:MAL(TIRAP) cascade initiated on plasma membrane,1,7,30,0.100535518300575,1.0
+lasso,Platelet Aggregation (Plug Formation),1,7,30,0.100535518300575,1.0
+lasso,Scavenging by Class A Receptors,1,7,30,0.100535518300575,1.0
+lasso,Toll Like Receptor TLR6:TLR2 Cascade,1,7,30,0.100535518300575,1.0
+lasso,Amyloid fiber formation,1,8,30,0.11407487326845397,1.0
+lasso,Complement cascade,1,8,30,0.11407487326845397,1.0
+lasso,Dengue Virus-Host Interactions,1,8,30,0.11407487326845397,1.0
+lasso,EPHA-mediated growth cone collapse,1,8,30,0.11407487326845397,1.0
+lasso,Paracetamol ADME,1,8,30,0.11407487326845397,1.0
+lasso,Regulation of TLR by endogenous ligand,1,8,30,0.11407487326845397,1.0
+lasso,SARS-CoV-2-host interactions,1,8,30,0.11407487326845397,1.0
+lasso,Tight junction interactions,1,8,30,0.11407487326845397,1.0
+lasso,Toll Like Receptor 2 (TLR2) Cascade,1,8,30,0.11407487326845397,1.0
+lasso,Toll Like Receptor TLR1:TLR2 Cascade,1,8,30,0.11407487326845397,1.0
+lasso,Extra-nuclear estrogen signaling,1,9,30,0.12741711915296516,1.0
+lasso,Toll Like Receptor 4 (TLR4) Cascade,1,9,30,0.12741711915296516,1.0
+lasso,Activation of Matrix Metalloproteinases,1,10,30,0.1405650279552811,1.0
+lasso,Coagulation pathway,1,12,30,0.16628873475932085,1.0
+lasso,Toll-like Receptor Cascades,1,12,30,0.16628873475932085,1.0
+lasso,Binding and Uptake of Ligands by Scavenger Receptors,1,15,30,0.20348393042937263,1.0
+lasso,Biological oxidations,2,56,30,0.2042629654777997,1.0
+lasso,ESR-mediated signaling,1,17,30,0.22738402385718826,1.0
+lasso,Gastrulation,1,19,30,0.2505901854088994,1.0
+lasso,Assembly of collagen fibrils and other multimeric structures,1,21,30,0.2731218879554981,1.0
+lasso,Phospholipid metabolism,1,21,30,0.2731218879554981,1.0
+lasso,Platelet degranulation,1,21,30,0.2731218879554981,1.0
+lasso,Response to elevated platelet cytosolic Ca2+,1,21,30,0.2731218879554981,1.0
+lasso,Kidney development,1,22,30,0.28414075776920955,1.0
+lasso,Integrin cell surface interactions,1,23,30,0.29499807691325597,1.0
+lasso,Phase II - Conjugation of compounds,1,23,30,0.29499807691325597,1.0
+lasso,Collagen degradation,1,24,30,0.30569613340926116,1.0
+lasso,Interleukin-4 and Interleukin-13 signaling,1,26,30,0.32662345463794695,1.0
+lasso,RAF/MAP kinase cascade,1,26,30,0.32662345463794695,1.0
+lasso,Collagen formation,1,27,30,0.3368571407376742,1.0
+lasso,Drug ADME,1,28,30,0.34694040773101903,1.0
+lasso,MAPK1/MAPK3 signaling,1,28,30,0.34694040773101903,1.0
+lasso,"Platelet activation, signaling and aggregation",1,30,30,0.3666641982144425,1.0
+lasso,Phase I - Functionalization of compounds,1,33,30,0.39517419206666665,1.0
+lasso,Signaling by Nuclear Receptors,1,36,30,0.4224417003299796,1.0
+lasso,Degradation of the extracellular matrix,1,41,30,0.4652677139783636,1.0
+lasso,SLC-mediated transmembrane transport,1,46,30,0.5050163727198975,1.0
+lasso,ABC transporter disorders,0,5,30,1.0,1.0
+lasso,ABC-family protein mediated transport,0,8,30,1.0,1.0
+lasso,ATP-dependent chromatin remodelers,0,6,30,1.0,1.0
+lasso,Acetylcholine binding and downstream events,0,5,30,1.0,1.0
+lasso,Activation of GABAB receptors,0,6,30,1.0,1.0
+lasso,Activation of HOX genes during differentiation,0,6,30,1.0,1.0
+lasso,Activation of NMDA receptors and postsynaptic events,0,18,30,1.0,1.0
+lasso,Activation of STAT3 by cadherin engagement,0,5,30,1.0,1.0
+lasso,Activation of anterior HOX genes in hindbrain development during early embryogenesis,0,6,30,1.0,1.0
+lasso,Acyl chain remodelling of PC,0,8,30,1.0,1.0
+lasso,Acyl chain remodelling of PE,0,8,30,1.0,1.0
+lasso,Acyl chain remodelling of PG,0,7,30,1.0,1.0
+lasso,Acyl chain remodelling of PI,0,7,30,1.0,1.0
+lasso,Acyl chain remodelling of PS,0,7,30,1.0,1.0
+lasso,Adherens junctions interactions,0,19,30,1.0,1.0
+lasso,Adipogenesis,0,9,30,1.0,1.0
+lasso,Amine ligand-binding receptors,0,6,30,1.0,1.0
+lasso,Amino acid transport across the plasma membrane,0,7,30,1.0,1.0
+lasso,Anchoring fibril formation,0,7,30,1.0,1.0
+lasso,Anti-inflammatory response favouring Leishmania parasite infection,0,6,30,1.0,1.0
+lasso,Antigen activates B Cell Receptor (BCR) leading to generation of second messengers,0,5,30,1.0,1.0
+lasso,Antigen processing: Ubiquitination & Proteasome degradation,0,7,30,1.0,1.0
+lasso,Antimicrobial mechanism of IFN-stimulated genes,0,11,30,1.0,1.0
+lasso,Antimicrobial peptides,0,20,30,1.0,1.0
+lasso,Apoptosis,0,6,30,1.0,1.0
+lasso,Aquaporin-mediated transport,0,6,30,1.0,1.0
+lasso,Arachidonate metabolism,0,21,30,1.0,1.0
+lasso,Aspirin ADME,0,13,30,1.0,1.0
+lasso,Assembly and cell surface presentation of NMDA receptors,0,11,30,1.0,1.0
+lasso,Assembly of the 9+2 motile cilia,0,13,30,1.0,1.0
+lasso,Assembly of the epithelial motile cilia,0,10,30,1.0,1.0
+lasso,Attachment and Entry_9694614,0,5,30,1.0,1.0
+lasso,Attachment of bacteria to epithelial cells,0,7,30,1.0,1.0
+lasso,Autophagy,0,8,30,1.0,1.0
+lasso,Azathioprine ADME,0,5,30,1.0,1.0
+lasso,Bacterial Infection Pathways,0,17,30,1.0,1.0
+lasso,Beta-catenin independent WNT signaling,0,9,30,1.0,1.0
+lasso,Bile acid and bile salt metabolism,0,9,30,1.0,1.0
+lasso,Biofilm formation,0,7,30,1.0,1.0
+lasso,Biosynthesis of DHA-derived SPMs,0,7,30,1.0,1.0
+lasso,Biosynthesis of specialized proresolving mediators (SPMs),0,7,30,1.0,1.0
+lasso,Blood group systems biosynthesis,0,5,30,1.0,1.0
+lasso,C-type lectin receptors (CLRs),0,14,30,1.0,1.0
+lasso,CHD chromatin remodelers,0,5,30,1.0,1.0
+lasso,COPI-mediated anterograde transport,0,5,30,1.0,1.0
+lasso,CREB1 phosphorylation through NMDA receptor-mediated activation of RAS signaling,0,8,30,1.0,1.0
+lasso,CS/DS degradation,0,5,30,1.0,1.0
+lasso,Ca-dependent events,0,6,30,1.0,1.0
+lasso,Ca2+ pathway,0,5,30,1.0,1.0
+lasso,CaM pathway,0,5,30,1.0,1.0
+lasso,Calmodulin induced events,0,5,30,1.0,1.0
+lasso,Cardiac conduction,0,42,30,1.0,1.0
+lasso,Cardiogenesis,0,6,30,1.0,1.0
+lasso,Cargo recognition for clathrin-mediated endocytosis,0,13,30,1.0,1.0
+lasso,Cell surface interactions at the vascular wall,0,23,30,1.0,1.0
+lasso,Cellular Senescence,0,6,30,1.0,1.0
+lasso,Cellular response to chemical stress,0,12,30,1.0,1.0
+lasso,Cellular response to heat stress,0,7,30,1.0,1.0
+lasso,Cellular response to starvation,0,5,30,1.0,1.0
+lasso,Cellular responses to mechanical stimuli,0,7,30,1.0,1.0
+lasso,Chemokine receptors bind chemokines,0,24,30,1.0,1.0
+lasso,Chondroitin sulfate/dermatan sulfate metabolism,0,6,30,1.0,1.0
+lasso,Chromatin modifying enzymes,0,6,30,1.0,1.0
+lasso,Circadian clock,0,7,30,1.0,1.0
+lasso,Class B/2 (Secretin family receptors),0,12,30,1.0,1.0
+lasso,Clathrin-mediated endocytosis,0,13,30,1.0,1.0
+lasso,Co-inhibition by PD-1,0,10,30,1.0,1.0
+lasso,Collagen biosynthesis and modifying enzymes,0,22,30,1.0,1.0
+lasso,Collagen chain trimerization,0,18,30,1.0,1.0
+lasso,Constitutive Signaling by Aberrant PI3K in Cancer,0,15,30,1.0,1.0
+lasso,Cotranslational targeting of proteins to the endoplasmic reticulum,0,6,30,1.0,1.0
+lasso,Crosslinking of collagen fibrils,0,8,30,1.0,1.0
+lasso,Cytochrome P450 - arranged by substrate type,0,22,30,1.0,1.0
+lasso,Cytoprotection by HMOX1,0,5,30,1.0,1.0
+lasso,DAG and IP3 signaling,0,5,30,1.0,1.0
+lasso,Death Receptor Signaling,0,6,30,1.0,1.0
+lasso,Dectin-2 family,0,12,30,1.0,1.0
+lasso,Defective B3GALT6 causes EDSP2 and SEMDJL1,0,6,30,1.0,1.0
+lasso,Defective B3GALTL causes PpS,0,9,30,1.0,1.0
+lasso,Defective B3GAT3 causes JDSSDHD,0,6,30,1.0,1.0
+lasso,"Defective B4GALT7 causes EDS, progeroid type",0,6,30,1.0,1.0
+lasso,Defective C1GALT1C1 causes TNPS,0,11,30,1.0,1.0
+lasso,Defective GALNT12 causes CRCS1,0,11,30,1.0,1.0
+lasso,Defective GALNT3 causes HFTC,0,11,30,1.0,1.0
+lasso,Deubiquitination,0,9,30,1.0,1.0
+lasso,Developmental Cell Lineages,0,10,30,1.0,1.0
+lasso,Developmental Cell Lineages of the Endocrine Pancreas,0,8,30,1.0,1.0
+lasso,Developmental Cell Lineages of the Exocrine Pancreas,0,8,30,1.0,1.0
+lasso,Developmental Lineage of Pancreatic Ductal Cells,0,7,30,1.0,1.0
+lasso,Developmental Lineage of Pancreatic Endocrine Mid Progenitor Cells,0,8,30,1.0,1.0
+lasso,Differentiation of T cells,0,5,30,1.0,1.0
+lasso,Digestion,0,5,30,1.0,1.0
+lasso,Digestion and absorption,0,6,30,1.0,1.0
+lasso,Diseases associated with O-glycosylation of proteins,0,20,30,1.0,1.0
+lasso,Diseases associated with glycosaminoglycan metabolism,0,10,30,1.0,1.0
+lasso,Diseases associated with visual transduction,0,5,30,1.0,1.0
+lasso,Diseases of glycosylation,0,30,30,1.0,1.0
+lasso,Diseases of metabolism,0,46,30,1.0,1.0
+lasso,Diseases of the neuronal system,0,5,30,1.0,1.0
+lasso,Disorders of transmembrane transporters,0,17,30,1.0,1.0
+lasso,Downregulation of ERBB2 signaling,0,5,30,1.0,1.0
+lasso,Downstream TCR signaling,0,5,30,1.0,1.0
+lasso,ECM proteoglycans,0,24,30,1.0,1.0
+lasso,ER to Golgi Anterograde Transport,0,6,30,1.0,1.0
+lasso,ERBB2 Activates PTK6 Signaling,0,5,30,1.0,1.0
+lasso,ERBB2 Regulates Cell Motility,0,5,30,1.0,1.0
+lasso,Early SARS-CoV-2 Infection Events,0,5,30,1.0,1.0
+lasso,Eicosanoids,0,7,30,1.0,1.0
+lasso,Elastic fibre formation,0,11,30,1.0,1.0
+lasso,Endogenous sterols,0,5,30,1.0,1.0
+lasso,Epigenetic regulation by WDR5-containing histone modifying complexes,0,6,30,1.0,1.0
+lasso,Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes,0,6,30,1.0,1.0
+lasso,Epigenetic regulation of gene expression,0,7,30,1.0,1.0
+lasso,Epigenetic regulation of gene expression by MLL3 and MLL4 complexes,0,6,30,1.0,1.0
+lasso,Estrogen-dependent gene expression,0,9,30,1.0,1.0
+lasso,Eukaryotic Translation Elongation,0,5,30,1.0,1.0
+lasso,FOXO-mediated transcription,0,7,30,1.0,1.0
+lasso,"FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes",0,5,30,1.0,1.0
+lasso,Factors involved in megakaryocyte development and platelet production,0,7,30,1.0,1.0
+lasso,Fatty acid metabolism,0,27,30,1.0,1.0
+lasso,Fatty acids,0,8,30,1.0,1.0
+lasso,Fibronectin matrix formation,0,10,30,1.0,1.0
+lasso,Formation of the cornified envelope,0,77,30,1.0,1.0
+lasso,Formation of the dystrophin-glycoprotein complex (DGC),0,7,30,1.0,1.0
+lasso,Formation of the ureteric bud,0,13,30,1.0,1.0
+lasso,G alpha (q) signalling events,0,24,30,1.0,1.0
+lasso,G alpha (s) signalling events,0,15,30,1.0,1.0
+lasso,G alpha (z) signalling events,0,8,30,1.0,1.0
+lasso,G-protein mediated events,0,7,30,1.0,1.0
+lasso,GABA B receptor activation,0,6,30,1.0,1.0
+lasso,GABA receptor activation,0,12,30,1.0,1.0
+lasso,GRB2 events in ERBB2 signaling,0,5,30,1.0,1.0
+lasso,Gap junction assembly,0,6,30,1.0,1.0
+lasso,Gap junction trafficking,0,6,30,1.0,1.0
+lasso,Gap junction trafficking and regulation,0,6,30,1.0,1.0
+lasso,Generation of second messenger molecules,0,5,30,1.0,1.0
+lasso,Glucose metabolism,0,7,30,1.0,1.0
+lasso,Glucuronidation,0,8,30,1.0,1.0
+lasso,"Glutamate binding, activation of AMPA receptors and synaptic plasticity",0,5,30,1.0,1.0
+lasso,Glutathione conjugation,0,8,30,1.0,1.0
+lasso,Glycerophospholipid biosynthesis,0,17,30,1.0,1.0
+lasso,Glycosaminoglycan metabolism,0,20,30,1.0,1.0
+lasso,Glycosaminoglycan-protein linkage region biosynthesis,0,6,30,1.0,1.0
+lasso,Glycosphingolipid metabolism,0,6,30,1.0,1.0
+lasso,Golgi-to-ER retrograde transport,0,6,30,1.0,1.0
+lasso,HS-GAG biosynthesis,0,8,30,1.0,1.0
+lasso,HSF1-dependent transactivation,0,6,30,1.0,1.0
+lasso,HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand,0,5,30,1.0,1.0
+lasso,Hedgehog 'off' state,0,5,30,1.0,1.0
+lasso,Heparan sulfate/heparin (HS-GAG) metabolism,0,8,30,1.0,1.0
+lasso,IL-6-type cytokine receptor ligand interactions,0,5,30,1.0,1.0
+lasso,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,0,24,30,1.0,1.0
+lasso,"Incretin synthesis, secretion, and inactivation",0,5,30,1.0,1.0
+lasso,Induction of Cell-Cell Fusion,0,5,30,1.0,1.0
+lasso,Infection with Enterobacteria,0,11,30,1.0,1.0
+lasso,Influenza Infection,0,6,30,1.0,1.0
+lasso,Influenza Viral RNA Transcription and Replication,0,5,30,1.0,1.0
+lasso,Inositol phosphate metabolism,0,8,30,1.0,1.0
+lasso,Integration of energy metabolism,0,12,30,1.0,1.0
+lasso,Interaction between L1 and Ankyrins,0,10,30,1.0,1.0
+lasso,Interferon alpha/beta signaling,0,8,30,1.0,1.0
+lasso,Interferon gamma signaling,0,17,30,1.0,1.0
+lasso,Interleukin-1 family signaling,0,9,30,1.0,1.0
+lasso,Interleukin-1 signaling,0,5,30,1.0,1.0
+lasso,Interleukin-10 signaling,0,15,30,1.0,1.0
+lasso,Interleukin-12 family signaling,0,6,30,1.0,1.0
+lasso,Interleukin-20 family signaling,0,5,30,1.0,1.0
+lasso,Interleukin-6 family signaling,0,6,30,1.0,1.0
+lasso,Intra-Golgi and retrograde Golgi-to-ER traffic,0,7,30,1.0,1.0
+lasso,Inwardly rectifying K+ channels,0,5,30,1.0,1.0
+lasso,Ion channel transport,0,41,30,1.0,1.0
+lasso,Ion homeostasis,0,20,30,1.0,1.0
+lasso,Ion transport by P-type ATPases,0,15,30,1.0,1.0
+lasso,Iron uptake and transport,0,6,30,1.0,1.0
+lasso,KEAP1-NFE2L2 pathway,0,6,30,1.0,1.0
+lasso,Keratan sulfate degradation,0,5,30,1.0,1.0
+lasso,Keratan sulfate/keratin metabolism,0,6,30,1.0,1.0
+lasso,Keratinization,0,77,30,1.0,1.0
+lasso,L1CAM interactions,0,17,30,1.0,1.0
+lasso,LGI-ADAM interactions,0,5,30,1.0,1.0
+lasso,Late SARS-CoV-2 Infection Events,0,8,30,1.0,1.0
+lasso,Leishmania infection,0,11,30,1.0,1.0
+lasso,Leishmania parasite growth and survival,0,6,30,1.0,1.0
+lasso,Long-term potentiation,0,10,30,1.0,1.0
+lasso,MET activates PTK2 signaling,0,7,30,1.0,1.0
+lasso,MET promotes cell motility,0,7,30,1.0,1.0
+lasso,MHC class II antigen presentation,0,7,30,1.0,1.0
+lasso,MITF-M-dependent gene expression,0,12,30,1.0,1.0
+lasso,MITF-M-regulated melanocyte development,0,16,30,1.0,1.0
+lasso,MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis,0,6,30,1.0,1.0
+lasso,Macroautophagy,0,6,30,1.0,1.0
+lasso,Meiosis,0,5,30,1.0,1.0
+lasso,Metabolic disorders of biological oxidation enzymes,0,7,30,1.0,1.0
+lasso,Metabolism of Angiotensinogen to Angiotensins,0,7,30,1.0,1.0
+lasso,Metabolism of carbohydrates and carbohydrate derivatives,0,37,30,1.0,1.0
+lasso,Metabolism of fat-soluble vitamins,0,10,30,1.0,1.0
+lasso,Metabolism of nucleotides,0,6,30,1.0,1.0
+lasso,Metabolism of steroid hormones,0,6,30,1.0,1.0
+lasso,Metabolism of steroids,0,16,30,1.0,1.0
+lasso,Metabolism of vitamins and cofactors,0,20,30,1.0,1.0
+lasso,Metabolism of water-soluble vitamins and cofactors,0,9,30,1.0,1.0
+lasso,Metal ion SLC transporters,0,8,30,1.0,1.0
+lasso,Miscellaneous substrates,0,6,30,1.0,1.0
+lasso,Miscellaneous transport and binding events,0,6,30,1.0,1.0
+lasso,Molecules associated with elastic fibres,0,10,30,1.0,1.0
+lasso,Muscle contraction,0,70,30,1.0,1.0
+lasso,Myogenesis,0,7,30,1.0,1.0
+lasso,NCAM signaling for neurite out-growth,0,13,30,1.0,1.0
+lasso,NCAM1 interactions,0,13,30,1.0,1.0
+lasso,NGF-stimulated transcription,0,5,30,1.0,1.0
+lasso,NR1H2 and NR1H3-mediated signaling,0,6,30,1.0,1.0
+lasso,Neddylation,0,9,30,1.0,1.0
+lasso,Negative regulation of NMDA receptor-mediated neuronal transmission,0,8,30,1.0,1.0
+lasso,Negative regulation of TCF-dependent signaling by WNT ligand antagonists,0,6,30,1.0,1.0
+lasso,Negative regulation of the PI3K/AKT network,0,18,30,1.0,1.0
+lasso,Neurexins and neuroligins,0,13,30,1.0,1.0
+lasso,Neurotransmitter receptors and postsynaptic signal transmission,0,39,30,1.0,1.0
+lasso,Neurotransmitter release cycle,0,8,30,1.0,1.0
+lasso,Non-integrin membrane-ECM interactions,0,20,30,1.0,1.0
+lasso,Nuclear Events (kinase and transcription factor activation),0,5,30,1.0,1.0
+lasso,Nuclear Receptor transcription pathway,0,12,30,1.0,1.0
+lasso,Nuclear events mediated by NFE2L2,0,6,30,1.0,1.0
+lasso,Nuclear signaling by ERBB4,0,9,30,1.0,1.0
+lasso,O-glycosylation of TSR domain-containing proteins,0,9,30,1.0,1.0
+lasso,O-linked glycosylation,0,28,30,1.0,1.0
+lasso,O-linked glycosylation of mucins,0,16,30,1.0,1.0
+lasso,Opioid Signalling,0,10,30,1.0,1.0
+lasso,PCP/CE pathway,0,5,30,1.0,1.0
+lasso,PI3K events in ERBB2 signaling,0,5,30,1.0,1.0
+lasso,PI3K/AKT Signaling in Cancer,0,15,30,1.0,1.0
+lasso,"PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",0,18,30,1.0,1.0
+lasso,PIP3 activates AKT signaling,0,20,30,1.0,1.0
+lasso,PLC beta mediated events,0,7,30,1.0,1.0
+lasso,PPARA activates gene expression,0,9,30,1.0,1.0
+lasso,Parasitic Infection Pathways,0,11,30,1.0,1.0
+lasso,Peptide hormone metabolism,0,17,30,1.0,1.0
+lasso,Peptide ligand-binding receptors,0,46,30,1.0,1.0
+lasso,Phase 0 - rapid depolarisation,0,13,30,1.0,1.0
+lasso,Physiological factors,0,5,30,1.0,1.0
+lasso,"Plasma lipoprotein assembly, remodeling, and clearance",0,9,30,1.0,1.0
+lasso,Plasma lipoprotein clearance,0,5,30,1.0,1.0
+lasso,Plasma lipoprotein remodeling,0,5,30,1.0,1.0
+lasso,Platelet homeostasis,0,10,30,1.0,1.0
+lasso,Post NMDA receptor activation events,0,15,30,1.0,1.0
+lasso,Post-translational modification: synthesis of GPI-anchored proteins,0,26,30,1.0,1.0
+lasso,Postsynaptic nicotinic acetylcholine receptors,0,5,30,1.0,1.0
+lasso,Potassium Channels,0,20,30,1.0,1.0
+lasso,Potential therapeutics for SARS,0,8,30,1.0,1.0
+lasso,Processing of antigen in germinal center B cells,0,6,30,1.0,1.0
+lasso,Programmed Cell Death,0,8,30,1.0,1.0
+lasso,Protein-protein interactions at synapses,0,18,30,1.0,1.0
+lasso,RA biosynthesis pathway,0,9,30,1.0,1.0
+lasso,RHO GTPase Effectors,0,8,30,1.0,1.0
+lasso,ROS and RNS production in phagocytes,0,5,30,1.0,1.0
+lasso,RSV-host interactions,0,5,30,1.0,1.0
+lasso,Ras activation upon Ca2+ influx through NMDA receptor,0,7,30,1.0,1.0
+lasso,Regulation of CDH1 Expression and Function,0,6,30,1.0,1.0
+lasso,Regulation of Complement cascade,0,5,30,1.0,1.0
+lasso,Regulation of Expression and Function of Type I Classical Cadherins,0,6,30,1.0,1.0
+lasso,Regulation of Expression and Function of Type II Classical Cadherins,0,6,30,1.0,1.0
+lasso,Regulation of Homotypic Cell-Cell Adhesion,0,12,30,1.0,1.0
+lasso,Regulation of MITF-M-dependent genes involved in pigmentation,0,5,30,1.0,1.0
+lasso,Regulation of PD-L1(CD274) expression,0,6,30,1.0,1.0
+lasso,Regulation of RUNX2 expression and activity,0,5,30,1.0,1.0
+lasso,Regulation of T cell activation by CD28 family,0,10,30,1.0,1.0
+lasso,Regulation of TP53 Activity,0,7,30,1.0,1.0
+lasso,Regulation of beta-cell development,0,6,30,1.0,1.0
+lasso,Regulation of clotting cascade,0,10,30,1.0,1.0
+lasso,Regulation of expression of SLITs and ROBOs,0,11,30,1.0,1.0
+lasso,Regulation of gene expression in beta cells,0,5,30,1.0,1.0
+lasso,Regulation of insulin secretion,0,8,30,1.0,1.0
+lasso,Regulation of lipid metabolism by PPARalpha,0,9,30,1.0,1.0
+lasso,Reproduction,0,5,30,1.0,1.0
+lasso,Respiratory Syncytial Virus Infection Pathway,0,5,30,1.0,1.0
+lasso,Response of endothelial cells to shear stress,0,5,30,1.0,1.0
+lasso,Retinoid cycle disease events,0,5,30,1.0,1.0
+lasso,Retinoid metabolism and transport,0,10,30,1.0,1.0
+lasso,SARS-CoV-1 Infection,0,6,30,1.0,1.0
+lasso,SHC1 events in ERBB2 signaling,0,5,30,1.0,1.0
+lasso,SLC transporter disorders,0,12,30,1.0,1.0
+lasso,SLC-mediated transport of amino acids,0,8,30,1.0,1.0
+lasso,SLC-mediated transport of neurotransmitters,0,7,30,1.0,1.0
+lasso,SLC-mediated transport of organic anions,0,10,30,1.0,1.0
+lasso,SUMO E3 ligases SUMOylate target proteins,0,10,30,1.0,1.0
+lasso,SUMOylation,0,10,30,1.0,1.0
+lasso,SUMOylation of intracellular receptors,0,6,30,1.0,1.0
+lasso,Scavenging of heme from plasma,0,5,30,1.0,1.0
+lasso,Selective autophagy,0,5,30,1.0,1.0
+lasso,Selenoamino acid metabolism,0,6,30,1.0,1.0
+lasso,Semaphorin interactions,0,8,30,1.0,1.0
+lasso,Senescence-Associated Secretory Phenotype (SASP),0,5,30,1.0,1.0
+lasso,"Sensory perception of sweet, bitter, and umami (glutamate) taste",0,6,30,1.0,1.0
+lasso,Sensory perception of taste,0,10,30,1.0,1.0
+lasso,Sensory processing of sound,0,10,30,1.0,1.0
+lasso,Sensory processing of sound by inner hair cells of the cochlea,0,9,30,1.0,1.0
+lasso,Sensory processing of sound by outer hair cells of the cochlea,0,9,30,1.0,1.0
+lasso,Signaling by BMP,0,6,30,1.0,1.0
+lasso,Signaling by ERBB2,0,5,30,1.0,1.0
+lasso,Signaling by ERBB2 KD Mutants,0,5,30,1.0,1.0
+lasso,Signaling by ERBB2 TMD/JMD mutants,0,5,30,1.0,1.0
+lasso,Signaling by ERBB2 in Cancer,0,5,30,1.0,1.0
+lasso,Signaling by ERBB4,0,14,30,1.0,1.0
+lasso,Signaling by FGFR,0,6,30,1.0,1.0
+lasso,Signaling by Hedgehog,0,10,30,1.0,1.0
+lasso,Signaling by MET,0,9,30,1.0,1.0
+lasso,Signaling by NOTCH,0,12,30,1.0,1.0
+lasso,Signaling by NOTCH1,0,6,30,1.0,1.0
+lasso,Signaling by NTRK1 (TRKA),0,7,30,1.0,1.0
+lasso,Signaling by NTRKs,0,10,30,1.0,1.0
+lasso,Signaling by Non-Receptor Tyrosine Kinases,0,5,30,1.0,1.0
+lasso,Signaling by PDGF,0,10,30,1.0,1.0
+lasso,Signaling by PTK6,0,5,30,1.0,1.0
+lasso,Signaling by ROBO receptors,0,15,30,1.0,1.0
+lasso,Signaling by Retinoic Acid,0,13,30,1.0,1.0
+lasso,Signaling by TGF-beta Receptor Complex,0,6,30,1.0,1.0
+lasso,Signaling by TGFB family members,0,18,30,1.0,1.0
+lasso,Signaling by TGFBR3,0,6,30,1.0,1.0
+lasso,Signaling by the B Cell Receptor (BCR),0,6,30,1.0,1.0
+lasso,Somatic hypermutation of immunoglobulin genes,0,5,30,1.0,1.0
+lasso,Specification of the neural plate border,0,5,30,1.0,1.0
+lasso,Sphingolipid metabolism,0,11,30,1.0,1.0
+lasso,Stimuli-sensing channels,0,24,30,1.0,1.0
+lasso,Striated Muscle Contraction,0,25,30,1.0,1.0
+lasso,Surfactant metabolism,0,6,30,1.0,1.0
+lasso,Synaptic adhesion-like molecules,0,5,30,1.0,1.0
+lasso,Syndecan interactions,0,5,30,1.0,1.0
+lasso,Synthesis of Leukotrienes (LT) and Eoxins (EX),0,6,30,1.0,1.0
+lasso,Synthesis of PA,0,7,30,1.0,1.0
+lasso,Synthesis of PC,0,5,30,1.0,1.0
+lasso,Synthesis of Prostaglandins (PG) and Thromboxanes (TX),0,5,30,1.0,1.0
+lasso,Synthesis of bile acids and bile salts,0,5,30,1.0,1.0
+lasso,Synthesis of bile acids and bile salts via 24-hydroxycholesterol,0,5,30,1.0,1.0
+lasso,TCF dependent signaling in response to WNT,0,15,30,1.0,1.0
+lasso,TCR signaling,0,6,30,1.0,1.0
+lasso,TGFBR3 expression,0,5,30,1.0,1.0
+lasso,TNFR2 non-canonical NF-kB pathway,0,6,30,1.0,1.0
+lasso,TNFs bind their physiological receptors,0,6,30,1.0,1.0
+lasso,TP53 Regulates Metabolic Genes,0,6,30,1.0,1.0
+lasso,Termination of O-glycan biosynthesis,0,11,30,1.0,1.0
+lasso,The canonical retinoid cycle in rods (twilight vision),0,8,30,1.0,1.0
+lasso,Trafficking of AMPA receptors,0,5,30,1.0,1.0
+lasso,Transcriptional Regulation by MECP2,0,8,30,1.0,1.0
+lasso,Transcriptional and post-translational regulation of MITF-M expression and activity,0,6,30,1.0,1.0
+lasso,Transcriptional regulation by RUNX1,0,11,30,1.0,1.0
+lasso,Transcriptional regulation by RUNX2,0,11,30,1.0,1.0
+lasso,Transcriptional regulation of pluripotent stem cells,0,8,30,1.0,1.0
+lasso,Transcriptional regulation of testis differentiation,0,7,30,1.0,1.0
+lasso,Transcriptional regulation of white adipocyte differentiation,0,7,30,1.0,1.0
+lasso,Transmission across Chemical Synapses,0,53,30,1.0,1.0
+lasso,"Transport of vitamins, nucleosides, and related molecules",0,5,30,1.0,1.0
+lasso,Transport to the Golgi and subsequent modification,0,9,30,1.0,1.0
+lasso,Triglyceride metabolism,0,5,30,1.0,1.0
+lasso,Ub-specific processing proteases,0,6,30,1.0,1.0
+lasso,"Unblocking of NMDA receptors, glutamate binding and activation",0,9,30,1.0,1.0
+lasso,Visual phototransduction,0,18,30,1.0,1.0
+lasso,Voltage gated Potassium channels,0,12,30,1.0,1.0
+lasso,WNT ligand biogenesis and trafficking,0,5,30,1.0,1.0
+lasso,Xenobiotics,0,8,30,1.0,1.0
+univariate,Antigen activates B Cell Receptor (BCR) leading to generation of second messengers,3,5,100,0.0011277809186320611,0.4586599396580799
+univariate,Signaling by the B Cell Receptor (BCR),3,6,100,0.00217374378984872,0.4586599396580799
+univariate,Complement cascade,3,8,100,0.0056543305150540514,0.7953758257842699
+univariate,Ion channel transport,6,41,100,0.014538498257273139,0.9316880239196563
+univariate,Activation of STAT3 by cadherin engagement,2,5,100,0.022420596511256902,0.9316880239196563
+univariate,Differentiation of T cells,2,5,100,0.022420596511256902,0.9316880239196563
+univariate,SLC-mediated transport of inorganic anions,2,5,100,0.022420596511256902,0.9316880239196563
+univariate,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,4,24,100,0.028898387797634175,0.9316880239196563
+univariate,Stimuli-sensing channels,4,24,100,0.028898387797634175,0.9316880239196563
+univariate,Regulation of CDH1 Expression and Function,2,6,100,0.032544022871960995,0.9316880239196563
+univariate,Regulation of Expression and Function of Type I Classical Cadherins,2,6,100,0.032544022871960995,0.9316880239196563
+univariate,Regulation of beta-cell development,2,6,100,0.032544022871960995,0.9316880239196563
+univariate,TNFR2 non-canonical NF-kB pathway,2,6,100,0.032544022871960995,0.9316880239196563
+univariate,TNFs bind their physiological receptors,2,6,100,0.032544022871960995,0.9316880239196563
+univariate,Striated Muscle Contraction,4,25,100,0.03311687288813944,0.9316880239196563
+univariate,Antigen processing: Ubiquitination & Proteasome degradation,2,7,100,0.044095085888948934,1.0
+univariate,Formation of the dystrophin-glycoprotein complex (DGC),2,7,100,0.044095085888948934,1.0
+univariate,Interferon gamma signaling,3,17,100,0.04950246805650921,1.0
+univariate,Potential therapeutics for SARS,2,8,100,0.05690867101358056,1.0
+univariate,Beta-catenin independent WNT signaling,2,9,100,0.07083232576174596,1.0
+univariate,Neddylation,2,9,100,0.07083232576174596,1.0
+univariate,Phospholipid metabolism,3,21,100,0.08391814779618571,1.0
+univariate,Sensory perception of taste,2,10,100,0.08572542633586035,1.0
+univariate,Chemokine receptors bind chemokines,3,24,100,0.11483371294029786,1.0
+univariate,Regulation of Homotypic Cell-Cell Adhesion,2,12,100,0.11791196301155088,1.0
+univariate,Voltage gated Potassium channels,2,12,100,0.11791196301155088,1.0
+univariate,Muscle contraction,6,70,100,0.13355938435507153,1.0
+univariate,Assembly of the 9+2 motile cilia,2,13,100,0.13497648331469503,1.0
+univariate,Ion transport by P-type ATPases,2,15,100,0.17054403569930393,1.0
+univariate,TCF dependent signaling in response to WNT,2,15,100,0.17054403569930393,1.0
+univariate,Peptide ligand-binding receptors,4,46,100,0.19508838590332675,1.0
+univariate,Glycerophospholipid biosynthesis,2,17,100,0.20745259999640672,1.0
+univariate,Signaling by TGFB family members,2,18,100,0.22622062815492333,1.0
+univariate,CHD chromatin remodelers,1,5,100,0.22642297620423327,1.0
+univariate,Ca2+ pathway,1,5,100,0.22642297620423327,1.0
+univariate,CaM pathway,1,5,100,0.22642297620423327,1.0
+univariate,Calmodulin induced events,1,5,100,0.22642297620423327,1.0
+univariate,DAG and IP3 signaling,1,5,100,0.22642297620423327,1.0
+univariate,"FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes",1,5,100,0.22642297620423327,1.0
+univariate,Generation of second messenger molecules,1,5,100,0.22642297620423327,1.0
+univariate,"Glutamate binding, activation of AMPA receptors and synaptic plasticity",1,5,100,0.22642297620423327,1.0
+univariate,Interleukin-1 signaling,1,5,100,0.22642297620423327,1.0
+univariate,Meiosis,1,5,100,0.22642297620423327,1.0
+univariate,PCP/CE pathway,1,5,100,0.22642297620423327,1.0
+univariate,Paradoxical activation of RAF signaling by kinase inactive BRAF,1,5,100,0.22642297620423327,1.0
+univariate,Regulation of Complement cascade,1,5,100,0.22642297620423327,1.0
+univariate,Regulation of MITF-M-dependent genes involved in pigmentation,1,5,100,0.22642297620423327,1.0
+univariate,Regulation of gene expression in beta cells,1,5,100,0.22642297620423327,1.0
+univariate,Reproduction,1,5,100,0.22642297620423327,1.0
+univariate,Signaling by BRAF and RAF1 fusions,1,5,100,0.22642297620423327,1.0
+univariate,Signaling by RAF1 mutants,1,5,100,0.22642297620423327,1.0
+univariate,Signaling by RAS mutants,1,5,100,0.22642297620423327,1.0
+univariate,Signaling by moderate kinase activity BRAF mutants,1,5,100,0.22642297620423327,1.0
+univariate,Signaling downstream of RAS mutants,1,5,100,0.22642297620423327,1.0
+univariate,Synthesis of PC,1,5,100,0.22642297620423327,1.0
+univariate,TGFBR3 expression,1,5,100,0.22642297620423327,1.0
+univariate,Trafficking of AMPA receptors,1,5,100,0.22642297620423327,1.0
+univariate,Adherens junctions interactions,2,19,100,0.24511008535536305,1.0
+univariate,Gastrulation,2,19,100,0.24511008535536305,1.0
+univariate,Ion homeostasis,2,20,100,0.2640625815766913,1.0
+univariate,Non-integrin membrane-ECM interactions,2,20,100,0.2640625815766913,1.0
+univariate,Potassium Channels,2,20,100,0.2640625815766913,1.0
+univariate,ATP-dependent chromatin remodelers,1,6,100,0.2651987668706878,1.0
+univariate,Ca-dependent events,1,6,100,0.2651987668706878,1.0
+univariate,HSF1-dependent transactivation,1,6,100,0.2651987668706878,1.0
+univariate,Metabolism of nucleotides,1,6,100,0.2651987668706878,1.0
+univariate,Negative regulation of TCF-dependent signaling by WNT ligand antagonists,1,6,100,0.2651987668706878,1.0
+univariate,Oncogenic MAPK signaling,1,6,100,0.2651987668706878,1.0
+univariate,SARS-CoV-2 activates/modulates innate and adaptive immune responses,1,6,100,0.2651987668706878,1.0
+univariate,Signaling by BMP,1,6,100,0.2651987668706878,1.0
+univariate,Signaling by TGFBR3,1,6,100,0.2651987668706878,1.0
+univariate,TCR signaling,1,6,100,0.2651987668706878,1.0
+univariate,Acyl chain remodelling of PG,1,7,100,0.30204938036764417,1.0
+univariate,Anchoring fibril formation,1,7,100,0.30204938036764417,1.0
+univariate,Cellular response to heat stress,1,7,100,0.30204938036764417,1.0
+univariate,Circadian clock,1,7,100,0.30204938036764417,1.0
+univariate,EPH-ephrin mediated repulsion of cells,1,7,100,0.30204938036764417,1.0
+univariate,FOXO-mediated transcription,1,7,100,0.30204938036764417,1.0
+univariate,Formation of the nephric duct,1,7,100,0.30204938036764417,1.0
+univariate,G-protein mediated events,1,7,100,0.30204938036764417,1.0
+univariate,Glucose metabolism,1,7,100,0.30204938036764417,1.0
+univariate,Metabolic disorders of biological oxidation enzymes,1,7,100,0.30204938036764417,1.0
+univariate,Myogenesis,1,7,100,0.30204938036764417,1.0
+univariate,PLC beta mediated events,1,7,100,0.30204938036764417,1.0
+univariate,Ras activation upon Ca2+ influx through NMDA receptor,1,7,100,0.30204938036764417,1.0
+univariate,Scavenging by Class A Receptors,1,7,100,0.30204938036764417,1.0
+univariate,Cell surface interactions at the vascular wall,2,23,100,0.32079350368400317,1.0
+univariate,Integrin cell surface interactions,2,23,100,0.32079350368400317,1.0
+univariate,Acyl chain remodelling of PC,1,8,100,0.337069481703939,1.0
+univariate,Acyl chain remodelling of PE,1,8,100,0.337069481703939,1.0
+univariate,CREB1 phosphorylation through NMDA receptor-mediated activation of RAS signaling,1,8,100,0.337069481703939,1.0
+univariate,Crosslinking of collagen fibrils,1,8,100,0.337069481703939,1.0
+univariate,Dengue Virus-Host Interactions,1,8,100,0.337069481703939,1.0
+univariate,EPHA-mediated growth cone collapse,1,8,100,0.337069481703939,1.0
+univariate,HS-GAG biosynthesis,1,8,100,0.337069481703939,1.0
+univariate,Heparan sulfate/heparin (HS-GAG) metabolism,1,8,100,0.337069481703939,1.0
+univariate,Interferon alpha/beta signaling,1,8,100,0.337069481703939,1.0
+univariate,Negative regulation of NMDA receptor-mediated neuronal transmission,1,8,100,0.337069481703939,1.0
+univariate,Paracetamol ADME,1,8,100,0.337069481703939,1.0
+univariate,SARS-CoV-2-host interactions,1,8,100,0.337069481703939,1.0
+univariate,Transcriptional Regulation by MECP2,1,8,100,0.337069481703939,1.0
+univariate,Transcriptional regulation of pluripotent stem cells,1,8,100,0.337069481703939,1.0
+univariate,Interleukin-1 family signaling,1,9,100,0.3703491261967131,1.0
+univariate,Transport to the Golgi and subsequent modification,1,9,100,0.3703491261967131,1.0
+univariate,"Unblocking of NMDA receptors, glutamate binding and activation",1,9,100,0.3703491261967131,1.0
+univariate,Interleukin-4 and Interleukin-13 signaling,2,26,100,0.3764684686896424,1.0
+univariate,Assembly of the epithelial motile cilia,1,10,100,0.4019739817368079,1.0
+univariate,Long-term potentiation,1,10,100,0.4019739817368079,1.0
+univariate,Opioid Signalling,1,10,100,0.4019739817368079,1.0
+univariate,SLC-mediated transport of organic anions,1,10,100,0.4019739817368079,1.0
+univariate,SLC-mediated transmembrane transport,3,46,100,0.4067630476735783,1.0
+univariate,Cell-cell junction organization,2,28,100,0.412567748667594,1.0
+univariate,Assembly and cell surface presentation of NMDA receptors,1,11,100,0.432025540443501,1.0
+univariate,EPH-Ephrin signaling,1,11,100,0.432025540443501,1.0
+univariate,Transcriptional regulation by RUNX1,1,11,100,0.432025540443501,1.0
+univariate,MITF-M-dependent gene expression,1,12,100,0.46058132021004183,1.0
+univariate,Nuclear Receptor transcription pathway,1,12,100,0.46058132021004183,1.0
+univariate,SLC transporter disorders,1,12,100,0.46058132021004183,1.0
+univariate,Cell junction organization,2,31,100,0.464726131002128,1.0
+univariate,Phase 0 - rapid depolarisation,1,13,100,0.48771505661798736,1.0
+univariate,Binding and Uptake of Ligands by Scavenger Receptors,1,15,100,0.537993517817155,1.0
+univariate,Constitutive Signaling by Aberrant PI3K in Cancer,1,15,100,0.537993517817155,1.0
+univariate,G alpha (s) signalling events,1,15,100,0.537993517817155,1.0
+univariate,Interleukin-10 signaling,1,15,100,0.537993517817155,1.0
+univariate,PI3K/AKT Signaling in Cancer,1,15,100,0.537993517817155,1.0
+univariate,Post NMDA receptor activation events,1,15,100,0.537993517817155,1.0
+univariate,Metabolism of carbohydrates and carbohydrate derivatives,2,37,100,0.5604516778485773,1.0
+univariate,MITF-M-regulated melanocyte development,1,16,100,0.5612684035694393,1.0
+univariate,Metabolism of steroids,1,16,100,0.5612684035694393,1.0
+univariate,Disorders of transmembrane transporters,1,17,100,0.5833818912927538,1.0
+univariate,Activation of NMDA receptors and postsynaptic events,1,18,100,0.6043913773596853,1.0
+univariate,Negative regulation of the PI3K/AKT network,1,18,100,0.6043913773596853,1.0
+univariate,"PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",1,18,100,0.6043913773596853,1.0
+univariate,Cardiac conduction,2,42,100,0.6305711474416053,1.0
+univariate,Glycosaminoglycan metabolism,1,20,100,0.6433140211145986,1.0
+univariate,PIP3 activates AKT signaling,1,20,100,0.6433140211145986,1.0
+univariate,Assembly of collagen fibrils and other multimeric structures,1,21,100,0.6613284644926494,1.0
+univariate,Collagen biosynthesis and modifying enzymes,1,22,100,0.6784417305617423,1.0
+univariate,Cytochrome P450 - arranged by substrate type,1,22,100,0.6784417305617423,1.0
+univariate,Kidney development,1,22,100,0.6784417305617423,1.0
+univariate,Phase II - Conjugation of compounds,1,23,100,0.6946984681470938,1.0
+univariate,Post-translational protein phosphorylation,1,23,100,0.6946984681470938,1.0
+univariate,RAF/MAP kinase cascade,1,26,100,0.7387437717973364,1.0
+univariate,Collagen formation,1,27,100,0.7519786364479273,1.0
+univariate,Drug ADME,1,28,100,0.7645494100694211,1.0
+univariate,MAPK1/MAPK3 signaling,1,28,100,0.7645494100694211,1.0
+univariate,Biological oxidations,2,56,100,0.7809978433752452,1.0
+univariate,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs),1,31,100,0.7985991680028128,1.0
+univariate,Phase I - Functionalization of compounds,1,33,100,0.8185417896230176,1.0
+univariate,Neurotransmitter receptors and postsynaptic signal transmission,1,39,100,0.8673709550882021,1.0
+univariate,Degradation of the extracellular matrix,1,41,100,0.8805560121865167,1.0
+univariate,Diseases of metabolism,1,46,100,0.9081097099819414,1.0
+univariate,Transmission across Chemical Synapses,1,53,100,0.9364210296266858,1.0
+univariate,Formation of the cornified envelope,1,77,100,0.9822018384089393,1.0
+univariate,Keratinization,1,77,100,0.9822018384089393,1.0
+univariate,ABC transporter disorders,0,5,100,1.0,1.0
+univariate,ABC-family protein mediated transport,0,8,100,1.0,1.0
+univariate,Acetylcholine binding and downstream events,0,5,100,1.0,1.0
+univariate,Activation of GABAB receptors,0,6,100,1.0,1.0
+univariate,Activation of HOX genes during differentiation,0,6,100,1.0,1.0
+univariate,Activation of Matrix Metalloproteinases,0,10,100,1.0,1.0
+univariate,Activation of anterior HOX genes in hindbrain development during early embryogenesis,0,6,100,1.0,1.0
+univariate,Acyl chain remodelling of PI,0,7,100,1.0,1.0
+univariate,Acyl chain remodelling of PS,0,7,100,1.0,1.0
+univariate,Adipogenesis,0,9,100,1.0,1.0
+univariate,Amine ligand-binding receptors,0,6,100,1.0,1.0
+univariate,Amino acid transport across the plasma membrane,0,7,100,1.0,1.0
+univariate,Amyloid fiber formation,0,8,100,1.0,1.0
+univariate,Anti-inflammatory response favouring Leishmania parasite infection,0,6,100,1.0,1.0
+univariate,Antigen processing-Cross presentation,0,7,100,1.0,1.0
+univariate,Antimicrobial mechanism of IFN-stimulated genes,0,11,100,1.0,1.0
+univariate,Antimicrobial peptides,0,20,100,1.0,1.0
+univariate,Apoptosis,0,6,100,1.0,1.0
+univariate,Aquaporin-mediated transport,0,6,100,1.0,1.0
+univariate,Arachidonate metabolism,0,21,100,1.0,1.0
+univariate,Aspirin ADME,0,13,100,1.0,1.0
+univariate,Attachment and Entry_9694614,0,5,100,1.0,1.0
+univariate,Attachment of bacteria to epithelial cells,0,7,100,1.0,1.0
+univariate,Autophagy,0,8,100,1.0,1.0
+univariate,Azathioprine ADME,0,5,100,1.0,1.0
+univariate,Bacterial Infection Pathways,0,17,100,1.0,1.0
+univariate,Bile acid and bile salt metabolism,0,9,100,1.0,1.0
+univariate,Biofilm formation,0,7,100,1.0,1.0
+univariate,Biosynthesis of DHA-derived SPMs,0,7,100,1.0,1.0
+univariate,Biosynthesis of specialized proresolving mediators (SPMs),0,7,100,1.0,1.0
+univariate,Blood group systems biosynthesis,0,5,100,1.0,1.0
+univariate,C-type lectin receptors (CLRs),0,14,100,1.0,1.0
+univariate,COPI-mediated anterograde transport,0,5,100,1.0,1.0
+univariate,CS/DS degradation,0,5,100,1.0,1.0
+univariate,Cardiogenesis,0,6,100,1.0,1.0
+univariate,Cargo recognition for clathrin-mediated endocytosis,0,13,100,1.0,1.0
+univariate,Cellular Senescence,0,6,100,1.0,1.0
+univariate,Cellular response to chemical stress,0,12,100,1.0,1.0
+univariate,Cellular response to starvation,0,5,100,1.0,1.0
+univariate,Cellular responses to mechanical stimuli,0,7,100,1.0,1.0
+univariate,Chondroitin sulfate/dermatan sulfate metabolism,0,6,100,1.0,1.0
+univariate,Chromatin modifying enzymes,0,6,100,1.0,1.0
+univariate,Class B/2 (Secretin family receptors),0,12,100,1.0,1.0
+univariate,Clathrin-mediated endocytosis,0,13,100,1.0,1.0
+univariate,Co-inhibition by PD-1,0,10,100,1.0,1.0
+univariate,Coagulation pathway,0,12,100,1.0,1.0
+univariate,Collagen chain trimerization,0,18,100,1.0,1.0
+univariate,Collagen degradation,0,24,100,1.0,1.0
+univariate,Cotranslational targeting of proteins to the endoplasmic reticulum,0,6,100,1.0,1.0
+univariate,Cytoprotection by HMOX1,0,5,100,1.0,1.0
+univariate,Death Receptor Signaling,0,6,100,1.0,1.0
+univariate,Dectin-2 family,0,12,100,1.0,1.0
+univariate,Defective B3GALT6 causes EDSP2 and SEMDJL1,0,6,100,1.0,1.0
+univariate,Defective B3GALTL causes PpS,0,9,100,1.0,1.0
+univariate,Defective B3GAT3 causes JDSSDHD,0,6,100,1.0,1.0
+univariate,"Defective B4GALT7 causes EDS, progeroid type",0,6,100,1.0,1.0
+univariate,Defective C1GALT1C1 causes TNPS,0,11,100,1.0,1.0
+univariate,Defective GALNT12 causes CRCS1,0,11,100,1.0,1.0
+univariate,Defective GALNT3 causes HFTC,0,11,100,1.0,1.0
+univariate,Deubiquitination,0,9,100,1.0,1.0
+univariate,Developmental Cell Lineages,0,10,100,1.0,1.0
+univariate,Developmental Cell Lineages of the Endocrine Pancreas,0,8,100,1.0,1.0
+univariate,Developmental Cell Lineages of the Exocrine Pancreas,0,8,100,1.0,1.0
+univariate,Developmental Lineage of Pancreatic Ductal Cells,0,7,100,1.0,1.0
+univariate,Developmental Lineage of Pancreatic Endocrine Mid Progenitor Cells,0,8,100,1.0,1.0
+univariate,Digestion,0,5,100,1.0,1.0
+univariate,Digestion and absorption,0,6,100,1.0,1.0
+univariate,Diseases associated with O-glycosylation of proteins,0,20,100,1.0,1.0
+univariate,Diseases associated with glycosaminoglycan metabolism,0,10,100,1.0,1.0
+univariate,Diseases associated with the TLR signaling cascade,0,7,100,1.0,1.0
+univariate,Diseases associated with visual transduction,0,5,100,1.0,1.0
+univariate,Diseases of Immune System,0,7,100,1.0,1.0
+univariate,Diseases of glycosylation,0,30,100,1.0,1.0
+univariate,Diseases of the neuronal system,0,5,100,1.0,1.0
+univariate,Downregulation of ERBB2 signaling,0,5,100,1.0,1.0
+univariate,Downstream TCR signaling,0,5,100,1.0,1.0
+univariate,ECM proteoglycans,0,24,100,1.0,1.0
+univariate,ER to Golgi Anterograde Transport,0,6,100,1.0,1.0
+univariate,ER-Phagosome pathway,0,6,100,1.0,1.0
+univariate,ERBB2 Activates PTK6 Signaling,0,5,100,1.0,1.0
+univariate,ERBB2 Regulates Cell Motility,0,5,100,1.0,1.0
+univariate,ESR-mediated signaling,0,17,100,1.0,1.0
+univariate,Early SARS-CoV-2 Infection Events,0,5,100,1.0,1.0
+univariate,Eicosanoids,0,7,100,1.0,1.0
+univariate,Elastic fibre formation,0,11,100,1.0,1.0
+univariate,Endogenous sterols,0,5,100,1.0,1.0
+univariate,Epigenetic regulation by WDR5-containing histone modifying complexes,0,6,100,1.0,1.0
+univariate,Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes,0,6,100,1.0,1.0
+univariate,Epigenetic regulation of gene expression,0,7,100,1.0,1.0
+univariate,Epigenetic regulation of gene expression by MLL3 and MLL4 complexes,0,6,100,1.0,1.0
+univariate,Estrogen-dependent gene expression,0,9,100,1.0,1.0
+univariate,Eukaryotic Translation Elongation,0,5,100,1.0,1.0
+univariate,Extra-nuclear estrogen signaling,0,9,100,1.0,1.0
+univariate,Factors involved in megakaryocyte development and platelet production,0,7,100,1.0,1.0
+univariate,Fatty acid metabolism,0,27,100,1.0,1.0
+univariate,Fatty acids,0,8,100,1.0,1.0
+univariate,Fibrin formation,0,5,100,1.0,1.0
+univariate,Fibronectin matrix formation,0,10,100,1.0,1.0
+univariate,Formation of the ureteric bud,0,13,100,1.0,1.0
+univariate,G alpha (q) signalling events,0,24,100,1.0,1.0
+univariate,G alpha (z) signalling events,0,8,100,1.0,1.0
+univariate,GABA B receptor activation,0,6,100,1.0,1.0
+univariate,GABA receptor activation,0,12,100,1.0,1.0
+univariate,GRB2 events in ERBB2 signaling,0,5,100,1.0,1.0
+univariate,Gap junction assembly,0,6,100,1.0,1.0
+univariate,Gap junction trafficking,0,6,100,1.0,1.0
+univariate,Gap junction trafficking and regulation,0,6,100,1.0,1.0
+univariate,Glucuronidation,0,8,100,1.0,1.0
+univariate,Glutathione conjugation,0,8,100,1.0,1.0
+univariate,Glycosaminoglycan-protein linkage region biosynthesis,0,6,100,1.0,1.0
+univariate,Glycosphingolipid metabolism,0,6,100,1.0,1.0
+univariate,Golgi-to-ER retrograde transport,0,6,100,1.0,1.0
+univariate,HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand,0,5,100,1.0,1.0
+univariate,Hedgehog 'off' state,0,5,100,1.0,1.0
+univariate,IL-6-type cytokine receptor ligand interactions,0,5,100,1.0,1.0
+univariate,IRAK4 deficiency (TLR2/4),0,5,100,1.0,1.0
+univariate,"Incretin synthesis, secretion, and inactivation",0,5,100,1.0,1.0
+univariate,Induction of Cell-Cell Fusion,0,5,100,1.0,1.0
+univariate,Infection with Enterobacteria,0,11,100,1.0,1.0
+univariate,Influenza Infection,0,6,100,1.0,1.0
+univariate,Influenza Viral RNA Transcription and Replication,0,5,100,1.0,1.0
+univariate,Inositol phosphate metabolism,0,8,100,1.0,1.0
+univariate,Integration of energy metabolism,0,12,100,1.0,1.0
+univariate,Interaction between L1 and Ankyrins,0,10,100,1.0,1.0
+univariate,Interleukin-12 family signaling,0,6,100,1.0,1.0
+univariate,Interleukin-20 family signaling,0,5,100,1.0,1.0
+univariate,Interleukin-6 family signaling,0,6,100,1.0,1.0
+univariate,Intra-Golgi and retrograde Golgi-to-ER traffic,0,7,100,1.0,1.0
+univariate,Inwardly rectifying K+ channels,0,5,100,1.0,1.0
+univariate,Iron uptake and transport,0,6,100,1.0,1.0
+univariate,KEAP1-NFE2L2 pathway,0,6,100,1.0,1.0
+univariate,Keratan sulfate degradation,0,5,100,1.0,1.0
+univariate,Keratan sulfate/keratin metabolism,0,6,100,1.0,1.0
+univariate,L1CAM interactions,0,17,100,1.0,1.0
+univariate,LGI-ADAM interactions,0,5,100,1.0,1.0
+univariate,Late SARS-CoV-2 Infection Events,0,8,100,1.0,1.0
+univariate,Leishmania infection,0,11,100,1.0,1.0
+univariate,Leishmania parasite growth and survival,0,6,100,1.0,1.0
+univariate,MET activates PTK2 signaling,0,7,100,1.0,1.0
+univariate,MET promotes cell motility,0,7,100,1.0,1.0
+univariate,MHC class II antigen presentation,0,7,100,1.0,1.0
+univariate,MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis,0,6,100,1.0,1.0
+univariate,Macroautophagy,0,6,100,1.0,1.0
+univariate,Metabolism of Angiotensinogen to Angiotensins,0,7,100,1.0,1.0
+univariate,Metabolism of fat-soluble vitamins,0,10,100,1.0,1.0
+univariate,Metabolism of steroid hormones,0,6,100,1.0,1.0
+univariate,Metabolism of vitamins and cofactors,0,20,100,1.0,1.0
+univariate,Metabolism of water-soluble vitamins and cofactors,0,9,100,1.0,1.0
+univariate,Metal ion SLC transporters,0,8,100,1.0,1.0
+univariate,Miscellaneous substrates,0,6,100,1.0,1.0
+univariate,Miscellaneous transport and binding events,0,6,100,1.0,1.0
+univariate,Molecules associated with elastic fibres,0,10,100,1.0,1.0
+univariate,MyD88 deficiency (TLR2/4),0,5,100,1.0,1.0
+univariate,MyD88:MAL(TIRAP) cascade initiated on plasma membrane,0,7,100,1.0,1.0
+univariate,NCAM signaling for neurite out-growth,0,13,100,1.0,1.0
+univariate,NCAM1 interactions,0,13,100,1.0,1.0
+univariate,NGF-stimulated transcription,0,5,100,1.0,1.0
+univariate,NR1H2 and NR1H3-mediated signaling,0,6,100,1.0,1.0
+univariate,Neurexins and neuroligins,0,13,100,1.0,1.0
+univariate,Neurotransmitter release cycle,0,8,100,1.0,1.0
+univariate,Nuclear Events (kinase and transcription factor activation),0,5,100,1.0,1.0
+univariate,Nuclear events mediated by NFE2L2,0,6,100,1.0,1.0
+univariate,Nuclear signaling by ERBB4,0,9,100,1.0,1.0
+univariate,O-glycosylation of TSR domain-containing proteins,0,9,100,1.0,1.0
+univariate,O-linked glycosylation,0,28,100,1.0,1.0
+univariate,O-linked glycosylation of mucins,0,16,100,1.0,1.0
+univariate,PI3K events in ERBB2 signaling,0,5,100,1.0,1.0
+univariate,PPARA activates gene expression,0,9,100,1.0,1.0
+univariate,Parasitic Infection Pathways,0,11,100,1.0,1.0
+univariate,Peptide hormone metabolism,0,17,100,1.0,1.0
+univariate,Physiological factors,0,5,100,1.0,1.0
+univariate,"Plasma lipoprotein assembly, remodeling, and clearance",0,9,100,1.0,1.0
+univariate,Plasma lipoprotein clearance,0,5,100,1.0,1.0
+univariate,Plasma lipoprotein remodeling,0,5,100,1.0,1.0
+univariate,Platelet Aggregation (Plug Formation),0,7,100,1.0,1.0
+univariate,"Platelet activation, signaling and aggregation",0,30,100,1.0,1.0
+univariate,Platelet degranulation,0,21,100,1.0,1.0
+univariate,Platelet homeostasis,0,10,100,1.0,1.0
+univariate,Post-translational modification: synthesis of GPI-anchored proteins,0,26,100,1.0,1.0
+univariate,Postsynaptic nicotinic acetylcholine receptors,0,5,100,1.0,1.0
+univariate,Processing of antigen in germinal center B cells,0,6,100,1.0,1.0
+univariate,Programmed Cell Death,0,8,100,1.0,1.0
+univariate,Protein-protein interactions at synapses,0,18,100,1.0,1.0
+univariate,RA biosynthesis pathway,0,9,100,1.0,1.0
+univariate,RHO GTPase Effectors,0,8,100,1.0,1.0
+univariate,ROS and RNS production in phagocytes,0,5,100,1.0,1.0
+univariate,RSV-host interactions,0,5,100,1.0,1.0
+univariate,Regulation of Expression and Function of Type II Classical Cadherins,0,6,100,1.0,1.0
+univariate,Regulation of PD-L1(CD274) expression,0,6,100,1.0,1.0
+univariate,Regulation of RUNX2 expression and activity,0,5,100,1.0,1.0
+univariate,Regulation of T cell activation by CD28 family,0,10,100,1.0,1.0
+univariate,Regulation of TLR by endogenous ligand,0,8,100,1.0,1.0
+univariate,Regulation of TP53 Activity,0,7,100,1.0,1.0
+univariate,Regulation of clotting cascade,0,10,100,1.0,1.0
+univariate,Regulation of expression of SLITs and ROBOs,0,11,100,1.0,1.0
+univariate,Regulation of insulin secretion,0,8,100,1.0,1.0
+univariate,Regulation of lipid metabolism by PPARalpha,0,9,100,1.0,1.0
+univariate,Respiratory Syncytial Virus Infection Pathway,0,5,100,1.0,1.0
+univariate,Response of endothelial cells to shear stress,0,5,100,1.0,1.0
+univariate,Response to elevated platelet cytosolic Ca2+,0,21,100,1.0,1.0
+univariate,Retinoid cycle disease events,0,5,100,1.0,1.0
+univariate,Retinoid metabolism and transport,0,10,100,1.0,1.0
+univariate,SARS-CoV-1 Infection,0,6,100,1.0,1.0
+univariate,SHC1 events in ERBB2 signaling,0,5,100,1.0,1.0
+univariate,SLC-mediated transport of amino acids,0,8,100,1.0,1.0
+univariate,SLC-mediated transport of neurotransmitters,0,7,100,1.0,1.0
+univariate,SUMO E3 ligases SUMOylate target proteins,0,10,100,1.0,1.0
+univariate,SUMOylation,0,10,100,1.0,1.0
+univariate,SUMOylation of intracellular receptors,0,6,100,1.0,1.0
+univariate,Scavenging of heme from plasma,0,5,100,1.0,1.0
+univariate,Selective autophagy,0,5,100,1.0,1.0
+univariate,Selenoamino acid metabolism,0,6,100,1.0,1.0
+univariate,Semaphorin interactions,0,8,100,1.0,1.0
+univariate,Senescence-Associated Secretory Phenotype (SASP),0,5,100,1.0,1.0
+univariate,"Sensory perception of sweet, bitter, and umami (glutamate) taste",0,6,100,1.0,1.0
+univariate,Sensory processing of sound,0,10,100,1.0,1.0
+univariate,Sensory processing of sound by inner hair cells of the cochlea,0,9,100,1.0,1.0
+univariate,Sensory processing of sound by outer hair cells of the cochlea,0,9,100,1.0,1.0
+univariate,Signaling by ERBB2,0,5,100,1.0,1.0
+univariate,Signaling by ERBB2 KD Mutants,0,5,100,1.0,1.0
+univariate,Signaling by ERBB2 TMD/JMD mutants,0,5,100,1.0,1.0
+univariate,Signaling by ERBB2 in Cancer,0,5,100,1.0,1.0
+univariate,Signaling by ERBB4,0,14,100,1.0,1.0
+univariate,Signaling by FGFR,0,6,100,1.0,1.0
+univariate,Signaling by Hedgehog,0,10,100,1.0,1.0
+univariate,Signaling by MET,0,9,100,1.0,1.0
+univariate,Signaling by NOTCH,0,12,100,1.0,1.0
+univariate,Signaling by NOTCH1,0,6,100,1.0,1.0
+univariate,Signaling by NTRK1 (TRKA),0,7,100,1.0,1.0
+univariate,Signaling by NTRKs,0,10,100,1.0,1.0
+univariate,Signaling by Non-Receptor Tyrosine Kinases,0,5,100,1.0,1.0
+univariate,Signaling by Nuclear Receptors,0,36,100,1.0,1.0
+univariate,Signaling by PDGF,0,10,100,1.0,1.0
+univariate,Signaling by PTK6,0,5,100,1.0,1.0
+univariate,Signaling by ROBO receptors,0,15,100,1.0,1.0
+univariate,Signaling by Retinoic Acid,0,13,100,1.0,1.0
+univariate,Signaling by TGF-beta Receptor Complex,0,6,100,1.0,1.0
+univariate,Somatic hypermutation of immunoglobulin genes,0,5,100,1.0,1.0
+univariate,Specification of the neural plate border,0,5,100,1.0,1.0
+univariate,Sphingolipid metabolism,0,11,100,1.0,1.0
+univariate,Surfactant metabolism,0,6,100,1.0,1.0
+univariate,Synaptic adhesion-like molecules,0,5,100,1.0,1.0
+univariate,Syndecan interactions,0,5,100,1.0,1.0
+univariate,Synthesis of Leukotrienes (LT) and Eoxins (EX),0,6,100,1.0,1.0
+univariate,Synthesis of PA,0,7,100,1.0,1.0
+univariate,Synthesis of Prostaglandins (PG) and Thromboxanes (TX),0,5,100,1.0,1.0
+univariate,Synthesis of bile acids and bile salts,0,5,100,1.0,1.0
+univariate,Synthesis of bile acids and bile salts via 24-hydroxycholesterol,0,5,100,1.0,1.0
+univariate,TP53 Regulates Metabolic Genes,0,6,100,1.0,1.0
+univariate,Termination of O-glycan biosynthesis,0,11,100,1.0,1.0
+univariate,The canonical retinoid cycle in rods (twilight vision),0,8,100,1.0,1.0
+univariate,Tight junction interactions,0,8,100,1.0,1.0
+univariate,Toll Like Receptor 2 (TLR2) Cascade,0,8,100,1.0,1.0
+univariate,Toll Like Receptor 4 (TLR4) Cascade,0,9,100,1.0,1.0
+univariate,Toll Like Receptor TLR1:TLR2 Cascade,0,8,100,1.0,1.0
+univariate,Toll Like Receptor TLR6:TLR2 Cascade,0,7,100,1.0,1.0
+univariate,Toll-like Receptor Cascades,0,12,100,1.0,1.0
+univariate,Transcriptional and post-translational regulation of MITF-M expression and activity,0,6,100,1.0,1.0
+univariate,Transcriptional regulation by RUNX2,0,11,100,1.0,1.0
+univariate,Transcriptional regulation of testis differentiation,0,7,100,1.0,1.0
+univariate,Transcriptional regulation of white adipocyte differentiation,0,7,100,1.0,1.0
+univariate,"Transport of vitamins, nucleosides, and related molecules",0,5,100,1.0,1.0
+univariate,Triglyceride metabolism,0,5,100,1.0,1.0
+univariate,Ub-specific processing proteases,0,6,100,1.0,1.0
+univariate,Visual phototransduction,0,18,100,1.0,1.0
+univariate,WNT ligand biogenesis and trafficking,0,5,100,1.0,1.0
+univariate,Xenobiotics,0,8,100,1.0,1.0

@@ -1,0 +1,10 @@
+,value
+K,50.0
+string_mean,0.5887581447379138
+string_sd,0.008778363807852223
+shuffled_mean,0.5875626724009002
+shuffled_sd,0.009154337879673185
+diff,0.001195472337013559
+p_mw,0.5509645322072535
+frac_shuffled_ge_string_mean,0.44
+auc_string_gt_shuffled,0.5348

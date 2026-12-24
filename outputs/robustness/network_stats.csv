@@ -1,0 +1,7 @@
+network,n_edges,isolated,mean_degree,max_degree
+STRING $\geq$700 (main),5057.0,653.0,5.057,86.0
+STRING $\geq$400,20850.0,101.0,20.85,277.0
+STRING $\geq$900,1814.0,1128.0,1.814,33.0
+STRING exp./db. $\geq$400,4455.0,862.0,4.455,63.0
+Reactome co-membership,7146.0,1026.0,7.146,88.0
+"STRING $\geq$700, connected genes only",10213.0,0.0,10.213,142.0

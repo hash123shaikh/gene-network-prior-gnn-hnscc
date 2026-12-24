@@ -1,0 +1,6 @@
+,gcn_string,gcn_shuffled,gcn_empty,univariate,lasso
+gcn_string,100,49,29,14,11
+gcn_shuffled,49,100,25,23,13
+gcn_empty,29,25,100,22,19
+univariate,14,23,22,100,22
+lasso,11,13,19,22,30
