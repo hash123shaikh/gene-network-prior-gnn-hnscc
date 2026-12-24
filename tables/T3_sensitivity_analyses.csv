@@ -1,0 +1,20 @@
+setting,primary,difference,ci_low,ci_high,p,min_detectable_difference_80pct
+"GCN, pooled readout",False,0.0373,-0.0177,0.0923,0.1747,0.0778
+"5,000 genes",False,0.0217,-0.0246,0.068,0.343,0.0655
+STRING score ≥400,False,0.0191,-0.0297,0.068,0.4263,0.0691
+Light regularization (pooled GCN),False,0.0158,-0.0605,0.0922,0.6722,0.108
+"Main analysis (GCN, STRING)",True,0.0114,-0.0404,0.0631,0.6548,0.0733
+Light regularization (SAGE),False,0.0092,-0.0256,0.044,0.5901,0.0493
+STRING score ≥900,False,0.0043,-0.0203,0.0288,0.724,0.0348
+Mean of three training seeds,False,0.0037,-0.0259,0.0332,0.7995,0.0418
+STRING experimental/database only,False,0.0035,-0.0398,0.0468,0.869,0.0613
+Reactome with matched shuffle,False,0.0024,-0.0188,0.0236,0.8182,0.03
+Laplacian-penalized Cox,False,0.0018,-0.0085,0.0121,0.7193,0.0145
+"Fixed 30 epochs, no early stopping",False,0.0016,-0.0264,0.0297,0.9056,0.0397
+Connected genes only,False,0.0012,-0.0533,0.0558,0.963,0.0772
+"GAT, mean of three seeds",False,-0.0011,-0.0307,0.0285,0.9383,0.0419
+GAT,True,-0.0062,-0.0471,0.0347,0.758,0.0579
+Alternative training settings,False,-0.0075,-0.0294,0.0143,0.4833,0.031
+Light regularization (GCN),False,-0.0094,-0.0462,0.0274,0.6023,0.052
+"1,000 genes",False,-0.0103,-0.061,0.0404,0.6783,0.0718
+SAGE-style aggregation,False,-0.0118,-0.0666,0.0429,0.6593,0.0775

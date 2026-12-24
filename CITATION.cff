@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Gene interaction networks as prior knowledge for graph neural network prediction of progression-free interval in head and neck squamous cell carcinoma"
+type: software
+authors:
+  - family-names: Shaikh
+    given-names: Hasan
+    affiliation: "Department of Computer Science and Engineering, Aligarh Muslim University"
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+repository-code: "https://github.com/hash123shaikh/gene-network-prior-gnn-hnscc"
+abstract: >-
+  Code and results for a controlled evaluation of whether biological gene interaction networks (STRING, Reactome)
+  improve graph neural network survival prediction in head and neck squamous cell carcinoma (TCGA-HNSC), using
+  degree-preserving randomized networks, no-network controls, semi-synthetic positive controls and a map of the
+  boundary conditions under which a network prior can help.
+keywords:
+  - graph neural networks
+  - gene interaction network
+  - protein-protein interaction network
+  - head and neck cancer
+  - survival analysis
+  - degree-preserving randomization
+  - positive control
+  - interpretability
+  - TCGA

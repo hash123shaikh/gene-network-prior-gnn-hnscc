@@ -1,0 +1,12 @@
+signal,model_and_genes,n_train,gain_over_shuffled,network_helped,why
+Additive: module mean,"GCN, 2,000 genes",330,+0.001 (-0.011 to +0.012),No help,A weighted sum of genes recovers it
+Additive: noisy module copies,"GCN, 2,000 genes",330,-0.009 to +0.009,No help,The copies can be averaged without a network
+"Gene-pair products, correlated genes","GCN pooled, 2,000 genes",330,+0.039 (+0.004 to +0.078),Partly,Beats shuffled edges but not ridge Cox (0.69): linear terms approximate the products
+"Gene-pair products, independent genes","GNN (four types), 2,000 genes",330,+0.001 to +0.009,No help,"Too few patients to find 30 relevant genes among 2,000"
+"Gene-pair products, independent genes","Edge-product Cox, 2,000 genes",330,+0.040 (+0.016 to +0.112),Helps (large effect only),Selects individual edges; no gain at β=1
+"Gene-pair products, independent genes","Edge-product Cox, 2,000 genes","1,000–6,000",+0.244 to +0.281,Helps,The true edges are selected reliably
+"Gene-pair products, independent genes","GNN (three types), 2,000 genes, main or light reg.","330–6,000",-0.009 to +0.077,"No help; SAGE, light, 6,000: helps",Message passing over all genes dilutes the 30 relevant ones
+"Gene-pair products, independent genes","GNN (four types), 30 module genes, light reg.",330,+0.087 to +0.149,Helps in one of four,"Given the relevant genes, the GNNs learn through the true edges"
+"Gene-pair products, independent genes","GNN (four types), 30 module genes, light reg.","1,000–6,000",+0.078 to +0.167,Helps,"Given the relevant genes, the GNNs learn through the true edges"
+"Gene-pair products, independent genes","GNN (four types), 30 module genes, main reg.","330–6,000",-0.050 to +0.267,Partly (two of 12 settings help),Heavier regularization stops most from learning
+"Real data, graph swapped at prediction","Four GNN types, 2,000 genes",415,at most 0.014,Edges unused,Predictions are almost unchanged without the network

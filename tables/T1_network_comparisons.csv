@@ -1,0 +1,28 @@
+comparison,primary,cv_difference,cv_ci_low,cv_ci_high,cv_p,min_detectable_difference_80pct,test_difference,test_ci_low,test_ci_high,test_p_bootstrap
+"GAT, STRING vs GAT, no network",True,-0.0031,-0.0538,0.0477,0.9014,0.0718,-0.0167,-0.0777,0.0328,0.532
+"GAT, STRING vs GAT, shuffled",True,-0.0062,-0.0471,0.0347,0.758,0.0579,0.0004,-0.0395,0.0364,1.0
+"GCN, Reactome vs GCN, no network",True,-0.0015,-0.0352,0.0323,0.9296,0.0477,-0.028,-0.0816,0.0208,0.294
+"GCN, Reactome vs GCN, shuffled",True,0.0054,-0.0453,0.056,0.8287,0.0717,-0.0167,-0.0565,0.0225,0.41
+"GCN, STRING vs GCN, no network",True,0.0045,-0.06,0.069,0.886,0.0913,0.026,-0.0315,0.0824,0.41
+"GCN, STRING vs GCN, shuffled",True,0.0114,-0.0404,0.0631,0.6548,0.0733,0.0374,-0.0197,0.0905,0.204
+Clinical + pathologic Cox vs Clinical Cox,False,0.0948,0.0396,0.1501,0.0017,0.0782,0.0947,-0.0162,0.19,0.078
+"Cox-LASSO, clinical + genes vs Clinical Cox",False,0.0407,-0.0083,0.0897,0.0992,0.0693,0.0268,-0.07,0.118,0.626
+"Cox-LASSO, genes vs Clinical Cox",False,0.0322,-0.039,0.1033,0.3598,0.1007,,,,
+"Edge-product Cox, STRING vs Cox-LASSO, genes",False,-0.0254,-0.1104,0.0596,0.5438,0.1203,-0.0276,-0.1439,0.1016,0.7
+"Edge-product Cox, STRING vs Edge-product Cox, shuffled",False,0.0117,-0.0608,0.0843,0.7419,0.1027,-0.0195,-0.1707,0.1258,0.808
+"GAT, STRING vs Random survival forest",False,-0.0339,-0.0803,0.0124,0.1436,0.0656,,,,
+"GCN pooled, STRING vs GCN pooled, no network",False,0.0059,-0.0718,0.0836,0.8767,0.11,0.115,-0.0174,0.2557,0.092
+"GCN pooled, STRING vs GCN pooled, shuffled",False,0.0373,-0.0177,0.0923,0.1747,0.0778,0.0276,-0.0356,0.1011,0.448
+"GCN, Reactome vs GCN, shuffled Reactome",False,0.0024,-0.0188,0.0236,0.8182,0.03,-0.0081,-0.0311,0.016,0.494
+"GCN, STRING experimental/database vs GCN, no network",False,-0.0067,-0.041,0.0276,0.6905,0.0485,,,,
+"GCN, STRING experimental/database vs GCN, shuffled STRING experimental/database",False,0.0035,-0.0398,0.0468,0.869,0.0613,,,,
+"GCN, STRING vs Clinical + pathologic Cox",False,-0.0288,-0.0925,0.0349,0.3602,0.0902,-0.0142,-0.146,0.1291,0.876
+"GCN, STRING vs Cox-LASSO, genes",False,0.0339,-0.0387,0.1064,0.3448,0.1027,0.0987,0.0073,0.19,0.032
+"GCN, STRING vs Dense neural network",False,-0.0011,-0.0456,0.0435,0.9609,0.063,,,,
+"GCN, STRING vs Random survival forest",False,-0.0286,-0.0707,0.0136,0.1745,0.0596,,,,
+"GCN, no network vs Dense neural network",False,-0.0056,-0.0651,0.0539,0.8478,0.0842,,,,
+"Laplacian Cox, STRING vs Laplacian Cox, shuffled",False,0.0018,-0.0085,0.0121,0.7193,0.0145,0.0,-0.0048,0.0049,1.0
+"Laplacian Cox, STRING vs Ridge Cox, genes",False,-0.0052,-0.0263,0.0159,0.6137,0.0298,,,,
+"Ridge Cox, genes vs Clinical + pathologic Cox",False,-0.0164,-0.093,0.0602,0.6626,0.1084,,,,
+"SAGE, STRING vs SAGE, no network",False,-0.009,-0.0448,0.0268,0.6087,0.0507,,,,
+"SAGE, STRING vs SAGE, shuffled",False,-0.0118,-0.0666,0.0429,0.6593,0.0775,,,,

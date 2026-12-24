@@ -1,0 +1,51 @@
+group,arch,training_set,gain_over_shuffled,fraction_positive,n_simulations,cindex_biological,verdict
+"GNN, 2,000 genes, main reg.",gat,HNSC,0.0053,0.5,8,0.4919,no help
+"GNN, 2,000 genes, main reg.",gcn,HNSC,0.0018,0.625,8,0.4825,no help
+"GNN, 2,000 genes, main reg.",gcnpool,HNSC,0.009,0.625,8,0.4988,no help
+"Laplacian Cox, 2,000 genes",lapcox,HNSC,0.0026,0.5,8,0.478,no help
+"GNN, 2,000 genes, main reg.",sage,HNSC,0.0011,0.5,8,0.4887,no help
+"Edge-product Cox, 2,000 genes",eplasso,HNSC,0.04,1.0,8,0.5542,helps
+"GNN, 2,000 genes, main reg.",gcn,330,0.0031,0.3333,3,0.4976,no help
+"GNN, 2,000 genes, main reg.",gcn,1000,0.0032,1.0,3,0.4931,no help
+"GNN, 2,000 genes, main reg.",gcn,3000,0.0039,0.6667,3,0.4854,no help
+"GNN, 2,000 genes, main reg.",gcn,6000,0.0014,0.6667,3,0.493,no help
+"GNN, 2,000 genes, main reg.",gcnpool,330,0.0049,0.6667,3,0.4935,no help
+"GNN, 2,000 genes, main reg.",gcnpool,1000,-0.0078,0.0,3,0.499,no help
+"GNN, 2,000 genes, main reg.",gcnpool,3000,-0.0011,0.6667,3,0.4952,no help
+"GNN, 2,000 genes, main reg.",gcnpool,6000,0.0031,0.6667,3,0.4994,no help
+"GNN, 2,000 genes, main reg.",sage,330,0.0036,0.6667,3,0.4989,no help
+"GNN, 2,000 genes, main reg.",sage,1000,0.0061,1.0,3,0.4972,no help
+"GNN, 2,000 genes, main reg.",sage,3000,-0.0006,0.3333,3,0.4901,no help
+"GNN, 2,000 genes, main reg.",sage,6000,-0.0087,0.3333,3,0.4878,no help
+"GNN, 2,000 genes, light reg.",gcn,1000,0.0021,0.6667,3,0.4971,no help
+"GNN, 2,000 genes, light reg.",gcn,6000,0.0112,1.0,3,0.4956,partly
+"GNN, 2,000 genes, light reg.",gcnpool,1000,-0.0045,0.6667,3,0.5015,no help
+"GNN, 2,000 genes, light reg.",gcnpool,6000,0.0015,1.0,3,0.5002,no help
+"GNN, 2,000 genes, light reg.",sage,1000,-0.0013,0.3333,3,0.4941,no help
+"GNN, 2,000 genes, light reg.",sage,6000,0.0765,1.0,3,0.5682,helps
+"GNN, 30 module genes, light reg.",gat,330,0.0887,0.6667,3,0.6702,partly
+"GNN, 30 module genes, main reg.",gat,330,-0.0125,0.3333,3,0.4998,no help
+"GNN, 30 module genes, light reg.",gat,1000,0.1272,1.0,3,0.7946,helps
+"GNN, 30 module genes, main reg.",gat,1000,0.0163,1.0,3,0.5126,partly
+"GNN, 30 module genes, light reg.",gat,6000,0.0779,1.0,3,0.8296,helps
+"GNN, 30 module genes, main reg.",gat,6000,0.1495,0.6667,3,0.7187,partly
+"GNN, 30 module genes, light reg.",gcn,330,0.087,0.6667,3,0.5696,partly
+"GNN, 30 module genes, main reg.",gcn,330,0.0017,0.3333,3,0.4848,no help
+"GNN, 30 module genes, light reg.",gcn,1000,0.0894,1.0,3,0.7511,helps
+"GNN, 30 module genes, main reg.",gcn,1000,0.0064,0.3333,3,0.5108,no help
+"GNN, 30 module genes, light reg.",gcn,6000,0.0891,1.0,3,0.7742,helps
+"GNN, 30 module genes, main reg.",gcn,6000,-0.0027,0.3333,3,0.5012,no help
+"GNN, 30 module genes, light reg.",gcnpool,330,0.1083,0.6667,3,0.6904,partly
+"GNN, 30 module genes, main reg.",gcnpool,330,-0.0501,0.3333,3,0.5465,no help
+"GNN, 30 module genes, light reg.",gcnpool,1000,0.0907,1.0,3,0.746,helps
+"GNN, 30 module genes, main reg.",gcnpool,1000,0.2301,1.0,3,0.7411,helps
+"GNN, 30 module genes, light reg.",gcnpool,6000,0.0882,1.0,3,0.7678,helps
+"GNN, 30 module genes, main reg.",gcnpool,6000,0.2667,1.0,3,0.7652,helps
+"GNN, 30 module genes, light reg.",sage,330,0.1493,1.0,3,0.6732,helps
+"GNN, 30 module genes, main reg.",sage,330,-0.0145,0.3333,3,0.4874,no help
+"GNN, 30 module genes, light reg.",sage,1000,0.1666,1.0,3,0.8345,helps
+"GNN, 30 module genes, main reg.",sage,1000,0.0003,0.6667,3,0.506,no help
+"GNN, 30 module genes, light reg.",sage,6000,0.1202,1.0,3,0.8491,helps
+"GNN, 30 module genes, main reg.",sage,6000,0.0833,0.6667,3,0.7336,partly
+"Edge-product Cox, 2,000 genes",eplasso,1000,0.2438,1.0,3,0.7839,helps
+"Edge-product Cox, 2,000 genes",eplasso,6000,0.2813,1.0,3,0.8505,helps
