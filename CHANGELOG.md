@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+Documentation only; code and results unchanged.
+
+- README: a worked example with one gene, the patient flow, the study workflow, a fuller data section and notes.
+- README: states which analyses were added after seeing results and how often the test set was used.
+- README: made four sentences more exact: the network swap (at most 0.014 *on average*), the main confidence interval, the
+  scatter of the simulations, and what was not tested about genes on top of clinical and pathologic data.
+
 ## v1.0.1 (2026-12-24)
 
 Documentation only; code and results unchanged.

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="560" viewBox="0 0 880 560" font-family="Helvetica,Arial,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Patient flow</title>
+<desc id="d">566 samples; 44 normal-tissue and 2 metastasis samples removed; 520 primary tumours; 1 without follow-up time removed; 519 patients, 197 progressed; 415 development and 104 test patients.</desc>
+<rect x="0.0" y="0.0" width="880.0" height="560.0" fill="#0d1117" fill-opacity="1.0"/>
+<rect x="44.0" y="14.0" width="566.0" height="46.0" fill="#00B0B0" fill-opacity="0.22"/>
+<text x="58.0" y="45.0" font-size="24" font-weight="700" text-anchor="start" fill="#e6edf3">566</text>
+<text x="112.0" y="44.0" font-size="19" font-weight="400" text-anchor="start" fill="#e6edf3">tumour and tissue samples</text>
+<text x="630.0" y="44.0" font-size="17" font-weight="400" text-anchor="start" fill="#a5adb7">gene expression, TCGA-HNSC</text>
+<line x1="68.0" y1="68.0" x2="68.0" y2="102.0" stroke="#a5adb7" stroke-width="1.5"/>
+<polygon points="68.0,111.0 60.7,96.7 75.3,96.7" fill="#a5adb7"/>
+<text x="90.0" y="94.0" font-size="17" font-weight="400" text-anchor="start" fill="#a5adb7">− 44 normal tissue, 2 metastases</text>
+<rect x="44.0" y="118.0" width="520.0" height="46.0" fill="#00B0B0" fill-opacity="0.42000000000000004"/>
+<text x="58.0" y="149.0" font-size="24" font-weight="700" text-anchor="start" fill="#e6edf3">520</text>
+<text x="112.0" y="148.0" font-size="19" font-weight="400" text-anchor="start" fill="#e6edf3">primary tumours</text>
+<text x="630.0" y="148.0" font-size="17" font-weight="400" text-anchor="start" fill="#a5adb7">one per patient</text>
+<line x1="68.0" y1="172.0" x2="68.0" y2="206.0" stroke="#a5adb7" stroke-width="1.5"/>
+<polygon points="68.0,215.0 60.7,200.7 75.3,200.7" fill="#a5adb7"/>
+<text x="90.0" y="198.0" font-size="17" font-weight="400" text-anchor="start" fill="#a5adb7">− 1 without a follow-up time</text>
+<rect x="44.0" y="222.0" width="519.0" height="46.0" fill="#00B0B0" fill-opacity="1"/>
+<text x="58.0" y="253.0" font-size="24" font-weight="700" text-anchor="start" fill="#0d1117">519</text>
+<text x="112.0" y="252.0" font-size="19" font-weight="400" text-anchor="start" fill="#0d1117">patients studied</text>
+<text x="630.0" y="252.0" font-size="17" font-weight="400" text-anchor="start" fill="#a5adb7">197 progressed (38%)</text>
+<line x1="251.5" y1="276.0" x2="251.5" y2="312.0" stroke="#a5adb7" stroke-width="1.5"/>
+<polygon points="251.5,321.0 244.2,306.7 258.8,306.7" fill="#a5adb7"/>
+<line x1="511.0" y1="276.0" x2="511.0" y2="312.0" stroke="#a5adb7" stroke-width="1.5"/>
+<polygon points="511.0,321.0 503.7,306.7 518.3,306.7" fill="#a5adb7"/>
+<text x="271.5" y="302.0" font-size="17" font-weight="400" text-anchor="start" fill="#a5adb7">80%, at random</text>
+<text x="531.0" y="302.0" font-size="17" font-weight="400" text-anchor="start" fill="#a5adb7">20%</text>
+<rect x="44.0" y="326.0" width="412.0" height="46.0" fill="#00B0B0" fill-opacity="1.0"/>
+<rect x="462.0" y="326.0" width="104.0" height="46.0" fill="#E28C46" fill-opacity="1.0"/>
+<text x="58.0" y="357.0" font-size="24" font-weight="700" text-anchor="start" fill="#0d1117">415</text>
+<text x="112.0" y="356.0" font-size="19" font-weight="400" text-anchor="start" fill="#0d1117">development (158 progressed)</text>
+<text x="473.0" y="357.0" font-size="24" font-weight="700" text-anchor="start" fill="#0d1117">104</text>
+<text x="630.0" y="346.0" font-size="17" font-weight="400" text-anchor="start" fill="#a5adb7">test set (39 progressed)</text>
+<text x="630.0" y="367.0" font-size="17" font-weight="400" text-anchor="start" fill="#a5adb7">never used to train a model</text>
+<line x1="251.5" y1="380.0" x2="251.5" y2="408.0" stroke="#a5adb7" stroke-width="1.5"/>
+<polygon points="251.5,417.0 244.2,402.7 258.8,402.7" fill="#a5adb7"/>
+<rect x="44.0" y="424.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.9"/>
+<rect x="127.0" y="424.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="210.0" y="424.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="293.0" y="424.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="376.0" y="424.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="44.0" y="444.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="127.0" y="444.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.9"/>
+<rect x="210.0" y="444.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="293.0" y="444.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="376.0" y="444.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="44.0" y="464.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="127.0" y="464.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="210.0" y="464.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.9"/>
+<rect x="293.0" y="464.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="376.0" y="464.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="44.0" y="484.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="127.0" y="484.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="210.0" y="484.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="293.0" y="484.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.9"/>
+<rect x="376.0" y="484.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="44.0" y="504.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="127.0" y="504.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="210.0" y="504.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="293.0" y="504.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.22"/>
+<rect x="376.0" y="504.0" width="80.0" height="16.0" fill="#00B0B0" fill-opacity="0.9"/>
+<text x="630.0" y="438.0" font-size="17" font-weight="400" text-anchor="start" fill="#a5adb7">cross-validation: 5 parts,</text>
+<text x="630.0" y="460.0" font-size="17" font-weight="400" text-anchor="start" fill="#a5adb7">train on 4 (332), check on 1 (83)</text>
+<text x="630.0" y="482.0" font-size="17" font-weight="400" text-anchor="start" fill="#a5adb7">repeated 5 times with new parts</text>
+<text x="630.0" y="510.0" font-size="18" font-weight="700" text-anchor="start" fill="#e6edf3">= 25 scores per model</text>
+<text x="44.0" y="550.0" font-size="16" font-weight="400" text-anchor="start" fill="#a5adb7">dark: the part being checked</text>
+</svg>

@@ -12,6 +12,18 @@ knowledge actually improve the prediction of cancer progression?**
 We studied 519 patients with head and neck squamous cell carcinoma from The Cancer Genome Atlas (TCGA-HNSC) and
 predicted their progression-free interval from tumour gene expression.
 
+**On this page:**
+[The answer](#the-answer-in-four-sentences) ·
+[Why it matters](#why-the-question-matters) ·
+[How it works](#how-the-study-works) ·
+[Reading the results](#how-to-read-the-results-a-two-minute-primer) ·
+[Main results](#main-results) ·
+[In practice](#what-this-means-in-practice) ·
+[Run it](#run-it-yourself) ·
+[Data](#data) ·
+[Limitations](#limitations) ·
+[Citation](#citation-and-licence)
+
 ## The answer in four sentences
 
 1. On the real patients, the biological networks (STRING and Reactome) did **not** predict better than a shuffled
@@ -21,12 +33,36 @@ predicted their progression-free interval from tumour gene expression.
    model could find those few genes; with all 2,000 genes, GNNs rarely benefited.
 4. The genes that the GNNs called "important" mainly reflected **how many links each gene had**, not biology.
 
+> [!IMPORTANT]
+> This is a **negative result, and it is reported as one**. It does not say that gene networks are useless. It says that
+> a good score from a GNN is not proof that the biology in its network did the work.
+
 ## Why the question matters
 
 Many papers report that GNNs on gene networks predict cancer outcome well, and credit the gain to the biology in the
 network. But a GNN differs from an ordinary model in two ways at once: its architecture and its network. To know
 whether the biology helped, the same model must also be trained on a **shuffled network** and on **no network**,
 with everything else kept identical. That is what this study does, for every model.
+
+### One gene, two networks
+
+Take **KRT14**. It is a keratin, a building block of squamous cells, the cells from which this cancer grows.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/one-gene-dark.svg">
+  <img src="docs/images/one-gene-light.svg" width="100%" alt="The gene KRT14 with 12 links in two networks. Left, STRING: other keratins, involucrin, loricrin, filaggrin and desmoglein 1. Right, shuffled: unrelated genes such as gastrin and a brain receptor.">
+</picture>
+
+On the left are its 12 partners in STRING: mostly other keratins and proteins of the skin barrier. A biologist would nod.
+On the right, KRT14 still has 12 links, but its partners were drawn at random. They now include gastrin (`GAST`), a
+hormone of the stomach, and `GABRB3`, a receptor of the brain. The biology is gone; only the shape is left.
+
+**So here is the test.** If a GNN learns from the biology, it should predict better with the left network than with the
+right one. Would it?
+
+> [!NOTE]
+> The picture shows one shuffled copy. The study used many, including 50 different ones in
+> [result 3](#3-simulated-signals-and-random-networks).
 
 ## How the study works
 
@@ -39,6 +75,34 @@ with everything else kept identical. That is what this study does, for every mod
 | **Models** | Four GNN types (GCN, GAT, GraphSAGE-style, pooled GCN) and nine standard models (Cox, LASSO, random survival forest, neural network, network-penalised Cox) | Covers the common approaches |
 | **Positive controls** | Known signals planted in real expression data, with up to 6,000 patients | Tests whether the methods *could* use a network at all |
 | **Checks** | Graph swapped after training; 50 runs against 50 random networks; gene importance against number of links | Tests what the trained models really rely on |
+
+### From samples to patients
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/patient-flow-dark.svg">
+  <img src="docs/images/patient-flow-light.svg" width="100%" alt="Patient flow. 566 samples, minus 44 normal tissue and 2 metastases, gives 520 primary tumours; minus 1 without a follow-up time gives 519 patients, 197 of whom progressed. 415 patients (158 progressed) for development and 104 (39 progressed) for the test. Cross-validation with 5 parts, repeated 5 times, gives 25 scores per model.">
+</picture>
+
+Every model saw exactly the same patients in the same 25 rounds. So when two versions of a model differ, the patients
+are not the reason.
+
+> [!TIP]
+> The split is stored in [`data/processed/splits.csv`](data/processed/splits.csv). Use it to compare your own model with
+> ours on the same patients.
+
+### The whole project in one picture
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/workflow-dark.svg">
+  <img src="docs/images/workflow-light.svg" width="100%" alt="The study workflow. a, public data: TCGA-HNSC, STRING, Reactome and TCGA Pan-Cancer. b, every graph model is trained with the biological network, a shuffled network and no network. c, seven questions with the gain of the real over the shuffled network: near zero on real patients and in simulations with all 2,000 genes, with one exception; mostly 0.08 to 0.27 when the model gets only the 30 right genes; 0.28 for a model that reads gene pairs.">
+</picture>
+
+Read part **c** from top to bottom, like a detective story. On real patients the network adds almost nothing (1). It
+was not bad luck (2), and the trained models hardly look at their network (3). Is the method blind, then? We planted
+signals that *do* follow the network. GNNs still missed them among 2,000 genes (4), and with 6,000 patients only one
+setting found them (5). But once a model gets the right genes (6), or reads linked pairs directly (7), the gain appears.
+
+**The network can help. The hard part is finding the few genes that matter.**
 
 ## How to read the results (a two-minute primer)
 
@@ -55,6 +119,9 @@ with everything else kept identical. That is what this study does, for every mod
 - **Positive control**: a simulated outcome hidden inside the real expression data, where we *know* the answer.
   It tells us whether a method could find a network effect if one existed.
 
+> [!TIP]
+> Short on time? Read only the lines that start with **How to interpret it** below.
+
 ## Main results
 
 ### 1. Biological networks did not beat shuffled networks
@@ -64,16 +131,18 @@ with everything else kept identical. That is what this study does, for every mod
 Reactome network, with a shuffled copy, and with no network. Then we compared their C-indices.
 
 **What you see.** Each row is one comparison. The filled dot is the difference in cross-validation, with its 95%
-CI as a horizontal line; the open dot is the difference on the 104 test patients who were kept aside until the end.
+CI as a horizontal line; the open dot is the difference on the 104 test patients, who were never used for training.
 The grey band marks the smallest difference this study could reliably detect.
 
 **How to interpret it.** Every interval crosses zero. For the main comparison (GCN, STRING vs shuffled) the
-difference was **+0.011, 95% CI −0.040 to +0.063**: practically zero, and as likely to be a small loss as a small
+difference was **+0.011, 95% CI −0.040 to +0.063**: close to zero, and the interval reaches from a small loss to a small
 gain. The test set tells the same story, and so did all 17 repeats with other settings
 ([Figure S2](figures/figS2_sensitivity_analyses.png)).
 
-**What it does *not* mean.** It does not prove that gene networks are useless. With 519 patients, gains of a few
-hundredths of the C-index cannot be ruled out. Results 2 and 3 explain why the models could not show a gain here.
+> [!WARNING]
+> **What it does *not* mean.** It does not prove that gene networks are useless. With 519 patients, gains of a few
+> hundredths of the C-index cannot be ruled out: for the main comparison, only a difference of about **0.07** or more
+> would have been found reliably (80% power). Results 2 and 3 explain why the models could not show a gain here.
 
 Numbers for every comparison: [`tables/T1_network_comparisons.csv`](tables/T1_network_comparisons.csv).
 
@@ -86,14 +155,18 @@ should damage its predictions. (b) As a check that this test works, we ran it in
 was built from the network.
 
 **What you see.** (a) Each line is one trained model, scored with STRING (teal), a shuffled network (orange) and no
-network (grey). The lines are almost flat: the C-index changed by **at most 0.014** for every GNN type, and the
-patients' risk order stayed nearly the same. (b) In the simulation, the models given the true network clearly beat
+network (grey). The lines are almost flat: **on average, the C-index changed by at most 0.014** for every GNN type
+(up to 0.046 for a single model), and the patients' risk order stayed similar. (b) In the simulation, the models given the true network clearly beat
 the shuffled network (gains of about 0.08 to 0.12).
 
 **How to interpret it.** On real patients, the GNNs learned to predict **almost entirely from the gene
 expression values themselves**, not from the links between genes. So their results tell us little about whether
 the network contains useful biology. Panel (b) shows that this is not a flaw of the test: when the network
 matters, the test detects it.
+
+> [!TIP]
+> **Try this on your own GNN.** It needs no retraining: predict once with your network, once with a shuffled copy, and
+> compare. If the scores agree, the network did not make the prediction.
 
 ### 3. Simulated signals and random networks
 ![Positive controls](figures/fig4_positive_controls_and_null.png)
@@ -103,8 +176,8 @@ matters, the test detects it.
 (b) We trained the GCN 50 times on STRING (with different random seeds) and 50 times on 50 different random
 networks.
 
-**What you see.** (a) Each dot is one simulation; the grey band marks gains smaller than 0.02. Almost all dots sit
-inside the band. (b) The two clouds of 50 runs overlap completely, with mean C-indices of **0.589 (STRING) and
+**What you see.** (a) Each dot is one simulation; the grey band marks gains smaller than 0.02. Single simulations
+scatter on both sides of zero, but every average (short bar) lies inside the band. (b) The two clouds of 50 runs overlap completely, with mean C-indices of **0.589 (STRING) and
 0.588 (random)**.
 
 **How to interpret it.** (a) Additive signals need no network: simply adding up the gene values finds them. Pair
@@ -148,7 +221,11 @@ The GAT shows the same pattern, and the GraphSAGE-style model shows the opposite
 
 **How to interpret it.** The importance ranking is mostly a side effect of **how each model mixes information
 along the links**, not a discovery about cancer biology. Importance was also unrelated to how prognostic each gene
-was on its own. Before presenting a GNN's gene list as biology, compare it with the list from a shuffled network.
+was on its own.
+
+> [!CAUTION]
+> Before presenting a GNN's gene list as biology, compare it with the list from a shuffled network. A convincing list of
+> genes can come from the wiring alone.
 
 ### 6. Gene models did not beat clinical information
 ![Model performance](figures/figS3_model_performance.png)
@@ -158,7 +235,8 @@ site, HPV, surgical margins, nodes and so on) reached **0.623**; the GCN with ST
 model was clearly better than the clinical model.
 
 **How to interpret it.** For this endpoint in this cohort, tumour gene expression, with or without a network, did not
-add clear predictive value beyond what doctors already record. Full table:
+predict better than what doctors already record. Whether genes add something *on top of* all clinical and pathologic
+information was not tested. Full table:
 [`tables/T2_model_performance.csv`](tables/T2_model_performance.csv).
 
 ## What this means in practice
@@ -180,9 +258,24 @@ If you want to use a gene network in a prediction model:
 | [`data/`](data/) | Checksums of the public input data and the fixed train/test split |
 | [`outputs/`](outputs/) | Raw result files of every analysis |
 | [`scripts/`](scripts/) | Script that downloads all public input data |
+| [`docs/images/`](docs/images/) | The pictures of this page and the script that draws them |
 | `run_study.sh` | Runs the whole analysis from start to end |
 
 Each folder has its own short README.
+
+<details>
+<summary><b>Which script produced which result?</b></summary>
+
+| Result on this page | Scripts in `code/steps/` | Numbers |
+|---|---|---|
+| 1. Biological against shuffled networks | `s03`, `s04`, `s05`; repeats: `s06` | [`T1`](tables/T1_network_comparisons.csv), [`T3`](tables/T3_sensitivity_analyses.csv) |
+| 2. Network swapped after training | `s17`, `s20` | [`outputs/graph_swap/`](outputs/graph_swap/) |
+| 3. Simulated signals; 50 random networks | `s11` and its variants; `s10` | [`outputs/positive_control/`](outputs/positive_control/), [`outputs/null/`](outputs/null/) |
+| 4. When a network can help | `s14`, `s15`, `s16`, `s19` | [`T4`](tables/T4_boundary_conditions.csv), [`T5`](tables/T5_boundary_map_cells.csv) |
+| 5. Gene importance | `s12`, `s13` | [`outputs/interpret_rev1/`](outputs/interpret_rev1/) |
+| 6. All models | `s03`, `s05` | [`T2`](tables/T2_model_performance.csv) |
+
+</details>
 
 ## Run it yourself
 
@@ -197,16 +290,65 @@ bash run_study.sh               # runs everything; "bash run_study.sh 7" restart
 The full run takes several hours on a 24-core computer (a GPU is used if available). Random seeds and the data split
 are fixed, so the results reproduce exactly.
 
+> [!NOTE]
+> You do not need to run anything to check the numbers: every result is already in [`tables/`](tables/) and
+> [`outputs/`](outputs/). Reactome updates its download file with each release, so the script may report a different
+> checksum for that one file.
+
 ## Data
 
 All data are public. TCGA-HNSC expression and clinical data come from the UCSC Xena hub and the TCGA Pan-Cancer
 Clinical Data Resource; the gene networks come from STRING v12 and Reactome. The exact download links are in
 [`scripts/download_data.sh`](scripts/download_data.sh).
 
+| Source | What we take from it | What it is used for |
+|---|---|---|
+| **TCGA-HNSC** | Expression of 14,484 genes; age, sex, stage, tumour site, HPV, smoking, radiotherapy and pathology | The real patients |
+| **TCGA Pan-Cancer Clinical Data Resource** | Progression-free interval: time until the cancer progresses or returns | The outcome to predict |
+| **STRING v12** | Links between genes with a confidence score of at least 0.7 | Main network |
+| **Reactome** | Two genes are linked if they share a pathway of at most 100 genes | Second network |
+| **TCGA Pan-Cancer expression** | 8,185 patients, 2,000 genes | Simulations with up to 6,000 training patients |
+
+In each training round, the model gets the **2,000 genes that vary most** among the training patients. The checked
+patients play no part in that choice.
+
+<details>
+<summary><b>Who are the patients?</b></summary>
+
+| | Development | Test |
+|---|---|---|
+| Patients | 415 | 104 |
+| Progressed | 158 (38%) | 39 (38%) |
+| Median follow-up, months | 17.9 | 19.7 |
+| Median age, years | 61 | 59 |
+| Male | 315 (76%) | 68 (65%) |
+| Oral cavity | 244 (59%) | 70 (67%) |
+| Larynx | 100 (24%) | 16 (15%) |
+| Oropharynx | 64 (15%) | 15 (14%) |
+| Clinical stage IV | 229 (55%) | 54 (52%) |
+| HPV status unknown | 319 (77%) | 79 (76%) |
+
+Full table: [`tables/T6_cohort.csv`](tables/T6_cohort.csv).
+
+</details>
+
+> [!WARNING]
+> **Two gaps in the data.** HPV status, an important factor in this cancer, is unknown for about three in four patients.
+> And about one third of the 2,000 genes have no STRING link at the main threshold, so the main network can
+> tell the model nothing about them.
+
 ## Limitations
 
 One public cohort and one endpoint, without an external validation cohort; small gains (a few hundredths of the
 C-index) cannot be ruled out; the simulations cover the signal types we tested, not every possible one.
+
+> [!IMPORTANT]
+> **What was planned, and what came later.** The data, the split, the model settings, the main comparisons and the first
+> gene-importance analysis were fixed before any result was seen. The other checks, including all simulations, were
+> **added after seeing results**. The test set was never used for training, but it was looked at **five times**, each
+> time for newly added analyses, and one setting (the penalty range of the network-penalised Cox model) was changed after
+> such a look. The rule behind the map in result 4 was also written after its results were known, so read that map as
+> exploratory. Every analysis that was run is reported.
 
 ## Citation and licence
 

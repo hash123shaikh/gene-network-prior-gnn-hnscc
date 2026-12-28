@@ -1,0 +1,46 @@
+{
+ "flow": {
+  "samples": 566,
+  "normal": 44,
+  "metastasis": 2,
+  "primary": 520,
+  "patients": 519,
+  "events": 197,
+  "dev": 415,
+  "dev_events": 158,
+  "test": 104,
+  "test_events": 39,
+  "pancan": 8185
+ },
+ "gene": "KRT14",
+ "links": {
+  "string": [
+   "COL17A1",
+   "DSG1",
+   "FLG",
+   "IVL",
+   "KRT15",
+   "KRT16",
+   "KRT17",
+   "KRT3",
+   "KRT6A",
+   "KRT6B",
+   "LOR",
+   "PGR"
+  ],
+  "shuffled": [
+   "CALML5",
+   "CASQ2",
+   "CXCR5",
+   "GABRB3",
+   "GAST",
+   "IL1RL1",
+   "IL22RA2",
+   "IRF4",
+   "LCE2C",
+   "MSLN",
+   "NGF",
+   "SPRR2A"
+  ]
+ }
+}
