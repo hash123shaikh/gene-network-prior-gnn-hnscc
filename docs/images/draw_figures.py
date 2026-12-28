@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Draw the README pictures as SVG, each in a light and a dark version: one gene in two networks, the patient flow and
-the study workflow. Every result is read from tables/, outputs/ or figure_data.json (written by prepare_figure_data.py).
+"""Draw the README pictures as SVG, each in a light and a dark version: the opening, one gene in two networks, the patient
+flow and the study workflow. The medical drawings are free ones, credited in drawings/README.md. Every result is read from tables/, outputs/ or figure_data.json (written by prepare_figure_data.py).
 
 Run:  python docs/images/draw_figures.py     (needs pandas)
 """
+import base64
 import json
 import math
 import random
+import re
 from html import escape
 from pathlib import Path
 
@@ -58,6 +60,14 @@ class Art:
         pts = " ".join(f"{x2 + 9 * math.cos(a + d):.1f},{y2 + 9 * math.sin(a + d):.1f}" for d in (0, 2.2, -2.2))
         self.add(f'<polygon points="{pts}" fill="{self.t["soft"]}"/>')
 
+    def drawing(self, x, y, w, h, name, color=None):
+        """A drawing from drawings/, fitted into the box; `color` repaints the patient silhouette."""
+        s = (OUT / "drawings" / f"{name}.svg").read_text(encoding="utf-8")
+        if color:
+            s = re.sub(r"stop-color(=\"|:)#?[0-9a-fA-F]+", lambda m: f"stop-color{m[1]}{color}", s)
+        data = base64.b64encode(s.encode()).decode()
+        self.add(f'<image x="{x}" y="{y}" width="{w}" height="{h}" href="data:image/svg+xml;base64,{data}"/>')
+
     def panel(self, y, letter, title, script=""):
         self.text(12, y, letter, 25, weight=700)
         self.text(44, y, title, 21, weight=700)
@@ -69,6 +79,88 @@ class Art:
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w}" height="{self.h}" viewBox="0 0 {self.w} {self.h}" '
             f'font-family="Helvetica,Arial,sans-serif" role="img" aria-labelledby="t d">\n<title id="t">{escape(self.title)}'
             f'</title>\n<desc id="d">{escape(self.desc)}</desc>\n' + "\n".join(self.parts) + "\n</svg>\n", encoding="utf-8")
+
+
+# ------------------------------------------------------------------ opening
+def opening(theme):
+    c = pd.read_csv(ROOT / "tables/T6_cohort.csv").set_index("characteristic")
+    site = {k: sum(int(str(v).split(" ")[0]) for v in c.loc[f"Primary site: {k}"]) for k in ("oral cavity", "larynx", "oropharynx", "other")}
+    perf = pd.read_csv(ROOT / "tables/T2_model_performance.csv").set_index("model").cv_mean
+    scores = [("real", perf["GCN, STRING"], "bio"), ("shuffled", perf["GCN, shuffled"], "shuf"),
+              ("none", perf["GCN, no network"], "none")]
+    a = Art(theme, 880, 690, "From a tumour to the question of this study",
+            "1, the cancer starts in the mouth, throat or voice box. 2, cells of the squamous lining become a tumour. 3, "
+            "sequencing measures how active each gene is. 4, a network links genes that work together. 5, a graph neural "
+            "network predicts who has a higher risk. 6, the C-index is nearly the same with the real network, a shuffled "
+            "one and no network.")
+    t = a.t
+    X, Y = (12, 312, 612), (0, 350)
+    heads = (("1", "The cancer starts here", "in the mouth, throat or voice box"),
+             ("2", "Healthy lining, then tumour", "squamous cells grow out of control"),
+             ("3", "Which genes are active?", "sequencing the RNA of the tumour"),
+             ("4", "Genes work in networks", "known links around the gene KRT14"),
+             ("5", "A model predicts the risk", "a graph neural network ranks patients"),
+             ("6", "Did the network help?", "score with each kind of network"))
+    for i, (n, head, sub) in enumerate(heads):
+        x, y = X[i % 3], Y[i // 3]
+        a.text(x, y + 30, n, 22, t["bio"], 700)
+        a.text(x + 22, y + 30, head, 18, weight=700)
+        a.text(x + 22, y + 53, sub, 15, t["soft"])
+    for y in (190, 540):
+        a.arrow(277, y, 293, y)
+        a.arrow(577, y, 593, y)
+    a.line(12, 341, 868, 341, t["line"])
+
+    a.drawing(22, 78, 118, 178, "mouth")
+    a.drawing(160, 78, 95, 178, "larynx")
+    a.text(81, 282, "mouth", 16, weight=700, anchor="middle")
+    a.text(81, 303, f"{site['oral cavity']} patients", 15, t["soft"], anchor="middle")
+    a.text(207, 282, "voice box", 16, weight=700, anchor="middle")
+    a.text(207, 303, f"{site['larynx']} patients", 15, t["soft"], anchor="middle")
+    a.text(140, 325, f"also throat ({site['oropharynx']}) and other sites ({site['other']})", 14, t["soft"], anchor="middle")
+
+    a.drawing(322, 78, 122, 94, "squamous-lining")
+    a.text(383, 194, "healthy", 16, weight=700, anchor="middle")
+    a.arrow(452, 150, 470, 166)
+    a.drawing(430, 166, 140, 104, "carcinoma")
+    a.text(500, 294, "tumour", 16, weight=700, anchor="middle")
+
+    a.drawing(622, 82, 236, 50, "single-strand")
+    a.text(740, 152, "RNA copies of the active genes", 15, t["soft"], anchor="middle")
+    a.drawing(665, 160, 150, 128, "sequencer")
+    a.text(740, 308, "activity of thousands of genes", 15, t["soft"], anchor="middle")
+
+    links, cx, cy = DATA["links"]["string"], 144, 545
+    for i, g in enumerate(links):
+        ang = 2 * math.pi * (i + .5) / len(links) - math.pi / 2
+        x, y = cx + 74 * math.cos(ang), cy + 98 * math.sin(ang)
+        a.line(cx, cy, x, y, t["bio"], 1.8)
+        a.dot(x, y, 6, t["bio"])
+        right = math.cos(ang) > 0
+        a.text(x + (9 if right else -9), y + 5 + 5 * math.sin(ang), g, 13, anchor="start" if right else "end")
+    a.add(f'<circle cx="{cx}" cy="{cy}" r="27" fill="{t["bio"]}" stroke="{t["bg"]}" stroke-width="3"/>')
+    a.text(cx, cy + 5, DATA["gene"], 14, t["on"], 700, "middle")
+
+    for x, color, word in ((385, t["bio"], "lower risk"), (497, t["shuf"], "higher risk")):
+        a.drawing(x - 40, 424, 80, 206, "patient", color)
+        a.text(x, 656, word, 16, color, 700, "middle")
+
+    lo, hi, x0, x1 = .5, .7, 690, 850
+    px = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
+    for i, (name, v, k) in enumerate(scores):
+        y = 460 + i * 48
+        a.text(x0 - 12, y + 6, name, 16, t[k] if k != "none" else t["soft"], 700, "end")
+        a.line(x0, y, px(v), y, t[k], 3)
+        a.dot(px(v), y, 8, t[k])
+        a.text(px(v) + 14, y + 6, f"{v:.3f}", 17, weight=700)
+    a.line(x0, 436, x0, 590, t["soft"])
+    a.line(x0, 590, x1, 590, t["soft"])
+    for v, w in ((.5, "0.5"), (.6, "0.6"), (.7, "0.7")):
+        a.line(px(v), 590, px(v), 596, t["soft"])
+        a.text(px(v), 613, w, 14, t["soft"], anchor="middle")
+    a.text(740, 638, "C-index: 0.5 is a coin toss, 1 is perfect", 14, t["soft"], anchor="middle")
+    a.text(740, 665, "No clear difference.", 18, weight=700, anchor="middle")
+    a.save(f"opening-{theme}.svg")
 
 
 # ------------------------------------------------------------------ one gene, two networks
@@ -260,6 +352,7 @@ def workflow(theme):
 
 if __name__ == "__main__":
     for theme in THEMES:
+        opening(theme)
         one_gene(theme)
         patient_flow(theme)
         R = workflow(theme)

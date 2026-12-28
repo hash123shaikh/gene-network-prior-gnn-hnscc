@@ -12,6 +12,14 @@ knowledge actually improve the prediction of cancer progression?**
 We studied 519 patients with head and neck squamous cell carcinoma from The Cancer Genome Atlas (TCGA-HNSC) and
 predicted their progression-free interval from tumour gene expression.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/opening-dark.svg">
+  <img src="docs/images/opening-light.svg" width="100%" alt="Six steps. 1, the cancer starts in the mouth (314 patients), the voice box (116), the throat (79) or other sites (10). 2, cells of the squamous lining become a tumour. 3, sequencing the RNA shows which genes are active. 4, genes work in networks, here around KRT14. 5, a graph neural network ranks patients from lower to higher risk. 6, its C-index is 0.594 with the real network, 0.582 with a shuffled one and 0.589 with none: no clear difference.">
+</picture>
+
+<sub>Drawings: [Servier Medical Art](https://smart.servier.com) (CC BY 3.0), DBCLS (CC BY 4.0) and Marcel Tisch (CC0), via
+[Bioicons](https://bioicons.com). [Details and changes](docs/images/drawings/).</sub>
+
 **On this page:**
 [The answer](#the-answer-in-four-sentences) ·
 [Why it matters](#why-the-question-matters) ·
