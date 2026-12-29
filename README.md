@@ -3,7 +3,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.8](https://img.shields.io/badge/python-3.8-blue.svg)](environment.yml)
 [![PyTorch Geometric](https://img.shields.io/badge/PyTorch%20Geometric-2.3-orange.svg)](https://pyg.org)
-[![Release](https://img.shields.io/badge/release-v1.0.1-green.svg)](CHANGELOG.md)
+[![Release](https://img.shields.io/badge/release-v1.1.0-green.svg)](CHANGELOG.md)
+[![Website](https://img.shields.io/badge/website-try%20it-007d7d.svg)](https://hash123shaikh.github.io/gene-network-prior-gnn-hnscc/)
+
+**[Try it in your browser](https://hash123shaikh.github.io/gene-network-prior-gnn-hnscc/):** choose a gene, swap its real network for a shuffled one, and see what happens to the prediction.
 
 This repository contains the code, data splits, results, figures and tables of a study that asks one simple
 question: **when a graph neural network (GNN) uses a network of known gene interactions, does that biological
@@ -69,7 +72,7 @@ hormone of the stomach, and `GABRB3`, a receptor of the brain. The biology is go
 right one. Would it?
 
 > [!NOTE]
-> The picture shows one shuffled copy. The study used many, including 50 different ones in
+> The picture shows one shuffled copy. [See the same swap for any of the 2,000 genes](https://hash123shaikh.github.io/gene-network-prior-gnn-hnscc/?gene=KRT14). The study used many, including 50 different ones in
 > [result 3](#3-simulated-signals-and-random-networks).
 
 ## How the study works
@@ -215,6 +218,9 @@ help**, and hatched cells were not run.
 In a typical single-cancer cohort of a few hundred patients, these conditions are rarely met, which explains
 Results 1 to 3. Details: [`tables/T4_boundary_conditions.csv`](tables/T4_boundary_conditions.csv).
 
+> [!TIP]
+> [Move the slider yourself](https://hash123shaikh.github.io/gene-network-prior-gnn-hnscc/#when): more patients, fewer genes, another signal, and see when the network starts to help.
+
 ### 5. "Important genes" follow the network, not the biology
 ![Attributions](figures/fig6_attributions_vs_degree.png)
 
@@ -265,7 +271,9 @@ If you want to use a gene network in a prediction model:
 | [`code/`](code/) | The Python package and the numbered analysis steps |
 | [`data/`](data/) | Checksums of the public input data and the fixed train/test split |
 | [`outputs/`](outputs/) | Raw result files of every analysis |
-| [`scripts/`](scripts/) | Script that downloads all public input data |
+| [`scripts/`](scripts/) | Scripts that download all public input data and collect the results for the website |
+| [`web/`](web/) | The [website](https://hash123shaikh.github.io/gene-network-prior-gnn-hnscc/) |
+| [`tests/`](tests/) | Checks that the website shows the published numbers |
 | [`docs/images/`](docs/images/) | The pictures of this page and the script that draws them |
 | `run_study.sh` | Runs the whole analysis from start to end |
 

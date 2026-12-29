@@ -1,9 +1,11 @@
 # Changelog
 
-## Unreleased
+## v1.1.0 (2026-12-29)
 
-Documentation only; code and results unchanged.
+A website and better documentation; analysis code and results unchanged.
 
+- Website (`web/`): choose one of 2,000 genes, swap its network, compare the predictions, explore when a network helps, and
+  see which genes the models call important. Made by `scripts/export_web.py`, checked by `tests/test_web.py`.
 - README: an opening picture with free medical drawings, credited in `docs/images/drawings/`.
 - README: a worked example with one gene, the patient flow, the study workflow, a fuller data section and notes.
 - README: states which analyses were added after seeing results and how often the test set was used.
