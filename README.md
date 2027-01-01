@@ -84,7 +84,7 @@ right one. Would it?
 | **Data** | Gene expression, clinical data and follow-up of 519 patients; 80% for development (5 × 5 cross-validation), 20% kept aside as a test set | Honest estimate of performance |
 | **Three versions of every model** | Biological network, shuffled network (same links per gene) and no network | Isolates the effect of the biology |
 | **Models** | Four GNN types (GCN, GAT, GraphSAGE-style, pooled GCN) and nine standard models (Cox, LASSO, random survival forest, neural network, network-penalised Cox) | Covers the common approaches |
-| **Positive controls** | Known signals planted in real expression data, with up to 6,000 patients | Tests whether the methods *could* use a network at all |
+| **Positive controls** | Known signals planted in real expression data (in some tests the 30 signal genes get simulated values), with up to 6,000 patients | Tests whether the methods *could* use a network at all |
 | **Checks** | Graph swapped after training; 50 runs against 50 random networks; gene importance against number of links | Tests what the trained models really rely on |
 
 ### From samples to patients
@@ -127,7 +127,8 @@ setting found them (5). But once a model gets the right genes (6), or reads link
 - **Shuffled network**: the same genes with the same number of links each, but the partners are random. It keeps
   the *shape* of the network and removes its *biology*. If the real network does no better than this, the biology
   is not what helps.
-- **Positive control**: a simulated outcome hidden inside the real expression data, where we *know* the answer.
+- **Positive control**: a simulated outcome hidden inside the expression data, where we *know* the answer. All
+  genes keep their measured values, except that in some tests the 30 signal genes get simulated ones.
   It tells us whether a method could find a network effect if one existed.
 
 > [!TIP]
@@ -184,6 +185,8 @@ matters, the test detects it.
 
 **What we did.** (a) We hid known signals in the real expression data of a cohort this size. Some signals were
 *additive* (an average of 30 linked genes); others came from *pairs of linked genes acting together*.
+The 30 signal genes kept their measured values in the plain additive tests. They were replaced by noisy copies of their
+average in the "noisy" tests, and by independent random numbers in the pair tests.
 (b) We trained the GCN 50 times on STRING (with different random seeds) and 50 times on 50 different random
 networks.
 
