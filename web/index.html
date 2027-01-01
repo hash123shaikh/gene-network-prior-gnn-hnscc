@@ -33,6 +33,7 @@
   <p class="lead">A graph neural network (GNN) reads the genes of a tumor together with a map of which genes work together. We tested that map on 519 real patients with head and neck cancer. Try it yourself.</p>
 </section>
 
+<p class="opening" data-in="swap">Genes do not work alone, and databases record which ones work together. A graph neural network can read such a map next to the gene activity of a tumor. This page shows what the map looks like around one gene, and what is lost when its links are shuffled. The next page shows whether the prediction notices.</p>
 <section id="swap" data-in="swap" class="bench" aria-label="Choose a gene and swap its network">
   <div class="list">
     <h2>Choose a gene</h2>
@@ -52,7 +53,21 @@
     <p class="soft small">Click a partner to move to that gene. Lines between the outer genes show which partners are also linked to each other. Links: STRING v12, confidence at least 0.7, among the 2,000 genes the models use. The study used many shuffled copies; this is one of them.</p>
   </div>
 </section>
+<section class="explain" data-in="swap" aria-label="Explanation">
+  <div>
+    <article><h3>What you can do here</h3><p>Pick a gene in the list or type its name; the number beside each name is its count of links. Then press Real network, Shuffled network or No network. Teal marks the real links, orange the shuffled ones, and gray means no links. Random gene jumps to a gene with at least three links. The network you choose here stays selected on the pages Prediction and Important genes.</p></article>
+    <article><h3>An example: KRT14</h3><p>KRT14 is a keratin, a building block of squamous cells, the flat lining cells from which this cancer grows. Its 12 real partners are mostly other keratins and proteins of the skin barrier, and 14 further links join these partners to each other. After shuffling it still has 12 partners, but now they include GAST, a stomach hormone, and GABRB3, a brain receptor. No two of the new partners are linked.</p></article>
+    <article><h3>How the shuffled network was made</h3><p>The computer takes two links at a time and exchanges their ends, about ten exchanges for each link. Every gene keeps its exact number of links, and both networks have 5,112 links in total. Only the choice of partners changes. This makes a fair comparison: if a model does equally well with both networks, knowing the true partners did not help it.</p></article>
+    <article><h3>Keep in mind</h3><p>The picture shows one shuffled copy. In the study, a new copy was drawn each time a model was trained in the main comparison. A few true links return by chance: 210 of the 5,112 in this copy. Also, 646 of the 2,000 genes, about one third, have no link to another of these genes that STRING, the source database, scores as reliable enough. For these genes the real network, the shuffled network and no network are the same.</p></article>
+  </div>
+  <dl>
+    <div><dt>Gene expression</dt><dd>How active a gene is in a tumor sample, measured from its RNA.</dd></div>
+    <div><dt>Graph neural network (GNN)</dt><dd>A model that lets each gene exchange information with the genes it is linked to before it makes a prediction.</dd></div>
+    <div><dt>STRING</dt><dd>A public database of links between genes, each with a confidence score; this study kept links with a score of at least 0.7.</dd></div>
+  </dl>
+</section>
 
+<p class="opening" data-in="prediction">The page before changed the network of one gene. Here the same swap was made for the whole network, and the models had to rank real patients by their risk that the cancer progresses or returns. If the biology in the network matters, the real network should score higher than the shuffled one.</p>
 <section id="prediction" data-in="prediction" aria-labelledby="prediction-title">
   <h2 id="prediction-title">See what happens to the prediction</h2>
   <p class="lead">The whole network was swapped, for all 2,000 genes at once. The C-index says how well a model ranks patients by risk: 0.5 is a coin toss, 1.0 is perfect.</p>
@@ -65,10 +80,26 @@
   <div id="gain"><h3>Real network minus the other</h3><figure id="gain-chart"></figure></div>
   <p id="pred-note" class="soft small"></p>
 </section>
+<section class="explain" data-in="prediction" aria-label="Explanation">
+  <div>
+    <article><h3>What you see</h3><p>The upper chart has one row for each network: real, shuffled and none. Each dot is one score, and the thick mark is the average, printed at the right. Five buttons choose the model: GCN, GAT, GraphSAGE, Pooled GCN, and a GCN that uses Reactome, a second network built from shared pathways. Before training, a lower chart shows the score of the real network minus the score of the shuffled one, and minus the score of none; the line is the 95% confidence interval.</p></article>
+    <article><h3>Two different tests</h3><p>Before training means that a new model was trained for each network, with the same patients, rounds and settings. It asks whether the biology helps a model to learn. After training means that a finished model, trained with the real network, suddenly gets a shuffled network or none. It asks whether the model uses its links at all. Here five trained models were scored on 104 test patients who took no part in training; each line follows one model.</p></article>
+    <article><h3>What we found</h3><p>The real network gave no clear gain. The GCN reached 0.594 with it, 0.582 with a shuffled network and 0.589 with none. The difference from shuffled is +0.011, with a 95% confidence interval from −0.040 to +0.063. All ten intervals on this page include zero, so no difference is clear. For GAT and GraphSAGE the shuffled network even scored slightly higher. After training, the swap changed the average C-index by at most 0.014 in any of the four models tested.</p></article>
+    <article><h3>Keep in mind</h3><p>The dots spread widely: for the GCN with the real network, single rounds range from 0.50 to 0.67. We therefore also trained the GCN 50 times on the real network and 50 times on different random ones. The averages were 0.589 and 0.588. A single good score proves little. The swap after training was added after the first results were known, so read it as a later check.</p></article>
+  </div>
+  <dl>
+    <div><dt>C-index</dt><dd>Among pairs of patients that can be compared, the share in which the model gives the higher risk to the one who progresses first; 0.59 means about 59 of 100 pairs in the right order.</dd></div>
+    <div><dt>Cross-validation</dt><dd>The patients are split into five parts and each part is scored once by a model trained on the other four; repeating this five times gives 25 rounds.</dd></div>
+    <div><dt>95% confidence interval</dt><dd>The range in which the true difference probably lies.</dd></div>
+    <div><dt>GCN, GAT, GraphSAGE, Pooled GCN</dt><dd>Four kinds of GNN: GCN mixes each gene with its linked genes, GAT learns how much weight each link gets, GraphSAGE keeps a gene's own signal separate, and Pooled GCN summarizes all genes before it predicts.</dd></div>
+    <div><dt>Reactome</dt><dd>A public database of biological pathways; here two genes are linked if they share a pathway of at most 100 genes.</dd></div>
+  </dl>
+</section>
 
+<p class="opening" data-in="when">On real patients the network gave no clear gain. That can mean that the network is not useful here, or that the models cannot use one at all. To separate the two, we simulated outcomes whose cause we know, and checked when the real network beats a shuffled one.</p>
 <section id="when" data-in="when" aria-labelledby="when-title">
   <h2 id="when-title">So when does a network help?</h2>
-  <p class="lead">To find out, we hid a known signal in real gene data. The genes are real; <strong>the outcomes here are simulated</strong>. Move the slider and change what the model gets.</p>
+  <p class="lead">To find out, we planted a known signal in gene data, so <strong>the outcomes here are simulated</strong>. The gene values are real measurements, with one exception: under “Linked genes acting together”, the 30 genes that matter got random numbers instead. Move the slider and change what the model gets.</p>
   <div class="controls">
     <div><p class="soft small" id="l-signal">What decides the outcome?</p><div class="choice" id="signal" role="group" aria-labelledby="l-signal"><button type="button" data-key="pairs">Linked genes acting together</button><button type="button" data-key="sum">Genes that simply add up</button></div></div>
     <div><p class="soft small" id="l-genes">Which genes does the model get?</p><div class="choice" id="genes" role="group" aria-labelledby="l-genes"><button type="button" data-key="2000">All 2,000</button><button type="button" data-key="30">Only the 30 that matter</button></div></div>
@@ -79,7 +110,22 @@
   <figure id="when-chart"></figure>
   <p class="soft small" id="when-note"></p>
 </section>
+<section class="explain" data-in="when" aria-label="Explanation">
+  <div>
+    <article><h3>How the test was made</h3><p>We picked 30 linked genes and let only these decide a simulated outcome. Under Genes that simply add up, risk follows their average activity. Under Linked genes acting together, risk follows the products of linked pairs. For this second signal, the values of the 30 genes were also replaced by independent random numbers, so that only the pairs carry the answer; all other genes keep their measured values. About 62% of the simulated patients have no observed event, as in the real cohort.</p></article>
+    <article><h3>How to read the chart</h3><p>Change one choice at a time and watch the bars. Each row is a model. The bar shows its average C-index with the real network minus the one with a shuffled network, and the open dots are single simulations. Bars to the right of zero favor the real network. The word at the end is the verdict: helps (teal), sometimes (black, or white in dark mode) or no help (gray). Sometimes means an average gain of at least 0.01 that is positive in at least half of the simulations.</p></article>
+    <article><h3>What we found</h3><p>With all 2,000 genes and firm training, no GNN tested here gained, even with 6,000 patients. Given only the 30 right genes and light training, all four GNNs gained 0.08 to 0.17 at 1,000 and 6,000 patients. The Gene-pair Cox model, which tests linked pairs directly, gained 0.24 and 0.28 at these sizes among all 2,000 genes. So the network can help. The hard part is finding the few genes that matter.</p></article>
+    <article><h3>Keep in mind</h3><p>These outcomes are simulated and say nothing about real patients. The pair signal was strong: at half its strength, the Gene-pair Cox model showed no gain with 330 patients. Most settings have only three simulations, and the results can hang on one: GraphSAGE with all 2,000 genes, light training and 6,000 patients counts as helps, but one simulation gained 0.217 and the other two less than 0.01. Some settings were not run, including 3,000 patients with 30 genes. This whole part is exploratory.</p></article>
+  </div>
+  <dl>
+    <div><dt>Simulated outcome</dt><dd>A follow-up time made by the computer from a rule we chose, so the right answer is known.</dd></div>
+    <div><dt>Overfitting</dt><dd>A model learns accidents of its training patients and then fails on new ones.</dd></div>
+    <div><dt>Regularization</dt><dd>Settings that hold a model back from overfitting; firm means dropout 0.3 and weight decay 0.001, light means no dropout, weight decay 0.0001 and a higher limit on training length.</dd></div>
+    <div><dt>Gene-pair Cox model</dt><dd>A standard survival model that multiplies the values of each linked gene pair and keeps only the useful products.</dd></div>
+  </dl>
+</section>
 
+<p class="opening" data-in="important">The earlier pages asked how well the models predict. This page asks what they look at. Many readers want a list of important genes from a model, so we tested whether such a list shows biology or only the wiring of the network.</p>
 <section id="important" data-in="important" aria-labelledby="important-title">
   <h2 id="important-title">Which genes does the model call important?</h2>
   <p class="lead">Papers often present a GNN's top genes as biology. Each dot is one of the 2,000 genes. Click a dot to choose it.</p>
@@ -92,11 +138,40 @@
   <figure id="imp-chart"></figure>
   <p id="imp-gene" class="chosen" aria-live="polite"></p>
 </section>
+<section class="explain" data-in="important" aria-label="Explanation">
+  <div>
+    <article><h3>What you see</h3><p>The height of a dot is the importance of a gene compared with the average gene: 1× is average, 5× is five times as much. The scale is logarithmic. With Number of links, genes further right have more links. With What the gene tells on its own, genes further right are more clearly related to progression when tested alone. The thick line joins the typical (median) importance of groups of genes. Click a dot to read the details of that gene below the chart.</p></article>
+    <article><h3>How it was made</h3><p>We trained each model on the 415 development patients and scored every gene with integrated gradients, a standard method that divides a prediction among its inputs. The scores are averages over five trainings, or three for GAT. GAT was not run without a network in this analysis, so that button is off for GAT. The color of the dots shows the network used in training.</p></article>
+    <article><h3>What we found</h3><p>In the GCN with the real network, importance falls as links increase (correlation −0.70), and 89 of its top 100 genes have no links. With a shuffled network the pattern is stronger: −0.82, and all 100. GraphSAGE goes the other way, at +0.26 and +0.42. For the GCN without a network the pattern is almost gone (−0.08), and 33 of the top 100 have no links, close to their share among all genes. Importance mostly follows the wiring.</p></article>
+    <article><h3>Keep in mind</h3><p>The lists are also unstable. Two trainings of the same GCN on the real network, which differ only in their random start, share on average 28 of their top 100 genes. Trainings on the real and on a shuffled network share about 30. On their own, only 4 of the 2,000 genes stay clearly related to progression after allowing for 2,000 tests. Important means important to the model, not that a gene causes the cancer or makes it worse. These lists are not discoveries about this cancer.</p></article>
+  </div>
+  <dl>
+    <div><dt>Integrated gradients</dt><dd>A method that gives every input a score for how much it moved the prediction away from that of an average patient.</dd></div>
+    <div><dt>Correlation</dt><dd>A number from −1 to +1 that says whether two rankings rise together (+), move in opposite directions (−) or are unrelated (0).</dd></div>
+    <div><dt>Hazard ratio</dt><dd>How the risk of progression changes with higher gene activity: above 1 means higher risk, below 1 lower risk.</dd></div>
+    <div><dt>p value</dt><dd>How surprising a result would be if the gene and progression were unrelated; small values mean more surprising.</dd></div>
+  </dl>
+</section>
 
+<p class="opening" data-in="take-away">The four pages before belong together: a swap, a prediction, a simulation and a list of genes. This page puts them into one answer and says how far that answer reaches.</p>
 <section id="take-away" data-in="take-away" aria-labelledby="end-title">
   <h2 id="end-title">What to take away</h2>
   <p class="lead">A good score from a GNN does not prove that the biology in its network did the work. Before you believe it, train the same model with a shuffled network and compare.</p>
   <p class="note"><strong>This is not proof that gene networks are useless.</strong> With 519 patients, small gains cannot be ruled out: in the main comparison, only a difference of about 0.07 or more would have been found reliably. The simulations and the swap after training were added after the first results were seen.</p>
+</section>
+<section class="explain" data-in="take-away" aria-label="Explanation">
+  <div>
+    <article><h3>The answer in short</h3><p>On these patients, knowing the true partners of each gene gave no clear gain over random partners. The trained models hardly reacted when their network was taken away. In simulations a network did help, but only when linked genes acted together and the model could find the right few. The genes that the GNNs called important mostly reflected the number of links.</p></article>
+    <article><h3>How the models compare with clinical data</h3><p>A simple Cox model with clinical and pathologic information, such as stage, tumor site, HPV status and surgical margins, reached a C-index of 0.623. The GCN with the real network reached 0.594. No gene-based model was clearly better than the clinical one. We did not test whether genes add something on top of all clinical and pathologic information.</p></article>
+    <article><h3>If you build such a model yourself</h3><p>Train it three times with the same settings: real network, shuffled network, no network. Then swap the network of the finished model and see whether its predictions change. Before you present a list of important genes, compare it with the list from a shuffled network. Start with a small set of genes chosen for a reason, or with a model that works on gene pairs directly.</p></article>
+    <article><h3>How far this reaches</h3><p>This is one public group of patients (a cohort) with one outcome, and the result was not checked in a second group. HPV status is unknown for about three in four patients. The data, the split, the settings and the main comparisons were fixed before any result was seen. The held-out test patients never took part in training, but they were looked at five times, each time for newly added analyses. Nothing here is ready for use in the clinic.</p></article>
+  </div>
+  <dl>
+    <div><dt>Cox model</dt><dd>A standard statistical model that links patient information to the risk of an event over time.</dd></div>
+    <div><dt>HPV status</dt><dd>Whether tests point to human papillomavirus in the cancer, a virus that causes some head and neck cancers.</dd></div>
+    <div><dt>Surgical margins</dt><dd>The edges of the tissue removed in surgery, checked for remaining cancer cells.</dd></div>
+    <div><dt>External validation</dt><dd>Testing a finished model on patients from a different source, which this study did not do.</dd></div>
+  </dl>
 </section>
 </main>
 <script src="steps.js"></script>
