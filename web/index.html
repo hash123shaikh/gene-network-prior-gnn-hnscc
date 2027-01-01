@@ -21,11 +21,11 @@
   <button id="theme" type="button">Dark</button>
 </header>
 <nav class="steps" aria-label="Steps"><ol>
-  <li><a href="#swap"><b>1</b><span>Swap a network</span></a></li>
+  <li><a href="#swap"><b>1</b><span>Swap the network</span></a></li>
   <li><a href="#prediction"><b>2</b><span>Prediction</span></a></li>
   <li><a href="#when"><b>3</b><span>When it helps</span></a></li>
-  <li><a href="#important"><b>4</b><span>Key genes</span></a></li>
-  <li><a href="#take-away"><b>5</b><span>Take-away</span></a></li>
+  <li><a href="#important"><b>4</b><span>Important genes</span></a></li>
+  <li><a href="#take-away"><b>5</b><span>What to take away</span></a></li>
 </ol></nav>
 <main>
 <section class="intro" data-in="swap">
@@ -49,7 +49,7 @@
     </div>
     <p id="net-text" class="say" aria-live="polite"></p>
     <figure id="net"></figure>
-    <details class="more"><summary>How to read this picture</summary><p class="soft small">Click a partner to move to that gene. Lines between the outer genes show which partners are also linked to each other. Links: STRING v12, confidence at least 0.7, among the 2,000 genes the models use. The study used many shuffled copies; this is one of them.</p></details>
+    <p class="soft small">Click a partner to move to that gene. Lines between the outer genes show which partners are also linked to each other. Links: STRING v12, confidence at least 0.7, among the 2,000 genes the models use. The study used many shuffled copies; this is one of them.</p>
   </div>
 </section>
 
@@ -58,14 +58,12 @@
   <p class="lead">The whole network was swapped, for all 2,000 genes at once. The C-index says how well a model ranks patients by risk: 0.5 is a coin toss, 1.0 is perfect.</p>
   <div class="controls">
     <div><p class="soft small" id="l-model">Model</p><div class="choice" id="model" role="group" aria-labelledby="l-model"></div></div>
-  </div>
-  <details class="more"><summary>More settings</summary><div class="controls">
     <div><p class="soft small" id="l-time">When is the network swapped?</p><div class="choice" id="time" role="group" aria-labelledby="l-time"><button type="button" data-key="before">Before training</button><button type="button" data-key="after">After training</button></div></div>
-  </div></details>
+  </div>
   <p id="pred-text" class="say" aria-live="polite"></p>
   <figure id="pred-chart"></figure>
   <div id="gain"><h3>Real network minus the other</h3><figure id="gain-chart"></figure></div>
-  <details class="more"><summary>How to read these charts</summary><p id="pred-note" class="soft small"></p></details>
+  <p id="pred-note" class="soft small"></p>
 </section>
 
 <section id="when" data-in="when" aria-labelledby="when-title">
@@ -74,26 +72,22 @@
   <div class="controls">
     <div><p class="soft small" id="l-signal">What decides the outcome?</p><div class="choice" id="signal" role="group" aria-labelledby="l-signal"><button type="button" data-key="pairs">Linked genes acting together</button><button type="button" data-key="sum">Genes that simply add up</button></div></div>
     <div><p class="soft small" id="l-genes">Which genes does the model get?</p><div class="choice" id="genes" role="group" aria-labelledby="l-genes"><button type="button" data-key="2000">All 2,000</button><button type="button" data-key="30">Only the 30 that matter</button></div></div>
+    <div><p class="soft small" id="l-training">How firmly is it held back from overfitting?</p><div class="choice" id="training" role="group" aria-labelledby="l-training"><button type="button" data-key="main">Firmly, as in the study</button><button type="button" data-key="light">Lightly</button></div></div>
     <div class="field"><label for="patients" class="soft small">Patients to learn from</label><output for="patients" id="patients-out"></output><input type="range" id="patients" min="0" max="3" step="1" value="0"><p class="stops small soft" aria-hidden="true"><span>330</span><span>1,000</span><span>3,000</span><span>6,000</span></p></div>
   </div>
-  <details class="more"><summary>More settings</summary><div class="controls">
-    <div><p class="soft small" id="l-training">How firmly is it held back from overfitting?</p><div class="choice" id="training" role="group" aria-labelledby="l-training"><button type="button" data-key="main">Firmly, as in the study</button><button type="button" data-key="light">Lightly</button></div></div>
-  </div></details>
   <p id="when-text" class="say" aria-live="polite"></p>
   <figure id="when-chart"></figure>
-  <details class="more"><summary>How to read this chart</summary><p class="soft small" id="when-note"></p></details>
+  <p class="soft small" id="when-note"></p>
 </section>
 
 <section id="important" data-in="important" aria-labelledby="important-title">
   <h2 id="important-title">Which genes does the model call important?</h2>
   <p class="lead">Papers often present a GNN's top genes as biology. Each dot is one of the 2,000 genes. Click a dot to choose it.</p>
   <div class="controls">
-    <div><p class="soft small" id="l-net">Trained with</p><div class="choice nets" id="trained" role="group" aria-labelledby="l-net"><button type="button" data-net="real">Real network</button><button type="button" data-net="shuffled">Shuffled network</button><button type="button" data-net="none">No network</button></div></div>
-  </div>
-  <details class="more"><summary>More settings</summary><div class="controls">
     <div><p class="soft small" id="l-gnn">Model</p><div class="choice" id="gnn" role="group" aria-labelledby="l-gnn"></div></div>
+    <div><p class="soft small" id="l-net">Trained with</p><div class="choice nets" id="trained" role="group" aria-labelledby="l-net"><button type="button" data-net="real">Real network</button><button type="button" data-net="shuffled">Shuffled network</button><button type="button" data-net="none">No network</button></div></div>
     <div><p class="soft small" id="l-axis">Compare with</p><div class="choice" id="axis" role="group" aria-labelledby="l-axis"><button type="button" data-key="links">Number of links</button><button type="button" data-key="alone">What the gene tells on its own</button></div></div>
-  </div></details>
+  </div>
   <p id="imp-text" class="say" aria-live="polite"></p>
   <figure id="imp-chart"></figure>
   <p id="imp-gene" class="chosen" aria-live="polite"></p>
