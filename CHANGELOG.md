@@ -1,5 +1,11 @@
 # Changelog
 
+## Website, 2027-01-01
+
+- The website shows one numbered step at a time, with Back and Next buttons, and has the look of the portfolio. Nothing was removed: filters, extra settings and explanations open with one click, and old links still work.
+
+Data, models and results are unchanged.
+
 ## v1.1.0 (2026-12-29)
 
 A website and better documentation; analysis code and results unchanged.

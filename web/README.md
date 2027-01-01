@@ -7,10 +7,11 @@ Choose a gene, swap its real network for a shuffled one, and see what happened t
 | File | What it holds |
 |---|---|
 | `index.html`, `style.css`, `theme.js` | the page, its look, light and dark |
+| `steps.js`, `steps.css` | one numbered step at a time, with Back and Next; fonts and colors of the portfolio. Without JavaScript all steps are on one page |
 | `app.js` | drawings, charts and texts |
 | `data/study.json` | the scores of all 25 rounds, the differences with their intervals, the network swap after training, every simulation, and links and importance of the 2,000 genes; no patients |
 | `data/network.json` | the 5,112 STRING links among these genes, and one shuffled copy (the one in the main README); gene numbers follow the order in `study.json` |
-| `fonts/` | Schibsted Grotesk (SIL Open Font License) |
+| `fonts/` | Source Serif 4, Source Sans 3 and Schibsted Grotesk (SIL Open Font License) |
 
 **Look at it:** `python -m http.server 8080 --directory web`, then open <http://localhost:8080>.
 

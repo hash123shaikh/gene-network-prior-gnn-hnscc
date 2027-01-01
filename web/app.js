@@ -34,6 +34,8 @@ function mark() {
   const y = b.parentElement.offsetTop;
   if (y < list.scrollTop || y + b.offsetHeight > list.scrollTop + list.clientHeight) list.scrollTop = y - list.clientHeight / 2;
 }
+addEventListener("step", () => { if (visible.length) mark(); });   // steps.js: the list is on screen again
+
 function choose(i) {
   gene = i;
   history.replaceState(null, "", `?gene=${encodeURIComponent(G.names[i])}${location.hash}`);
